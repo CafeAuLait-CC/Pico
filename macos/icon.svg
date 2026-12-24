@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <path id="tile" d="M392 100H632C716 100 764 100 809 121C851 140 884 173 903 215C924 260 924 308 924 392V632C924 716 924 764 903 809C884 851 851 884 809 903C764 924 716 924 632 924H392C308 924 260 924 215 903C173 884 140 851 121 809C100 764 100 716 100 632V392C100 308 100 260 121 215C140 173 173 140 215 121C260 100 308 100 392 100Z"/>
+    <linearGradient id="porcelain" x2="0.25" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".52" stop-color="#f6f8ff"/>
+      <stop offset="1" stop-color="#d1ddf3"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#aab8d5"/>
+    </linearGradient>
+    <linearGradient id="violet" x1=".2" y1="0" x2=".5" y2="1">
+      <stop stop-color="#b9abff"/>
+      <stop offset=".32" stop-color="#7856f3"/>
+      <stop offset="1" stop-color="#3f33c0"/>
+    </linearGradient>
+    <linearGradient id="sky" x1=".6" y1="0" x2=".38" y2=".87">
+      <stop stop-color="#186af9"/>
+      <stop offset=".52" stop-color="#55beff"/>
+      <stop offset="1" stop-color="#c9f4ff"/>
+    </linearGradient>
+    <linearGradient id="sun" x2=".3" y2="1">
+      <stop stop-color="#fffadc"/>
+      <stop offset="1" stop-color="#ffbf54"/>
+    </linearGradient>
+    <linearGradient id="snow" x1=".65" y1=".16" x2=".35" y2=".92">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ceeaff"/>
+    </linearGradient>
+    <linearGradient id="fold" x2=".25" y2="1">
+      <stop stop-color="#a1d9ff"/>
+      <stop offset="1" stop-color="#3763ff"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1=".82" y1="0" x2=".1" y2="1">
+      <stop stop-color="#197efc"/>
+      <stop offset="1" stop-color="#282cb5"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".1" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset=".4" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#102988" stop-opacity=".24"/>
+    </linearGradient>
+    <filter id="under" x="-35%" y="-35%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="lift" x="-25%" y="-25%" width="150%" height="155%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <rect id="slide" x="-287" y="-246" width="574" height="492" rx="82"/>
+    <clipPath id="frame"><use xlink:href="#slide"/></clipPath>
+  </defs>
+
+  <!-- Porcelain base with a soft contact shadow. -->
+  <use xlink:href="#tile" y="14" fill="#19203e" opacity=".22" filter="url(#lift)"/>
+  <use xlink:href="#tile" fill="url(#porcelain)" stroke="url(#rim)" stroke-width="4"/>
+  <!-- Back slide -->
+  <g transform="translate(481 461) rotate(-12)">
+    <use xlink:href="#slide" y="17" fill="#222173" opacity=".3" filter="url(#under)"/>
+    <use xlink:href="#slide" y="6" fill="#4832c7"/>
+    <use xlink:href="#slide" fill="url(#violet)" stroke="url(#edge)" stroke-width="4"/>
+  </g>
+  <!-- Front slide -->
+  <g transform="translate(543 554) rotate(7)">
+    <use xlink:href="#slide" y="22" fill="#121963" opacity=".33" filter="url(#under)"/>
+    <use xlink:href="#slide" y="6" fill="#25379e"/>
+    <g clip-path="url(#frame)">
+      <use xlink:href="#slide" fill="url(#sky)"/>
+      <circle cx="-128" cy="-108" r="77" fill="url(#sun)"/>
+      <path d="M-300 151 -166 25Q-153 13 -140 24L-12 127V270H-300Z" fill="#e1f6ff"/>
+      <path d="M-153 19Q-147 19 -140 24L-19 121 -178 180Z" fill="url(#fold)"/>
+      <path d="M-240 258 58 -92Q72 -108 88 -92L300 100V262Z" fill="url(#snow)"/>
+      <path d="M73 -100Q80 -100 88 -92L300 100V237L-46 224 105 35 34 60Z" fill="url(#fold)"/>
+      <path d="M-298 130Q-211 110 -71 167L168 268H-298Z" fill="#4aa7fc"/>
+      <path d="M-300 258Q-103 151 76 126Q209 107 300 39V270H-300Z" fill="url(#ridge)"/>
+    </g>
+    <use xlink:href="#slide" fill="none" stroke="url(#edge)" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1080" viewBox="0 0 1440 1080">
+<defs>
+ <linearGradient id="wood" x2=".25" y2="1"><stop stop-color="#5b6878"/><stop offset="1" stop-color="#293543"/></linearGradient>
+ <linearGradient id="paper" x2="1" y2=".5"><stop stop-color="#eddfbd"/><stop offset="1" stop-color="#c6ac86"/></linearGradient>
+ <path id="card" d="M188 203L1094 61 1360 718 333 1011Z"/>
+</defs>
+<rect width="1440" height="1080" fill="url(#wood)"/>
+<g transform="translate(-322 108) rotate(9)">
+ <rect x="6" y="17" width="1100" height="726" fill="#151d28" opacity=".46"/>
+ <rect width="1100" height="726" fill="url(#paper)"/>
+ <path d="M0 726L460 290 620 290 1100 726Z" fill="#c5a880"/>
+ <path d="M0 0L510 480Q548 508 589 480L1100 0Z" fill="#ad9274"/>
+ <path d="M0 0L510 465Q548 494 589 465L1100 0Z" fill="#e8d3ad"/>
+</g>
+<use xlink:href="#card" transform="translate(4 24)" fill="#0f1823" opacity=".42"/>
+<use xlink:href="#card" transform="translate(1 7)" fill="#cfc4b6"/>
+<use xlink:href="#card" fill="#fcf7ec"/>
+<g transform="translate(844 967) rotate(-12)">
+ <path d="M0 10L90 -13H780V36H90Z" fill="#17212f" opacity=".45"/>
+ <path d="M0 0L90 -23H780V23H90Z" fill="#e9bd8a"/>
+ <path d="M0 0L25 -6V6Z" fill="#192335"/>
+ <path d="M90 -23Q75 -15 90 -8Q74 1 90 9Q75 16 90 23H780V-23Z" fill="#d44f37"/>
+ <path d="M90 -23Q75 -15 90 -8H780V-23Z" fill="#f38459"/>
+ <path d="M90 9Q75 16 90 23H780V9Z" fill="#972f27"/>
+</g></svg>

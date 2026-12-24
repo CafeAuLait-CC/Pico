@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="790" viewBox="0 0 1120 790">
+<rect width="1120" height="790" fill="#fff"/>
+<g font-family="Helvetica Neue,PingFang SC,sans-serif" fill="#24252a">
+<text x="84" y="130" font-weight="bold" font-size="62">个人订单</text>
+<text x="88" y="209" font-size="34" fill="#555863">Pico Studio</text>
+<path d="M84 264H1036M84 602H1036" stroke="#e2e2e4" stroke-width="3"/>
+<g font-size="42">
+<text x="86" y="354">订单编号 2026 0914 1635</text>
+<text x="86" y="446">联系邮箱 studio@example.com</text>
+<text x="86" y="538">订单状态 已完成</text>
+<text x="86" y="702" fill="#414e63">https://example.com/orders</text>
+</g></g></svg>

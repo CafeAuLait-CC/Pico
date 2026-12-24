@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="540" viewBox="0 0 440 540">
+<defs>
+ <radialGradient id="skin" cx=".39" cy=".39" r=".64">
+   <stop stop-color="#fff1d5"/><stop offset=".6" stop-color="#ebb492"/><stop offset=".92" stop-color="#bd745b"/><stop offset="1" stop-color="#824d42"/>
+ </radialGradient>
+ <radialGradient id="iris"><stop stop-color="#0d1016"/><stop offset=".44" stop-color="#101017"/><stop offset=".65" stop-color="#865843"/><stop offset="1" stop-color="#342021"/></radialGradient>
+ <radialGradient id="shade"><stop stop-color="#84503a" stop-opacity=".85"/><stop offset="1" stop-color="#84503a" stop-opacity="0"/></radialGradient>
+ <g id="eye">
+   <ellipse cx="157" cy="221" rx="66" ry="53" fill="url(#shade)"/>
+   <path d="M94 195 Q119 161 196 188 L194 198 Q124 179 94 195" fill="#392727"/>
+   <path d="M116 224 Q149 190 192 225 Q151 243 116 224" fill="#fffaf2"/>
+   <circle cx="155" cy="219" r="14" fill="url(#iris)"/>
+   <circle cx="150" cy="214" r="3.2" fill="white"/>
+   <path d="M113 224 Q151 188 192 225 Q151 197 113 224" fill="#30231f"/>
+   <path d="M119 232 Q144 252 184 232" fill="none" stroke="#b56e54" stroke-width="2"/>
+ </g>
+</defs>
+<rect width="440" height="540" fill="#c8d6e1"/>
+<path d="M0 540V491L150 418H290L440 491V540" fill="#293549"/>
+<path d="M152 345H288L302 433Q220 545 138 433Z" fill="#b77656"/>
+<ellipse cx="220" cy="183" rx="162" ry="173" fill="#382b2c"/>
+<ellipse cx="76" cy="259" rx="20" ry="51" fill="#c3866a"/>
+<ellipse cx="364" cy="259" rx="20" ry="51" fill="#c3866a"/>
+<path d="M76 202 Q66 55 219 53 Q372 55 364 206 L348 313 Q335 360 256 409 Q221 426 184 409 Q102 360 92 313Z" fill="url(#skin)"/>
+<path d="M70 269 Q38 77 137 41 Q288-44 353 95 Q390 146 367 255 L344 166 Q310 151 278 79 Q219 122 106 134Z" fill="#302329"/>
+<use href="#eye"/><use href="#eye" transform="translate(440 0) scale(-1 1)"/>
+<ellipse cx="228" cy="285" rx="48" ry="26" fill="url(#shade)"/>
+<path d="M222 200 Q237 265 252 280 Q249 305 216 293" fill="#ce8866"/>
+<ellipse cx="215" cy="271" rx="26" ry="23" fill="url(#skin)"/>
+<ellipse cx="201" cy="289" rx="8" ry="4" fill="#703d34"/><ellipse cx="238" cy="289" rx="8" ry="4" fill="#703d34"/>
+<ellipse cx="222" cy="358" rx="55" ry="17" fill="url(#shade)"/>
+<path d="M159 330 Q206 317 220 323 Q234 317 281 330 Q219 376 159 330" fill="#bb645a"/>
+<path d="M161 331 Q219 338 279 331" fill="none" stroke="#612f28" stroke-width="3"/>
+<path d="M205 343H233" stroke="#edaba0" stroke-width="4"/>
+</svg>

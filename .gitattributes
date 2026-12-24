@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+# Some translations end with a space before an interpolated value.
+i18n/*.tsv text eol=lf whitespace=-blank-at-eol
+*.png binary
+*.heic binary

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320">
+ <rect width="800" height="320" fill="white"/>
+ <g font-family="Helvetica Neue, PingFang SC, sans-serif" font-size="55" fill="#212126">
+  <text x="80" y="110">图片处理工具</text>
+  <text x="80" y="245">Pico Studio 12345</text>
+ </g>
+</svg>

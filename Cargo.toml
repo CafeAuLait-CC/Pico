@@ -1,0 +1,52 @@
+[package]
+name = "pico"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+pico-i18n = { path = "i18n" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+async-channel = "2"
+url = "2"
+fontdb = "0.24"
+ttf-parser = "0.25"
+unicode-segmentation = "1.12"
+gpui = "0.3"
+gpui_platform = { version = "0.3", features = ["font-kit", "runtime_shaders", "x11", "wayland"] }
+png = "0.18"
+gif = "0.14.2"
+image-webp = "0.2.5"
+moxcms = "0.8.2"
+tiff = {version="0.11.3", default-features=false}
+base64 = "0.23"
+percent-encoding = "2"
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp", "ico", "tiff"] }
+resvg = "0.51"
+vtracer = "1"
+tempfile = "3"
+rayon = "1"
+webp = { version = "0.3", default-features = false }
+roxmltree = "0.21"
+flate2 = "1"
+crc32fast = "1"
+qrcode = { version = "0.14", default-features = false }
+
+[profile.dev]
+debug = 0
+
+[profile.dev.package.image]
+opt-level = 2
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-core-foundation = { version = "0.3.2", default-features = false, features = ["std","CFData","CFDictionary","CFNumber","CFString","CFPreferences","CFCGTypes"] }
+objc2-core-graphics = { version = "0.3.2", default-features = false, features = ["std","CGBitmapContext","CGContext","CGImage","CGColorSpace","CGDataProvider","CGPDFPage","CGPDFDocument"] }
+objc2-image-io = { version = "0.3.2", default-features = false, features = ["std","CGImageSource","CGImageDestination","CGImageProperties","objc2-core-graphics"] }
+
+[build-dependencies]
+cc = "1"
+
+[features]
+ui-tests = ["gpui/test-support", "gpui_platform/test-support"]

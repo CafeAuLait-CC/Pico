@@ -1,0 +1,2694 @@
+文稿已水平	Already level
+还原	Restore
+选区为空	Empty selection
+图形	Shape
+已停止导出	Export stopped
+找不到主图	Missing main image
+缺少宽度	Missing width
+缺少高度	Missing height
+路径无效	Invalid path
+矢量换色	Vector Colors
+适宽	Fit Width
+适高	Fit Height
+适应宽度	Fit Width
+适应高度	Fit Height
+适应窗口	Fit Window
+容差	Tolerance
+文件过大	File too large
+已停止拼接	Stitching stopped
+浏览图片	Browse
+换色抠图	Recolor & Cutout
+透明度	Opacity
+多尺寸导出	Export Sizes
+多色替换	Replace Colors
+提取线稿	Extract Lines
+裁剪旋转	Crop & Rotate
+图片切分	Slices
+调整尺寸	Resize
+色彩调整	Adjust Color
+局部处理	Retouch
+局部画笔	Brush
+画布与背景	Canvas & Background
+轮廓描边	Outline
+图像标注	Annotate
+添加水印	Watermark
+添加贴图	Add Overlay
+旋转与校正	Straighten & Correct
+提取文字	Recognize Text
+图像滤镜	Filters
+编辑历史	History
+图片差异	Compare Images
+导出图片	Export Image
+不限	Any
+自动	Auto
+原图	Original
+背景调整	Background
+颜色替换	Replace Color
+主体抠图	Isolate Subject
+透明抠图	Cutout
+替换背景	Replace Background
+应用蒙版	Apply Mask
+调整透明度	Adjust Opacity
+颜色转透明	Color to Alpha
+图片对比	Compare Images
+矢量贴图	Vector Overlay
+移动选区	Move Selection
+复制选区	Copy Selection
+贴图	Overlay
+水印	Watermark
+修改标注	Edit Annotations
+标注	Annotate
+矢量标注	Vector Annotations
+裁剪	Crop
+矢量裁剪	Vector Crop
+定尺寸裁剪	Fixed Crop
+圆形裁剪	Circle Crop
+调整构图	Reframe
+照片排版	Print Layout
+向左旋转	Rotate Left
+向右旋转	Rotate Right
+水平翻转	Flip Horizontal
+垂直翻转	Flip Vertical
+旋转	Rotate
+拉直	Straighten
+透视校正	Perspective
+局部调色	Local Color
+取样修补	Clone
+处理选区外	Outside Selection
+定点遮盖	Cover Area
+局部修补	Heal Area
+马赛克	Pixelate
+模糊	Blur
+实色遮盖	Cover
+擦除	Erase
+降噪	Denoise
+双色调	Duotone
+参考调色	Color Match
+限定色板	Palette
+暗角	Vignette
+锐化	Sharpen
+搜索	Search
+二维码内容	QR Content
+识别文字	Recognized Text
+水印文字	Watermark Text
+文件名	File Name
+标注文字	Label Text
+缺少帧数据	Missing frame data
+已停止取帧	Frame extraction stopped
+缺少起始帧	Missing first frame
+已停止播放	Playback stopped
+未选取画面	No frames selected
+帧	Frame
+内置示例	Sample
+默认字体	Default Font
+最近打开	Open Recent
+文件	File
+新建窗口	New Window
+新建画布…	New Canvas…
+制作副本	Duplicate
+打开图片…	Open Image…
+上一张图片	Previous Image
+下一张图片	Next Image
+打开示例	Open Sample
+批量处理	Batch
+拼接图片	Join Images
+制作动图	Make Animation
+导出设置	Export Settings
+另存为…	Save As…
+图片信息	Image Info
+关闭窗口	Close Window
+编辑	Edit
+撤销	Undo
+重做	Redo
+复制图片	Copy Image
+粘贴为贴图	Paste as Overlay
+复制调整	Copy Adjustments
+粘贴调整	Paste Adjustments
+应用调整	Apply Adjustments
+还原原图	Revert to Original
+图像	Image
+显示	View
+语言	Language
+跟随系统	System Default
+外观	Appearance
+浅色	Light
+深色	Dark
+查找工具…	Find Tools…
+使用指南	User Guide
+放大	Zoom In
+缩小	Zoom Out
+实际大小	Actual Size
+查看调整前	Show Before
+分屏对比	Split View
+色彩模式	Color Model
+色彩描述	Color Profile
+位深	Bit Depth
+分辨率	Resolution
+相机厂商	Camera Make
+相机型号	Camera Model
+软件	Software
+拍摄时间	Date Taken
+镜头	Lens
+焦距	Focal Length
+光圈	Aperture
+快门	Shutter
+正在粘贴	Pasting
+无效页码	Invalid page number
+页面	Page
+未导出页面	No pages exported
+人脸	Face
+条码	Barcode
+缺少帧时长	Missing frame duration
+切片	Slice
+已停止识别	Recognition stopped
+主体	Subject
+已是第一张	Already at the first image
+正在停止…	Stopping…
+停止导出	Stop Export
+正在停止	Stopping
+正在压缩	Compressing
+正在打开	Opening
+原图分页	Original Pages
+取消	Cancel
+正在复制	Copying
+选区	Selection
+副本	Copy
+蒙版	Mask
+已复制蒙版	Mask copied
+正在应用	Applying
+正在恢复	Restoring
+放弃修改	Discard Changes
+打开图片	Open Image
+选择图片	Choose Image
+剪贴板	Clipboard
+用作水印	Use as Watermark
+选作背景	Use as Background
+选择背景图	Choose Background
+正在编码	Encoding
+对比	Compare
+正在导出	Exporting
+已导出	Exported
+选择蒙版	Choose Mask
+导入蒙版…	Import Mask…
+粘贴蒙版	Paste Mask
+更换	Change
+粘贴	Paste
+移除	Remove
+亮度	Brightness
+反相	Invert
+彩色图	Color
+黑白蒙版	B&W Mask
+反向蒙版	Inverted Mask
+预览蒙版	Preview Mask
+透明通道	Alpha
+不透明阈值	Opacity Threshold
+去小块	Remove Specks
+像素及以下	px or smaller
+关闭	Off
+白边	White
+黑边	Black
+去色强度	Decontaminate
+黑白	B&W
+叠红	Red
+叠蓝	Blue
+计算中…	Calculating…
+已选全图	All selected
+定位选区	Zoom to Selection
+定位外部	Zoom to Outside
+复制蒙版	Copy Mask
+选区换色	Recolor Selection
+复制选区外	Copy Outside
+棋盘格	Checkerboard
+白色底	White
+深色底	Dark
+纯色底	Solid
+仅预览	Preview Only
+白色	White
+自定	Custom
+上一页	Previous
+下一页	Next
+复用裁剪框	Reuse Crop
+按比例	Relative
+固定框	Fixed
+裁四边	Insets
+不旋转	None
+左转	Left
+右转	Right
+不翻转	None
+全部	All
+仅横图	Landscape
+仅竖图	Portrait
+原样	As Is
+旋转与翻转	Rotate & Flip
+自动拉直	Straighten
+彩色	Color
+灰度	Gray
+文稿校正	Document Correction
+文档去阴影	Remove Shadows
+墨色深度	Ink Density
+撤销移出	Undo Removal
+标记移出	Mark to Remove
+保留此项	Keep This
+返回队列	Back to Queue
+从队列移除	Remove from Queue
+保留	Keep
+只留此项	Keep Only This
+改留此项	Keep This Instead
+恢复去重	Reset Selection
+全部保留	Keep All
+批量转换	Convert
+排列方式	Layout
+竖向	Vertical
+横向	Horizontal
+网格	Grid
+长截图	Screenshots
+等宽方格	Equal Cells
+等高分行	Justified Rows
+每行约几张	Target per Row
+每行图片数	Images per Row
+完整显示	Fit
+铺满方格	Fill
+全部居中	Center All
+图片题注	Captions
+无	None
+编号	Number
+两者	Both
+首图	First Image
+底色	Background
+黑色	Black
+透明	Transparent
+按名称	By Name
+倒序	Reverse
+读取失败	Read failed
+正在识别	Detecting
+正在拼接	Joining
+停止识别	Stop Detection
+停止拼接	Stop Joining
+导出动图…	Export Animation…
+生成拼图	Create Collage
+返回编辑器	Back to Editor
+清空	Clear
+添加图片…	Add Images…
+动图格式	Format
+播放方式	Playback
+循环	Loop
+单次	Once
+往返	Bounce
+恢复默认	Defaults
+居中裁切	Center Crop
+暂停	Pause
+播放	Play
+空格播放	Space to Play
+原名	Name
+序号	Index
+目录	Folder
+起始	Start
+位数	Digits
+当前预览	Current Preview
+正在预览	Previewing
+返回列表	Back to List
+并排	Side by Side
+导出预览	Export Preview
+上一张	Previous
+下一张	Next
+未写入文件	Not saved
+复制结果	Copy Result
+编辑结果	Edit Result
+退出方案	Close Preset
+载入方案…	Load Preset…
+保存方案…	Save Preset…
+选择方案	Choose Preset
+已停止检查	Check stopped
+等比缩放	Proportional
+固定宽高	Fixed Size
+长边	Long Edge
+短边	Short Edge
+宽度	Width
+高度	Height
+原大	Original
+宽	W
+高	H
+方形	Square
+横屏	Landscape
+竖屏	Portrait
+头像	Avatar
+完整留边	Fit
+裁切铺满	Fill
+圆形	Circle
+最近邻缩放	Nearest Neighbor
+留边方式	Padding
+左 / 上	Left / Top
+居中	Center
+右 / 下	Right / Bottom
+底色  #	Color  #
+正在更新…	Updating…
+水印预览	Watermark Preview
+向下滚动	Scroll Down
+向右滚动	Scroll Right
+上一处	Previous
+下一处	Next
+整张预览	Full Preview
+查看接缝	View Seams
+图片	Image
+设置…	Settings…
+添加水印…	Add Watermark…
+完成设置	Done
+文字	Text
+图片…	Image…
+颜色  #	Color  #
+单个	Single
+平铺	Tile
+靠左	Left
+靠右	Right
+顶部	Top
+中间	Middle
+底部	Bottom
+边距 %	Margin %
+添加图片	Add Images
+选择路径	Choose Location
+处理失败	Failed
+已停止	Stopped
+已完成	Done
+底色抠图	Remove Background
+渐变换色	Gradient
+当前抠图	Cutout
+当前换色	Recolor
+处理中	Processing
+含子目录…	Subfolders…
+撤销去重	Undo Deduplication
+检查重复	Find Duplicates
+查找相似	Find Similar
+复制错误	Copy Errors
+输出目录	Output Folder
+转换图片	Convert Images
+仅清理标签	Strip Metadata Only
+自动裁边	Auto Trim
+透明边缘	Transparent
+纯色边缘	Solid Color
+颜色容差	Color Tolerance
+透明阈值	Alpha Threshold
+单色	Mono
+像素原色	Pixel Colors
+颜色数量	Colors
+透明度阈值	Alpha Threshold
+去除杂点	Remove Noise
+快速无损	Fast Lossless
+优化无损	Optimized
+索引色	Indexed
+颜色上限	Max Colors
+无损	Lossless
+有损压缩	Lossy
+背景处理	Background
+取消导入	Cancel Import
+停止检查	Stop Checking
+返回设置	Back to Settings
+等待	Waiting
+处理中…	Processing…
+预览	Preview
+方图	Square
+图标	Icon
+新建画布	New Canvas
+背景	Background
+米白色	Ivory
+浅灰色	Light Gray
+深蓝色	Navy
+色值  #	Color  #
+创建画布	Create Canvas
+选择参考图	Choose Reference
+暂无上一步	No previous step
+前后对比	Before & After
+差异标记	Highlight Changes
+差异蒙版	Difference Mask
+对比叠图	Overlay Comparison
+参考图	Reference
+从剪贴板	Clipboard
+上一步	Previous Step
+同目录上张	Previous File
+同目录下张	Next File
+检查差异	Compare
+前后对比图	Before & After
+分割	Split
+左右	Horizontal
+上下	Vertical
+互换	Swap
+适应宽高	Fit to Size
+原始像素	Actual Pixels
+左上对齐	Top Left
+自动对齐	Auto Align
+标红	Highlight
+叠加	Overlay
+全图	Entire Image
+旋转角度	Angle
+边缘处理	Edges
+保持尺寸	Keep Size
+扩展	Expand
+显示参考线	Show Guides
+输出比例	Aspect Ratio
+边缘内缩	Inset
+镜像	Mirror
+虚化	Blur
+人像构图	Portrait Crop
+转为手动	Manual
+上一位	Previous
+下一位	Next
+合照	Group
+人像框占比	Face Size
+方形头像	Square Avatar
+自由	Free
+固定输出	Fixed Size
+交换宽高	Swap
+裁剪比例	Aspect Ratio
+宽比	Width Ratio
+高比	Height Ratio
+按人脸构图	Crop to Faces
+保留边距	Padding
+水平	Horizontal
+垂直	Vertical
+等比	Proportional
+铺满	Fill
+留边	Fit
+拉伸	Stretch
+2 倍	2×
+4 倍	4×
+水平位置	Horizontal Position
+垂直位置	Vertical Position
+背景虚化	Background Blur
+背景压暗	Darken Background
+常用尺寸	Presets
+缩放选项	Resampling
+像素图模式	Pixel Art
+高质量	High Quality
+原尺寸	Original Size
+偏差	Offset
+体积	Size
+未完成	Incomplete
+文件格式	File Format
+细节对照	Compare Details
+定位差异	Find Changes
+收起比较	Hide Comparison
+比较体积	Compare Sizes
+最高质量	Max Quality
+图像质量	Quality
+多尺寸图标	Icon Set
+位图描摹	Trace Bitmap
+路径颜色	Path Colors
+清除隐藏色	Clear Hidden RGB
+曲线	Curves
+精简	Simplify
+折线	Lines
+像素	Pixels
+页面大小	Page Size
+随图片	Image Size
+A4 自动	A4 Auto
+A4 纵向	A4 Portrait
+A4 横向	A4 Landscape
+小文件	Compact
+高清	High Res
+中英文	Chinese & English
+英文	English
+更新中	Updating
+导出后	After Export
+分层	Layered
+明暗阈值	Luminance Threshold
+更换参考图	Change Reference
+粘贴参考图	Paste Reference
+只调明暗	Light Only
+均衡	Balanced
+只调色彩	Color Only
+明暗	Light
+色彩	Color
+蓝印	Cyanotype
+海报	Poster
+图片主色	Image Colors
+共享色板	Shared Palette
+粘贴色值	Paste Colors
+添加	Add
+复制	Copy
+网点强度	Dot Intensity
+网点大小	Dot Size
+降噪强度	Noise Reduction
+压暗边缘	Darken Edges
+提亮边缘	Brighten Edges
+强度	Strength
+中心留白	Center Size
+恢复居中	Recenter
+模糊半径	Blur Radius
+色块大小	Block Size
+锐化强度	Sharpness
+效果	Effect
+暗部	Shadows
+亮部	Highlights
+混合强度	Blend
+配色	Colors
+描边宽度	Stroke Width
+只描外轮廓	Outer Edge Only
+描边颜色	Stroke Color
+预留题注区	Caption Space
+留白宽度	Padding
+左	Left
+右	Right
+上	Top
+下	Bottom
+圆角半径	Corner Radius
+投影	Shadow
+不透明度	Opacity
+柔化半径	Softness
+垂直偏移	Vertical Offset
+移除图片	Remove Image
+纯色	Solid
+渐变	Gradient
+线性	Linear
+径向	Radial
+方向角度	Angle
+起点	Start
+终点	End
+粘贴背景图	Paste Background
+完整	Fit
+背景模糊	Background Blur
+位置信息	Location
+当前尺寸	Current Size
+宽高比	Aspect Ratio
+透明像素	Transparent Pixels
+有	Yes
+图像类型	Image Type
+复制色值	Copy Color
+磁盘文件	Source File
+显示原文件	Show Original
+格式	Format
+文件大小	File Size
+显示副本	Show Copy
+返回编辑	Back to Editor
+画布背景	Canvas
+矩形	Rectangle
+画笔	Brush
+单张导出	Single Image
+切图	Slice
+位图换色	Raster Colors
+校正	Correct
+取消多边形	Cancel Polygon
+返回原选区	Back to Selection
+重置	Reset
+从选区新建	New from Selection
+闭合选区	Close Selection
+返回浏览	Back to Browse
+应用	Apply
+连通边缘	Edges Only
+取样区	Connected
+按色相	Hue
+按亮度	Luma
+已反选	Inverted
+掩码	Mask
+选取底色	Detect Background
+识别主体	Detect Subject
+选取区域	Select
+近白	Near White
+纯白	Pure White
+渐变底	Gradient
+取样色	Sampled Color
+涂选	Paint
+保护	Protect
+点击移除	Click to Remove
+匹配容差	Tolerance
+色相偏差	Hue Range
+亮度容差	Luma Range
+白色阈值	White Threshold
+保护色	Protected Colors
+点按移除	Click to Remove
+保护容差	Protection Range
+选区选项	Selection Options
+选取范围	Scope
+按颜色	Color
+容差过渡	Falloff
+反选	Invert
+显示掩码	Show Mask
+替换颜色	Replace Color
+图片背景	Image Background
+褪色	Desaturate
+背景曝光	Background Exposure
+效果选项	Effect Options
+抠图选项	Cutout Options
+填充选项	Fill Options
+渐变 · 	Gradient · 
+保留明暗	Keep Shading
+效果强度	Effect Strength
+抠图强度	Cutout Strength
+填充强度	Fill Strength
+边缘细调	Refine Edges
+已调整	Adjusted
+修边宽度	Edge Width
+选区扩缩	Expand / Contract
+贴合轮廓	Snap to Edge
+边缘羽化	Feather
+清理杂点	Denoise
+填小孔	Fill Holes
+更多工具	More Tools
+纸面线稿	Line Art
+原图底色	Paper Color
+滤掉浅色	Remove Lights
+实色阈值	Solid Threshold
+保留笔色	Original Ink
+统一颜色	One Color
+取消修改	Cancel Changes
+绘制	Draw
+选择移动	Select & Move
+删除	Delete
+复制一份	Duplicate
+置顶	Front
+置底	Back
+箭头	Arrow
+椭圆	Oval
+直线	Line
+荧光笔	Marker
+放大镜	Loupe
+箭头方向	Arrowheads
+正向	End
+反向	Start
+双向	Both
+线条样式	Line Style
+实线	Solid
+虚线	Dashed
+点线	Dotted
+标出尺寸	Show Dimensions
+尺寸字号	Label Size
+文字样式	Text Style
+普通	Plain
+描边	Stroke
+引线	Callout
+粗体	Bold
+左对齐	Align Left
+右对齐	Align Right
+画布居中	Center on Canvas
+底部居中	Bottom Center
+镜片直径	Lens Diameter
+放大倍数	Magnification
+填充形状	Fill Shape
+大小	Size
+线宽	Line Width
+替换图片…	Replace Image…
+选择图片…	Choose Image…
+粘贴新图	Paste Image
+移动	Move
+回到原位	Reset Position
+四角透视	Perspective
+二维码	QR Code
+每格像素	Pixels per Module
+去底色	Remove BG
+签名	Signature
+裁掉透明边	Trim Transparent Edges
+裁边后尺寸	Trimmed Size
+原始尺寸	Original Size
+原始大小	Actual Size
+适应画面	Fit
+水平镜像	Flip Horizontal
+只复制贴图	Copy Overlay
+更换图片…	Change Image…
+改用文字	Use Text
+边距	Margin
+间距	Spacing
+相对宽度	Relative Width
+正常	Normal
+正片叠底	Multiply
+滤色	Screen
+正放	Forward
+倒放	Reverse
+循环播放	Loop
+播放速度	Speed
+长边上限	Max Long Edge
+剪辑	Trim
+逐帧处理	Frame Effects
+裁剪画面	Crop Frame
+裁剪页面	Crop Page
+清除	Clear
+裁剪选段	Crop Clip
+完成裁剪	Done Cropping
+列数	Columns
+页	Page
+取帧	Frames
+另存动图	Save Animation
+拼帧图	Contact Sheet
+页面分辨率	Page Resolution
+帧范围	Frame Range
+导出为图片	Export Images
+当前帧	Current Frame
+当前页	Current Page
+从	From
+至	To
+每	Every
+帧选取一张	frames
+编辑当前帧	Edit Frame
+编辑当前页	Edit Page
+生成帧图	Make Sheet
+导出动图	Export Animation
+取消裁剪	Cancel Crop
+返回	Back
+播放选段	Play Clip
+分离图形	Separate Shapes
+返回调整	Back to Adjustments
+复制所选	Copy Selected
+复制这一张	Copy This
+单独编辑	Edit Separately
+合并为一张	Merge
+撤销合并	Undo Merge
+复制颜色	Copy Color
+加入色板	Add to Palette
+复制表格	Copy Table
+裁剪与旋转	Crop & Rotate
+换色与抠图	Recolor & Cutout
+调整颜色	Adjust Colors
+可选操作	Actions
+打印尺寸	Print Size
+一寸	1 inch
+二寸	2 inch
+6 寸	6 inch
+构图	Framing
+相纸排版	Print Layout
+单张	Single
+6 寸相纸	4 × 6 in
+裁切线	Cut Marks
+二维码预览	QR Preview
+生成二维码	Create QR Code
+石墨	Graphite
+藏蓝	Navy
+高纠错等级	High Error Correction
+创建图片	Create Image
+当前文字	Current Text
+修改为	Replace With
+上一行	Previous Line
+下一行	Next Line
+行	Rows
+列	Columns
+返回文字	Back to Text
+确认修改	Confirm
+分列	Split Column
+分行	Split Row
+重新排列	Reorder
+⌘Z 撤销	⌘Z Undo
+文字层	Text Layer
+批量选行	Select Lines
+收起	Collapse
+查找…	Find…
+含 @	With @
+网址	URLs
+长数字	Long Numbers
+识别语言	Language
+整理成表格	Make Table
+所选转表格	Table from Selection
+条	items
+取消选择	Deselect
+遮盖所选	Redact Selected
+遮盖所选行	Redact Lines
+突出所选	Highlight Selected
+突出所选行	Highlight Lines
+校对	Proofread
+处理方式	Treatment
+遮盖	Cover
+修补	Heal
+突出选区	Spotlight
+自动插值	Auto Heal
+点原图取样	Click to Sample
+取消取样	Cancel
+重新取样	Resample
+提亮	Lighten
+压暗	Darken
+曝光	Exposure
+对比度	Contrast
+阴影	Shadows
+高光	Highlights
+饱和度	Saturation
+色温	Temperature
+圈选	Lasso
+多边形	Polygon
+形状	Shape
+魔棒	Wand
+画笔直径	Brush Size
+边缘柔度	Softness
+选区形状	Selection Shape
+退一步	Step Back
+只涂相近色	Similar Colors Only
+魔棒容差	Wand Tolerance
+笔触容差	Brush Tolerance
+恢复	Restore
+复制遮盖框	Duplicate Box
+批量遮盖…	Batch Redact…
+框选人脸	Find Faces
+框选条码	Find Codes
+移除当前	Remove Current
+原色	Source
+恢复原色	Reset Color
+替换为	Replace With
+互换两色	Swap Colors
+替换列表	Replacements
+虚化留边	Blur Padding
+字体	Font
+本机字体	Installed Fonts
+浏览与编辑	Browse & Edit
+裁剪与打码	Crop & Redact
+调色	Adjust
+标注截图	Annotate Screenshots
+拉直与透视	Straighten & Perspective
+滤镜	Filters
+切分图片	Slice Images
+撤销与导出	Undo & Export
+压缩图片	Compress Images
+工具	Tools
+指南	Guide
+文字对比度	Text Contrast
+放大取色	Eyedropper
+像素网格	Pixel Grid
+看图模式	Viewer
+切片转动图	Animate Slices
+左右镜像	Flip Horizontal
+上下镜像	Flip Vertical
+魔棒选区	Magic Wand
+自由圈选	Freehand Lasso
+多边形选区	Polygon Selection
+圆形头像	Round Avatar
+调色曲线	Curves
+分色调节	Color Mixer
+自动白平衡	Auto White Balance
+反色	Invert Colors
+修补画笔	Healing Brush
+涂掉小污点	Remove Spots
+打马赛克	Pixelate Area
+自由旋转	Free Rotate
+图片降噪	Denoise Image
+添加文字	Add Text
+标注放大镜	Magnifier
+读取二维码	Read QR Code
+深色外观	Dark Mode
+浅色外观	Light Mode
+按留白拆分	Split at Gaps
+透明背景	Transparent
+纯色背景	Solid
+间隔 ≥	Gap ≥
+阈值	Threshold
+识别切片	Detect Slices
+同尺寸新增	Add Same Size
+合并上张	Merge Above
+合并下张	Merge Below
+动图	Animation
+上一帧	Previous Frame
+下一帧	Next Frame
+倒序播放	Reverse
+分页	Pages
+恢复原分割	Reset Splits
+分割方式	Split By
+宫格	Grid
+按高度	Height
+按宽度	Width
+横三格	3 Across
+竖三格	3 Down
+外边距	Margin
+每张高度	Slice Height
+每张宽度	Slice Width
+对齐留白	Snap to Gaps
+恢复等距	Equal Spacing
+选中区域	Selection
+全选	Select All
+多张图片	Multiple Images
+ · 黑底	 · Black
+ · 白底	 · White
+文字与背景	Text & Background
+衬白底	On White
+衬黑底	On Black
+普通文字	Body Text
+大号文字	Large Text
+通过 AA	AA Pass
+低于 AA	AA Fail
+色板	Palette
+收集颜色	Sample Colors
+制作色卡	Make Swatches
+黑场	Black Point
+中间调	Midtones
+白场	White Point
+通道	Channel
+整体	RGB
+红	Red
+绿	Green
+蓝	Blue
+输出	Output
+提暗部	Lift Shadows
+柔和	Soft
+增对比	Contrast
+压高光	Cut Highlights
+还原当前	Reset Channel
+色调	Tone
+色相	Hue
+输入亮度	Input Luma
+亮度分布	Histogram
+自动色阶	Auto Levels
+手动	Manual
+分色	Mixer
+白平衡	White Balance
+灰点取样	Sample Gray
+清除校正	Reset Balance
+红色	Red
+橙色	Orange
+黄色	Yellow
+绿色	Green
+青色	Cyan
+蓝色	Blue
+紫色	Purple
+洋红	Magenta
+选择色系	Color Range
+从图上选取	Pick from Image
+还原此色系	Reset Range
+色相偏移	Hue Shift
+明度	Lightness
+只保留此色	Keep Only This Hue
+方形图标	Square Icons
+指定长边	Long Edge
+倍率	Scale
+铺满裁切	Fill
+径向渐变	Radial Gradient
+线性渐变	Linear Gradient
+上一组	Previous Group
+下一组	Next Group
+还原位置	Reset Position
+上一个	Previous
+下一个	Next
+色标位置	Stop Position
+原图颜色	Original Colors
+单处	Single
+切到同色	All Matches
+显示此色	Show Color
+隐藏此色	Hide Color
+批量换色…	Batch Recolor…
+文件已移动	File moved
+无法读取	Unreadable
+调整前	Before
+缩略图	Thumbnails
+取样颜色	Sample Color
+目标颜色	Target Color
+数值	Value
+主色	Dominant
+填充	Fill
+取样	Sample
+取色	Pick
+删除标注	Delete Annotation
+选择字体	Choose Font
+从图中取色	Pick from Image
+移除颜色	Remove Color
+换色	Recolor
+尺寸	Resize
+局部	Retouch
+画布	Canvas
+识别	Text
+打开	Open
+批量	Batch
+应用并完成	Apply & Finish
+完成	Done
+导出切片	Export Slices
+导出	Export
+单点	Point
+矢量	Vector
+批量处理…	Batch Process…
+文件与编辑	File & Edit
+图像工具	Image Tools
+画布显示	Canvas View
+未选择尺寸	Select a size
+尺寸重复	Duplicate size
+多尺寸	Multiple Sizes
+原色不存在	Source color not found
+请先在编辑历史中复制一项调整	Copy an adjustment from History first
+请先应用或重置当前调整，再粘贴	Apply or reset your adjustments before pasting
+正在匹配 SVG 原色	Matching SVG colors
+当前图片已符合这些设置	These settings already match the image
+取样区域已接近中性灰	The sample is already neutral gray
+请先应用或重置当前预览	Apply or reset the preview first
+请打开 SVG 或 SVGZ 图片	Open an SVG or SVGZ image
+正在检查 SVG 底色	Checking SVG background
+正在定位矢量图形	Locating vector shape
+正在读取 SVG 颜色	Reading SVG colors
+最多保护四种颜色，点色块可移除	Protect up to four colors. Click a swatch to remove it.
+请先在图上点一下取色	Click the image to sample a color first
+图片亮度范围已足够或过于均匀	The tonal range is already wide or too uniform
+正在检查文字倾斜角	Checking text angle
+未找到清晰的文字行，请沿参考线手动拉直	No clear lines of text. Straighten along a guide manually.
+正在查找纸张	Finding paper edges
+已定位四角，可继续拖动调整	Corners found. Drag to refine them.
+正在本机查找人脸	Detecting faces on this Mac
+正在识别主体	Detecting subjects
+请至少保留一个主体	Keep at least one subject
+正在更新主体	Updating subjects
+正在检测背景	Detecting background
+正在估算白平衡	Estimating white balance
+未找到可靠的灰白区域，请手动取样	No reliable neutral area. Sample one manually.
+正在检测边缘	Detecting edges
+请先应用或重置当前调整	Apply or reset current adjustments first
+请先在历史中选中一组可修改的标注	Select editable annotations in History first
+这一步无法复用，可在编辑历史中选择其他调整	This step cannot be reused. Choose another in History.
+切片已达 400 张，请先删除部分选区	Limit of 400 slices reached. Delete some first.
+已清空切片，可用 ⌘Z 撤销	Slices cleared. Press ⌘Z to undo.
+已经选中全图	Entire image already selected
+当前窗口还未导出文件	No exports from this window yet
+选择主体存放位置	Choose a destination for the subjects
+请先输入文字	Enter text first
+画布放不下全部文字，请换行或缩短内容	Text exceeds the canvas. Add a line break or shorten it.
+独立图形超过 250 个，请提高透明阈值或去除小块	Over 250 shapes. Raise the alpha threshold or remove specks.
+没有可见图形，请降低透明阈值或去小块的像素数	No visible shapes. Lower the alpha threshold or speck size.
+请先选择图形	Select a shape first
+图形编号超出范围	Shape index out of range
+图形外框重叠过多，请先分区裁剪	Too many overlapping bounds. Crop into sections first.
+蒙版尺寸与图片不一致	Mask dimensions do not match the image
+请检查透明度参数	Check opacity settings
+不能覆盖输入图片	Cannot overwrite the input image
+目标文件已存在	Destination file already exists
+文件大小上限必须大于零	Size limit must be positive
+需要再次压缩，但无法缓存动图，请先减小长边	Cannot cache animation for another pass. Reduce the long edge.
+未能缓存动图	Cannot cache animation
+无法在保留帧数的情况下满足大小限制，请提高上限或缩短选段	Cannot keep all frames within the limit. Raise it or shorten the clip.
+WebP 数值越界	WebP value out of range
+WebP 动图长边不能超过 16383 像素，请缩小尺寸	Animated WebP supports up to 16,383 px per side. Resize first.
+帧时长超出 WebP 范围，请减小取帧间隔	Frame duration exceeds the WebP limit. Sample more often.
+无效的 WebP 帧	Invalid WebP frame
+WebP 动图超过 4 GB，请缩小尺寸或缩短选段	Animated WebP exceeds 4 GB. Resize or shorten the clip.
+最长边必须大于零	Long edge must be positive
+请选择 2 至 128 张图片	Choose 2–128 images
+帧时长与图片数量不符	Frame durations do not match the image count
+帧号超出范围	Frame index out of range
+画面尺寸不一致	Frame dimensions differ
+帧时长超出 GIF 范围，请减小取帧间隔	Frame duration exceeds the GIF limit. Sample more often.
+帧时长超出 APNG 范围，请减小取帧间隔	Frame duration exceeds the APNG limit. Sample more often.
+系统不支持此图片	Image unsupported by this system
+系统无法解码此照片	The system cannot decode this photo
+主图索引异常	Invalid primary image index
+无法读取照片信息	Cannot read photo information
+sRGB 色彩空间不可用	sRGB color space unavailable
+无法创建照片缓存	Cannot create photo buffer
+图像完全透明或系统解码器不可用	Image is transparent or the system decoder is unavailable
+无法读取照片	Cannot read photo
+无法读取缩略图	Cannot read thumbnail
+缩略图尺寸无效	Invalid thumbnail dimensions
+无法创建 sRGB 色彩空间	Cannot create sRGB color space
+无法分配 HEIC 输出	Cannot allocate HEIC output
+无法准备 HEIC 图片	Cannot prepare HEIC image
+无法生成 HEIC 图像	Cannot create HEIC image
+本机缺少 HEIC 编码器	No HEIC encoder on this device
+系统无法编码此 HEIC 图片，请尝试其他尺寸或格式	Cannot encode HEIC. Try another size or format.
+HEIC 编码未完成	HEIC encoding incomplete
+遮盖范围为空或超出图片边界	Cover area is empty or outside the image
+结果完全透明	Result is fully transparent
+裁剪框不在样图内	Crop is outside the sample
+无效的输出目录	Invalid output folder
+无效的相对目录	Invalid relative folder
+自动裁边参数超出范围	Trim settings out of range
+裁边后没有可见内容，请降低颜色容差	Nothing visible after trimming. Lower the color tolerance.
+裁边后没有可见内容，请降低透明阈值	Nothing visible after trimming. Lower the alpha threshold.
+序号位数应为 1 到 8	Use 1–8 digits for the index
+文件名不能为空或只含路径标记	Enter a valid file name, not a path marker
+文件名不能包含斜线、冒号或控制字符	File names cannot contain slashes, colons or control characters
+文件名过长，请缩短后再试	File name too long. Shorten it and retry.
+展开后的水印须为 1 到 256 个字符	Expanded watermark must contain 1–256 characters
+水印不能包含换行或控制字符	Watermarks cannot contain line breaks or control characters
+无法确定原文件名	Cannot determine the original file name
+序号超出范围	Index out of range
+无法确定上级目录	Cannot determine the parent folder
+请使用完整的原名、序号或目录占位符	Use complete {name}, {index} or {folder} tokens
+方案最多包含 64 步	A preset can contain up to 64 steps
+文稿墨色深度无效	Invalid document ink density
+无效的等比缩放尺寸	Invalid proportional size
+无效的尺寸设置	Invalid size settings
+换色参数无效或使用了单图取样区	Invalid recoloring settings or an image-specific sample area
+无效的质量、分辨率或文件大小限制	Invalid quality, resolution or size limit
+无效的索引色或描摹参数	Invalid indexed color or tracing settings
+无效的 PDF 设置	Invalid PDF settings
+命名参数无效	Invalid naming settings
+方案不嵌入图片，请先取消勾选图片水印	Presets cannot embed images. Disable the image watermark first.
+文字水印参数无效	Invalid text watermark settings
+方案超过 256 KB	Preset exceeds 256 KB
+无法解析 Pico 批量方案	Cannot parse this Pico batch preset
+此方案版本暂不支持	Unsupported preset version
+请选择批量方案文件	Choose a batch preset file
+无效的缩放尺寸	Invalid resize dimensions
+指定取样点不适用于批量处理	Sample points cannot be used in batches
+处理结果完全透明，已跳过	Fully transparent result skipped
+请选择铺满或留边	Choose Fill or Fit
+修补不支持反选	Healing does not support inverted selections
+选区超出图片范围	Selection outside image
+画笔位置超出图片范围	Brush outside image
+需要至少三个不共线的顶点，按 Esc 可取消	Use at least three points that form a triangle. Esc cancels.
+请把起点拖到可见颜色上，或关闭「只涂相近色」	Start on a visible color or turn off Similar Colors Only
+调整图片后可对比效果	Edit the image to compare changes
+请选取有颜色的不透明区域	Choose an opaque area with color
+请选取未过曝且有细节的灰白区域	Choose a neutral area with detail and no blown highlights
+请选择有可见纹理的位置	Choose an area with visible texture
+透明像素没有可见原色	Transparent pixels have no visible source color
+请点击已识别的主体，或使用右侧编号	Click a detected subject or its number on the right
+请先用涂选画出需要处理的位置	Paint over the area to edit first
+请从可见颜色上开始这一笔	Start the stroke on a visible color
+请点击原图里可见的颜色	Click a visible color in the original
+最多同时取 6 个样本，点击附加色块可移除	Up to six samples. Click an extra swatch to remove it.
+请拖动围出一块区域	Drag to enclose an area
+请指定一个新文件，保留原图和已有副本	Choose a new file to keep the original and existing copies
+磁盘文件的格式已更改，请重新打开	The file format changed on disk. Reopen it.
+仅支持 JPEG、PNG 或 WebP	Use JPEG, PNG or WebP
+文件不完整或数据长度异常	Incomplete file or invalid data length
+JPEG 缺少结束标记	Missing JPEG end marker
+JPEG 缺少标记	Missing JPEG marker
+无效的 JPEG 标记	Invalid JPEG marker
+JPEG 缺少图像数据	Missing JPEG image data
+不支持的 JPEG 分段	Unsupported JPEG segment
+JPEG 分段长度错误	Invalid JPEG segment length
+含多张图像或增益图，请用普通导出	Multiple images or gain maps detected. Use standard export.
+PNG 数据校验失败	PNG checksum failed
+PNG 缺少文件头	Missing PNG header
+PNG 文件头错误	Invalid PNG header
+PNG 没有完整像素数据	Incomplete PNG pixel data
+动图请先取帧	Extract a frame first
+PNG 包含不支持的数据块	Unsupported PNG chunk
+WebP 文件头错误	Invalid WebP header
+WebP 扩展头错误	Invalid extended WebP header
+WebP 图像数据异常	Invalid WebP image data
+WebP 缺少图片	Missing WebP image
+请检查拼图总宽与外边距	Check the total width and margin
+请减少间距或增加拼图总宽	Reduce spacing or increase the total width
+图片比例或题注与总宽不匹配，请调整宽度、间距或关闭题注	Images or captions do not fit. Adjust width or spacing, or turn off captions.
+图片过窄，请增加拼图总宽	Image too narrow. Increase the total width.
+拼图过大，请减少图片数量或缩小总宽	Collage too large. Use fewer images or reduce the width.
+一次可拼接 1 至 128 张图片	Join 1–128 images at a time
+列数或间距超出范围	Columns or spacing out of range
+图片圆角应在 0% 到 50% 之间	Corner radius must be 0–50%
+请缩小拼接尺寸	Reduce the output dimensions
+显示题注时，请将方格边长调至至少 96 像素	Use cells of at least 96 px for captions
+拼图过长，请缩小尺寸或减少图片数量	Collage too long. Reduce dimensions or image count.
+拼图过大，请缩小尺寸	Collage too large. Reduce dimensions.
+文件列表已更改	File list changed
+色板文本过长，最多 64 KB	Palette text exceeds 64 KB
+合并后超过 8 种颜色，请移除几种再粘贴	More than eight colors combined. Remove some before pasting.
+请粘贴 HEX 色值或含 # 色值的 CSS	Paste hex colors or CSS containing # colors
+请使用 3、4、6 或 8 位十六进制色值	Use a 3-, 4-, 6- or 8-digit hex color
+没有找到可用的 HEX 色值	No valid hex colors found
+请先收集 1 至 8 种颜色	Collect 1–8 colors first
+无法可靠对齐，请在原始像素模式下手动调整位置	Cannot align reliably. Adjust manually in Actual Pixels.
+比较的尺寸不同	Comparison sizes differ
+图片过窄或分隔位置超出范围	Image too narrow or divider out of bounds
+对比图过大，请缩小当前图片或改用分割视图	Comparison too large. Resize the image or use Split.
+参考图与画面没有重叠	Reference does not overlap the image
+对比图尺寸已变化，请重新选择	Comparison dimensions changed. Select again.
+调色板颜色数量须在 2 至 256 之间	Palette size must be 2–256
+文件大小上限至少为 1 KB	File limit must be at least 1 KB
+有损 WebP 的宽和高不能超过 16383 像素	Lossy WebP supports up to 16,383 px per side
+保持原尺寸时无法满足上限，请允许缩小或提高上限	Allow downscaling or raise the limit to keep the current size
+无法满足大小上限，请提高上限	Cannot meet the size limit. Raise it and retry.
+请输入 3 或 6 位十六进制颜色	Enter a 3- or 6-digit hex color
+未检测到人脸，可手动拖动裁剪框	No faces found. Drag the crop manually.
+人像范围无效	Invalid portrait area
+尺寸须在 1 至 32768 之间，总像素不超过 6400 万	Use 1–32,768 px per side and up to 64 MP total
+选区超出图片边界	Selection outside image bounds
+矢量换色需要原始 SVG	Vector recoloring requires the original SVG
+整张图片均为透明	Image is fully transparent
+提取透明通道	Extract Alpha
+旋转 180°	Rotate 180°
+裁去透明边缘	Trim Transparent Edges
+搜索中英文字体名…	Find a font by name…
+在指南中搜索…	Search the guide…
+搜索工具或输入 800×600…	Search tools or enter 800×600…
+输入文字或网址	Enter text or a URL
+输入水印文字	Enter watermark text
+输入文件名，不含扩展名	File name without extension
+输入单元格文字	Enter cell text
+输入这一行的文字	Enter line text
+查找关键词…	Find text…
+输入标注文字	Enter annotation text
+图案、滤镜或内嵌图片无法统一跟随文字颜色，请关闭此选项或改用单色描摹	Patterns, filters and embedded images cannot inherit text color. Turn this off or use mono tracing.
+蒙版使用渐变，请改用单色描摹	Gradient mask detected. Use mono tracing.
+转换后的 SVG 超过 32 MB	Converted SVG exceeds 32 MB
+没有可跟随文字颜色的路径，请检查图形或描摹阈值	No paths can inherit text color. Check the shapes or threshold.
+ICNS 颜色通道不完整	Incomplete ICNS color channel
+ICNS 通道长度错误	Invalid ICNS channel length
+ICNS 重复段长度错误	Invalid ICNS run length
+ICNS 头部不完整	Incomplete ICNS header
+无效 ICO 文件	Invalid ICO file
+ICO 目录不完整	Incomplete ICO directory
+ICO 内容不完整	Incomplete ICO data
+未找到对应尺寸的图标	Icon size not found
+无效 ICNS 文件	Invalid ICNS file
+ICNS 文件长度不匹配	Incorrect ICNS file length
+ICNS 条目过多	Too many ICNS entries
+ICNS 条目长度无效	Invalid ICNS entry length
+此 ICNS 没有支持的 PNG 或 ARGB 图标	No supported PNG or ARGB icons in this ICNS file
+图标未使用 PNG 编码	Icon is not PNG encoded
+图标尺寸与条目不一致	Icon dimensions do not match the entry
+SVG 超过 32 MB	SVG exceeds 32 MB
+SVGZ 超过 32 MB	SVGZ exceeds 32 MB
+SVGZ 压缩数据无效	Invalid SVGZ compressed data
+SVGZ 展开后超过 32 MB	Expanded SVGZ exceeds 32 MB
+SVGZ 含额外压缩段或尾部数据	Extra compressed streams or trailing data in SVGZ
+不支持嵌套压缩的 SVGZ	Nested SVGZ compression unsupported
+PNG 超过 256 MB	PNG exceeds 256 MB
+隔行 PNG 和动图仍须符合普通打开的尺寸限制	Interlaced PNGs and animations are subject to standard image size limits
+PNG 像素数据不完整	Incomplete PNG pixels
+PNG 行长度异常	Invalid PNG row length
+PNG 颜色格式异常	Invalid PNG color format
+无法将照片颜色转换到 sRGB	Cannot convert photo colors to sRGB
+PNG 行数异常	Invalid PNG row count
+单页过大，请增加分割线	Page too large. Add more splits.
+分页范围或顺序异常	Invalid page range or order
+请选取 PNG 长截图	Choose a long PNG screenshot
+请选择非隔行的静态 PNG	Choose a static, non-interlaced PNG
+请选择竖向长图	Choose a tall image
+请先校正 PNG 原图方向	Correct the PNG orientation first
+无法读取 PNG	Cannot read PNG
+原图单边最多 65535 像素，总像素最多 2.56 亿	Source limit is 65,535 px per side and 256 MP total
+请选择不超过 256 MB 的图片	Choose an image up to 256 MB
+缺少 SVG 根元素	Missing SVG root
+SVG 画布不完整	Incomplete SVG canvas
+SVG 缺少结束标记	Missing SVG closing tag
+SVG 内容不完整	Incomplete SVG data
+没有可见像素	No visible pixels
+透明度蒙版过大，请减少杂点或缩小图片	Alpha mask too large. Reduce noise or resize.
+SVG 超过 32 MB，请减少杂点或缩小图片	SVG exceeds 32 MB. Reduce noise or resize.
+未找到轮廓，请降低去噪或调整阈值	No outlines found. Reduce denoising or adjust the threshold.
+描摹失败，请调整参数	Tracing failed. Adjust the settings.
+无法设置单色描摹颜色	Cannot set mono trace color
+无法确定 SVG 画布大小	Cannot determine SVG dimensions
+请选择普通文件	Choose a regular file
+读取期间文件发生变化，请重试	File changed while reading. Retry.
+文件超过 256 MB	File exceeds 256 MB
+无法识别图片格式	Unknown image format
+SVG 预览区域超出画布	SVG preview outside canvas
+无法生成 SVG 画布	Cannot generate SVG canvas
+SVG 根元素不完整	Incomplete SVG root
+转换后的 SVG 超过 32 MB，请选择其他格式	Converted SVG exceeds 32 MB. Choose another format.
+无法建立 SVG 画布	Cannot create SVG canvas
+SVG 渲染失败	SVG rendering failed
+请将打印分辨率设为 1 到 2400 DPI	Set print resolution to 1–2400 DPI
+ICO 最大尺寸为 256 × 256	Maximum ICO size is 256 × 256
+无效的输出文件名	Invalid output file name
+同名文件过多	Too many files with this name
+请选择有效的输出文件夹	Choose a valid output folder
+无法创建输出文件夹	Cannot create output folder
+同名文件夹过多，请更换导出位置	Too many folders with this name. Choose another location.
+无效的文件名	Invalid file name
+渐变方向或中心超出范围	Gradient angle or center out of range
+解码缓冲区过大	Decoder buffer too large
+缺少帧控制信息	Missing frame control data
+帧范围超出画布	Frame outside canvas
+帧像素不完整	Incomplete frame pixels
+调色板解码失败	Palette decoding failed
+动图是位图，无法应用矢量换色	Vector recoloring is unavailable for raster animations
+逐帧裁边会改变画布大小，请选择其他调整	Trimming frames changes canvas size. Choose another adjustment.
+参考调色需先选一帧作为基准	Choose a reference frame for color matching first
+无法复用底色	Cannot reuse background color
+逐帧处理最多 8 步，请先移除不需要的调整	Up to eight frame effects. Remove an adjustment first.
+找不到这一步调整	Step not found
+缺少逐帧处理步骤	No frame effects
+请检查帧号和间隔	Check frame numbers and interval
+播放速度必须大于零	Speed must be positive
+动图至少需要两帧，请调整范围或取帧间隔	An animation needs two frames. Adjust the range or interval.
+动图缺少画面	Animation contains no frames
+无法取得帧画面	Cannot retrieve frame
+帧号超出选段	Frame outside clip
+无法打开解码器	Cannot open decoder
+解码器已关闭	Decoder closed
+动图缓存超过 1 GiB，请缩短选段或增大取帧间隔	Cache exceeds 1 GiB. Shorten the clip or increase the interval.
+未找到缓存帧	Cached frame missing
+间距不能超过 2048 像素	Spacing cannot exceed 2,048 px
+帧图过大，请减小单帧长边、间距或选取更少的帧	Sheet too large. Reduce frame size, spacing or frame count.
+已停止生成帧图	Sheet creation stopped
+不支持此动图格式	Unsupported animation format
+不支持的导出格式	Unsupported export format
+四角需围成凸四边形，边线不能交叉	Corners must form a convex shape without crossing
+图片完全透明，无法匹配色调	Cannot match colors in a transparent image
+参考调色参数无效	Invalid color match settings
+输入色调参数无效	Invalid input tones
+未检测到内容，请调低阈值	No content detected. Lower the threshold.
+当前范围已覆盖整张图片	Entire image already covered
+标注底图已不在撤销历史中	Annotation base no longer in history
+矢量底图已不在撤销历史中	Vector base no longer in history
+默认字体default	Default Font
+放大镜参数超出范围	Loupe settings out of range
+请在图片上添加标注	Add an annotation first
+放大镜标注需要位图	Loupe requires a raster image
+标注不可见，或未找到可用字体	Annotation hidden or no usable font found
+标注在画布外	Annotation outside canvas
+标注在画布外，或未找到可用字体	Annotation outside canvas or no usable font found
+底图已转为位图，无法保留矢量标注	Raster base cannot retain vector annotations
+放大镜展开后超过 32 MB，请关闭保留矢量标注	Loupe exceeds 32 MB. Turn off vector annotations.
+矢量图超过 32 MB	Vector image exceeds 32 MB
+蒙版尺寸与底图不一致	Mask dimensions differ from the base
+掩码与当前图片尺寸不一致	Mask and image dimensions differ
+图片太小，无法自动取样	Image too small for automatic sampling
+图片边缘大部分已透明	Edges are mostly transparent
+边缘颜色差异较大，请手动取色	Edge colors vary widely. Sample manually.
+未检测到与背景有明显区别的区域	No distinct foreground found
+清空最近打开记录	Clear Menu
+退出 Pico	Quit Pico
+生成二维码…	Create QR Code…
+缩小打开副本…	Open Smaller Copy…
+PNG 长图分页…	Paginate Tall PNG…
+刷新同目录图片列表	Refresh Folder
+图片合成 PDF	Make PDF from Images
+在原目录快速导出副本	Export Copy Beside Original
+显示上次导出的文件	Show Last Export in Finder
+从剪贴板打开	Open from Clipboard
+完成编辑并返回浏览	Finish Editing and Return to Browse
+重置当前工具	Reset Current Tool
+进入或退出看图模式    F	Toggle Viewer    F
+比较图片差异…	Compare Images…
+切换透明区域底色	Change Transparency Background
+放大取色并复制	Pick and Copy Color
+切换 SVG 矢量与像素预览	Toggle SVG Vector Preview
+显示或隐藏像素网格	Show or Hide Pixel Grid
+请先识别文字	Recognize text first
+文字过多或位置无效，请缩小识别范围	Too much text or invalid locations. Select a smaller area.
+表格超过 64 列或 2048 行，请缩小识别范围	Table exceeds 64 columns or 2,048 rows. Select a smaller area.
+此单元格已不存在	Cell no longer exists
+单格最多支持 512 个字符	Up to 512 characters per cell
+请缩小表格范围	Select a smaller table area
+请在表格范围内添加分隔线	Add dividers inside the table
+已达到分隔线上限	Divider limit reached
+没找到文字，请扩大选区或更换语言	No text found. Expand the area or change languages.
+条码识别需要 macOS	Barcode detection requires macOS
+选区太小，请扩大识别范围	Selection too small. Expand it.
+条码太多，请缩小识别范围	Too many barcodes. Select a smaller area.
+未发现可读取的条码文字，请保留完整图案与白边	No readable code. Include the whole code and white border.
+文字识别需要 macOS	Text recognition requires macOS
+描边宽度须在 1 到 192 像素之间	Use a stroke width of 1–192 px
+没有达到阈值的主体，请降低不透明度阈值	No subject found. Lower the opacity threshold.
+请一次复制一张图片	Copy one image at a time
+剪贴板里没有可用的图片	No supported image on the clipboard
+请先复制一张图片	Copy an image first
+剪贴板中的图片完全透明	Clipboard image is fully transparent
+正在复制贴图	Copying overlay
+已复制贴图 PNG，不含底图	Overlay copied as PNG without the base
+正在处理贴图	Processing overlay
+需要超过 400 页，请先缩短图片	Over 400 pages required. Shorten the image.
+请选择至少一个切片	Choose at least one slice
+PNG 尺寸或分割方式已改变	PNG dimensions or splits changed
+图片尺寸已改变，请重新分页	Image dimensions changed. Paginate again.
+文字位置超出图片	Text outside image
+单页识别文字过多，请先切分图片	Too much text on one page. Split the image first.
+PDF 页数与预期不一致	Unexpected PDF page count
+请选择 1 至 128 张图片	Choose 1–128 images
+PDF 过大，请降低图像质量或减少页数	PDF too large. Reduce quality or use fewer pages.
+请使用 .pdf 扩展名	Use the .pdf extension
+无法读取 PDF 数据	Cannot read PDF data
+PDF 文件损坏或格式不受支持	Damaged or unsupported PDF
+此 PDF 已加密或不允许复制，未导入	Import unavailable for encrypted or copy-protected PDFs
+PDF 超过 256 MB	PDF exceeds 256 MB
+PDF 页数异常	Invalid PDF page count
+请选择有效的页码范围	Choose a valid page range
+不支持此输出格式	Unsupported output format
+已停止检查页面	Page check stopped
+页面过大，请降低分辨率	Page too large. Lower the resolution.
+sRGB 不可用	sRGB unavailable
+无法创建页面画布	Cannot create page canvas
+分辨率范围为 36 到 600 DPI	Resolution must be 36–600 DPI
+无法读取页面	Cannot read page
+PDF 页面尺寸异常	Invalid PDF page size
+色块过于零散，请缩小图片或改用彩色描摹	Too many separate areas. Resize or use color tracing.
+原色超过 8192 种，请改用彩色描摹	Over 8,192 colors. Use color tracing.
+限定色板参数无效	Invalid palette settings
+检测到超过 512 处，请先分割图片	Over 512 regions detected. Split the image first.
+请输入文字或网址	Enter text or a URL
+文字过长，请缩短内容	Text too long. Shorten it.
+内容超出二维码容量，请缩短文本或调低纠错等级	QR code full. Shorten the text or lower error correction.
+每格应为 1 至 16 像素	Use 1–16 px per module
+选区为空，请先选择要处理的区域	Empty selection. Select an area first.
+取样位置超出图片范围	Sample outside image
+请点击可见的颜色	Click a visible color
+正在本机检测	Detecting on device
+检测区域已在选区中	Detected area already selected
+最多可同时替换 12 种颜色	Replace up to 12 colors at once
+请先选择不同的目标颜色	Choose a different target color
+目标色已有其他替换，请先移除那一组	Remove the existing replacement for this target first
+周围缺少可参考的颜色，请减小修补范围	Not enough surrounding colors. Use a smaller healing area.
+缩小尺寸无效	Invalid reduced size
+未找到清晰的文字行，无法自动拉直	No clear text lines for automatic straightening
+留边参数超出范围	Padding out of range
+排版参数超出范围	Layout settings out of range
+相纸放不下单张照片，请减小尺寸或更换相纸	Photo too large for this paper. Resize or change paper.
+单页最多排 400 张，请增大单张尺寸或间距	Over 400 per page. Increase photo size or spacing.
+圆形头像需要相同的宽和高	Round avatars require equal width and height
+最小间隔须为正数	Minimum gap must be positive
+没有找到内容，请调低阈值或更改背景类型	No content. Lower the threshold or change background type.
+没有找到连续留白，请减小间隔或更改背景类型	No continuous gaps. Reduce the gap or change background type.
+间隔过于复杂，请增大最小间隔	Too many gaps. Increase the minimum gap.
+检测到超过 400 张切片，请增大间隔或阈值	Over 400 slices. Increase the gap or threshold.
+至少选择两张切片才能制作动图	Choose at least two slices to animate
+切片宽高差异太大，无法合成统一画幅	Slice sizes differ too much for a shared frame
+帧时长与切片不符	Frame durations do not match slices
+单次最多导出 400 张	Export up to 400 at once
+高度须大于零	Height must be positive
+宽度须大于零	Width must be positive
+行列数超过图片尺寸	Rows or columns exceed image dimensions
+单次最多切分 400 张，请调整分割尺寸	Over 400 slices. Adjust the split size.
+请恢复默认分割线	Reset the dividers
+间距或外边距过大，请留出切片空间	Spacing or margin too large for slices
+仅支持按宽度或高度切分	Only width or height splits supported
+原图分页需要按高度分割	Original pagination requires height splits
+不支持此切片格式	Unsupported slice format
+请选择要导出的区域	Choose an area to export
+去底后贴图为空，请换一种方式	Overlay empty after background removal. Try another method.
+找不到贴图内容	Overlay not found
+该区域没有可见像素	No visible pixels in this area
+无法放置选区	Cannot place selection
+四角需要按顺序围成凸四边形，不能交叉	Set corners in order to form a convex shape without crossing
+请先添加贴图	Add an overlay first
+无效的透视贴图范围	Invalid perspective area
+请先按文件解析水印字段	Resolve watermark fields per file first
+水印文字限 256 个字符	Watermark text is limited to 256 characters
+字体名称无效	Invalid font name
+此贴图不支持透视	Perspective unavailable for this overlay
+透视贴图需要转为位图	Perspective requires rasterization
+混合模式需要位图合成	Blend modes require raster compositing
+底图已转为位图	Base image is rasterized
+贴图需要为 SVG	Overlay must be SVG
+无法确定贴图位置	Cannot determine overlay position
+贴图完全透明	Overlay is fully transparent
+合成的 SVG 超过 32 MB，请关闭保留矢量贴图	Combined SVG exceeds 32 MB. Disable vector overlays.
+请输入文字或选择水印图片	Enter text or choose a watermark image
+二维码尺寸必须按整格缩放	Scale QR codes by whole modules
+叠加内容完全透明，请增大尺寸或不透明度	Overlay is transparent. Increase size or opacity.
+请使用高度相同的截图	Use screenshots of equal height
+请使用宽度相同的截图	Use screenshots of equal width
+固定栏超出图片范围	Fixed bar outside image
+长截图需要 2 至 128 张图片	Use 2–128 screenshots
+列表已更改，请重新识别	List changed. Detect again.
+主体与画布尺寸不一致	Subject and canvas dimensions differ
+请先选择主体	Select a subject first
+主体完全透明	Subject is fully transparent
+图片太小，请使用取色抠图	Image too small. Select by color.
+主体抠图需要 macOS 14 或更新版本	Subject detection requires macOS 14 or later
+未识别出主体，请尝试取色或手动涂选	No subject detected. Sample a color or paint a selection.
+未识别出清晰的主体	No clear subject detected
+图片太小，请手动拖动四角	Image too small. Drag corners manually.
+没有找到完整的纸张，请手动拖动四角	No full page detected. Drag corners manually.
+找不到当前图片，请检查文件是否已移动或隐藏	Image not found. Check for moved or hidden files.
+文件已移动，请刷新同目录图片列表	File moved. Refresh the folder.
+已是最后一张	Already at the last image
+请先打开磁盘中的图片	Open a file from disk first
+正在读取同目录图片	Reading folder
+图片已移走，继续切换可跳过	File moved. Continue to skip it.
+正在读取图标	Reading icon
+正在生成预览	Generating preview
+正在导出图片	Exporting images
+选择副本的长边上限	Choose the maximum long edge
+4096 像素	4096 pixels
+2048 像素	2048 pixels
+可以缩小后编辑，或用原分辨率分页导出 PDF。原文件保持不变。	Edit a smaller copy or export a paginated PDF at full resolution. The original stays intact.
+保持比例，不放大小图。SVG 将转为位图，动图只取静态画面。原文件保持不变。	Keeps proportions without upscaling. Rasterizes SVG and uses a still frame for animations. The original stays intact.
+正在读取长图	Reading tall image
+正在缩小图片	Resizing
+PNG 无损	Lossless PNG
+WebP 无损	Lossless WebP
+PNG 索引	Indexed PNG
+WebP 有损	Lossy WebP
+正在读取压缩结果	Reading compressed image
+解码后没有可见像素差异	No visible pixel differences after decoding
+正在定位差异	Locating differences
+正在分离图形	Separating shapes
+已复制选区，可移动选框继续复制	Selection copied. Move the box to copy another area.
+已复制 PNG 到剪贴板	PNG copied to clipboard
+正在制作副本	Duplicating
+正在提取贴图	Extracting overlay
+正在提取选区	Extracting selection
+正在保存蒙版	Saving mask
+无法写入蒙版	Cannot write mask
+已保存蒙版 PNG	Mask saved as PNG
+已复制选中图像，自动裁去透明边缘	Selection copied and transparent edges trimmed
+已复制选区外图像，自动裁去透明边缘	Outside area copied and transparent edges trimmed
+拖动调整贴图，Esc 返回原选区	Drag the overlay. Esc returns to the selection.
+沿用选区，Esc 返回原设置	Selection retained. Esc restores previous settings.
+处理失败，请更换图片或参数	Processing failed. Try another image or settings.
+选择输出文件夹	Choose Output Folder
+放弃尚未导出的修改？	Discard unexported changes?
+如需保留，请先取消并导出图片。	Cancel and export the image to keep your changes.
+雪山 · 示例.svg	Summit · Sample.svg
+PNG 长图分页	Paginate Tall PNG
+缩小打开副本	Open Smaller Copy
+剪贴板.png	Clipboard.png
+剪贴板里没有图片	No image on the clipboard
+当前图片还有未导出的修改	This image has unexported changes
+在新窗口打开可以保留当前的编辑。	Open in a new window to keep editing this image.
+在新窗口打开	Open in New Window
+放弃修改并替换	Discard and Replace
+请先复制一张背景图	Copy a background image first
+正在粘贴背景图	Pasting background
+选择水印图片	Choose Watermark Image
+正在读取图片	Reading image
+已复制图片数据链接	Image data URL copied
+已复制 SVG 源码	SVG source copied
+请先选择参考图并等待对比完成	Choose a reference and wait for comparison to finish
+无法写入所选位置	Cannot write to this location
+无法快速命名，请用「另存为」	Cannot name the copy. Use Save As.
+无法写入原目录，请用「另存为」选择其他位置	Cannot write to the original folder. Use Save As to choose another.
+选择保存位置	Choose Destination
+请另存为新文件，以保留原图	Save as a new file to preserve the original
+只有 SVG 可以复制源码	Only SVG source can be copied
+SVG 过大，请改用另存为	SVG too large. Use Save As.
+图片过大，请缩小尺寸或改用另存为	Image too large. Resize it or use Save As.
+剪贴板文本超过 32 MB	Clipboard text exceeds 32 MB
+请复制图片、SVG 源码或图片数据链接	Copy an image, SVG source or image data URL
+无法识别图片数据链接	Unknown image data URL
+剪贴板中没有可用的图片	No supported image on the clipboard
+图片的 Base64 数据无效	Invalid Base64 image data
+没有检测到与边缘颜色不同的内容	No content distinct from the edge color
+选区与图像尺寸不一致	Selection and image dimensions differ
+打开蒙版图片	Open Mask Image
+请先复制一张图片或蒙版	Copy an image or mask first
+正在读取蒙版	Reading mask
+当前图片完全不透明，可直接降低整体不透明度。	Fully opaque image. Reduce overall opacity to fade it.
+输出不透明的灰度图，白色代表原图不透明。	Creates a grayscale image. White marks opaque pixels.
+输出不透明的灰度图，白色代表原图透明。	Creates a grayscale image. White marks transparent pixels.
+整体不透明度	Overall Opacity
+完全透明阈值	Transparent Threshold
+提高第一项消除淡影，降低第二项让主体更实。	Raise the first to remove haze. Lower the second for a more solid subject.
+按透明间隙分离图形…	Separate by Transparent Gaps…
+去除边缘底色	Remove Edge Color
+只修正半透明像素。可切换预览底色检查轮廓。	Only affects translucent pixels. Change the backdrop to check edges.
+清空全透明像素的颜色	Clear RGB in transparent pixels
+选中 <0.1%	Selected <0.1%
+选中 >99.9%	Selected >99.9%
+另存蒙版 PNG…	Save Mask as PNG…
+选区局部处理	Retouch Selection
+复制选区为贴图	Selection to Overlay
+复制选中图像	Copy Selection
+白色为抠除区域。导入后勾选反相可保留主体。	White areas will be removed. Invert an imported mask to keep the subject.
+叠色为抠除区域。另存蒙版为黑白图。	Tint marks areas to remove. Masks save in grayscale.
+透明区域底色	Transparency Background
+点击左侧图片翻页，用上下箭头调整顺序。	Click a thumbnail to turn pages. Use the arrows to reorder.
+显示上次导出的 PDF	Show Last PDF
+拖入图片，按顺序生成 PDF	Drop images to create a PDF in order
+单次可导出 128 页，请移除部分图片。	Up to 128 pages. Remove some images.
+正在校正文稿…	Correcting document…
+图片尺寸无效	Invalid image dimensions
+图片合并.pdf	Combined Images.pdf
+导出失败，请检查原图和尺寸	Export failed. Check source images and sizes.
+先执行勾选步骤，再按位图裁剪。请逐张预览，尺寸不足的文件会跳过。	Selected steps run before raster cropping. Preview each file. Images that are too small are skipped.
+先旋转再翻转，然后校正文稿。	Rotate and flip before correcting the document.
+按裁剪后尺寸判断横竖，先旋转再翻转。	Orientation uses the cropped size. Rotation comes before flipping.
+正方形图片保持原方向。	Square images keep their orientation.
+逐张按文字行拉直	Straighten using text lines
+每页估算 ±12° 内的倾斜，保留四角。遇到无法识别的页面会停止导出。	Corrects up to ±12° per page and keeps corners. Export stops if a page cannot be read.
+裁剪后估算 ±12° 内的倾斜，保留四角。无法识别时跳过该图。	Corrects up to ±12° after cropping and keeps corners. Unreadable images are skipped.
+文件尺寸已变化，请重新检查	File size changed. Check again.
+无法读取，请检查原图	Cannot read the original file
+正在读取图片…	Loading image…
+4× · 点击还原	4× · Click to Reset
+点击图片同步放大	Click to zoom both images
+点击文件名定位原图。仅调整队列，不删除文件。	Click a name to locate the original. Removing items only affects this queue.
+未找到相似静态图片	No similar still images found
+没有完全相同的文件	No identical files found
+逐字节相同 · 点击文件名定位原图	Identical files · Click a name to locate the original
+仅调整队列，原文件和已导出的图片都不会删除。	Only the queue changes. Originals and exports stay on disk.
+无法生成缩略图	Cannot create thumbnail
+拼图生成失败	Cannot create collage
+拼图.png	Collage.png
+已在新窗口打开拼图	Collage opened in a new window
+拖入图片，按列表顺序拼接	Drop images to join them in order
+一次最多拼接 128 张图片	Join up to 128 images
+合成 PDF	Make PDF
+拖动调整，双击居中	Drag to position. Double-click to center.
+保留完整画面。按比例自动分行，两侧对齐。	Fits full images into rows with flush edges.
+统一高度 · 像素	Height · px
+统一宽度 · 像素	Width · px
+方格边长 · 像素	Cell Size · px
+拼图总宽 · 像素	Total Width · px
+间距 · 像素	Spacing · px
+四周保留相同间距	Equal outer margins
+图片圆角 · %	Corner Radius · %
+调整左侧顺序，确认预览后生成拼图。新窗口中可继续标注、压缩或导出。	Arrange images on the left, then create the collage. Annotate, compress or export it in a new window.
+导出 PDF…	Export PDF…
+请等图片读完，或移除读取失败的图片	Wait for loading to finish or remove unreadable images
+透明 GIF	Transparent GIF
+无损压缩，保留半透明边缘。	Lossless with translucent edges.
+透明度低于 50% 的像素留空，其余不透明。半透明请用 APNG 或 WebP。	Pixels below 50% opacity become transparent. Use APNG or WebP for partial opacity.
+默认时长 · 毫秒	Default Duration · ms
+全部改用默认时长	Use Default for All Frames
+长边上限 · px	Max Long Edge · px
+大小上限 · KB	Size Limit · KB
+0 不限。超出上限会等比缩小，不删帧。	0 means unlimited. Resizes to fit without dropping frames.
+按首图比例统一画幅。每个文件只取第一帧。	Uses the first image’s proportions and the first frame of each file.
+显示上次导出的动图	Show Last Animation
+添加至少两张图片制作动图	Add at least two images to animate
+最多使用 128 张图片	Use up to 128 images
+请移除读取失败的图片	Remove unreadable images
+正在准备帧预览…	Preparing frame preview…
+无法计算画幅	Cannot determine frame size
+缩略预览，空格暂停	Preview · Space to pause
+照片/海岬.png	Photos/Summit.png
+按列表顺序编号，遇到同名文件另加尾号。	Numbered in queue order. Duplicate names get a suffix.
+复用编辑步骤	Reuse Edit Steps
+先按顺序执行勾选的操作，再处理背景、尺寸与水印。这里只显示可复用的步骤。	Selected steps run in order before background, size and watermark. Only reusable edits appear here.
+只替换匹配的原色。位图和没有匹配色的 SVG 会列入失败项。	Replaces matching colors only. Raster images and SVGs with no matches are listed as failures.
+正在生成导出预览…	Preparing export preview…
+PDF 页面	PDF Page
+已复制 PNG	PNG copied
+已载入方案，可先预览再导出	Preset loaded. Preview before exporting.
+已恢复载入前的设置	Previous settings restored
+载入批量方案	Load Batch Preset
+正在读取方案	Reading preset
+Pico 批量方案.json	Pico Batch Preset.json
+保存批量方案	Save Batch Preset
+请使用 .json 后缀	Use the .json extension
+正在保存方案	Saving preset
+已保存批量方案	Batch preset saved
+文件夹内未找到支持的图片	No supported images in folder
+所选图片已在列表中	Images already in queue
+已取消导入，列表未改变	Import canceled. Queue unchanged.
+统一尺寸 · 像素	Target Size · px
+尺寸上限 · 像素	Max Size · px
+允许放大小图	Allow Upscaling
+原大保留原始尺寸，填写数值后等比缩放。	Original keeps the current size. Enter a value for proportional scaling.
+先统一尺寸。受文件大小限制，部分图片可能再次缩小。	Resizes first. A file size limit may shrink images further.
+按指定边等比缩放。位图放大后可能变模糊。	Scales to the selected edge. Enlarged raster images may blur.
+只按比例缩小，较小的图片保持原大。	Only scales down. Smaller images stay at original size.
+背景虚化 · %	Background Blur · %
+背景压暗 · %	Darken Background · %
+构图位置 · %	Position · %
+总像素超过 6400 万，请减小宽高。	Over 64 MP. Reduce the dimensions.
+受文件大小限制，部分图片可能再次缩小。	A file size limit may shrink images further.
+圆形以宽度为直径，会裁去四角。	Uses width as diameter and clips corners.
+画面会裁切。请预览检查主体位置。	Crops the image. Check the subject in Preview.
+保留完整画面，宽高比不同会留边。	Keeps the entire image and pads to fit.
+给透明区域填色	Fill Transparent Areas
+正在读取样图…	Loading sample…
+同高截图按顺序拼接，首图保留左栏，末图保留右栏。	Join equal-height screenshots. Keep the left bar from the first and the right bar from the last.
+同宽截图按顺序拼接，首图保留顶栏，末图保留底栏。	Join equal-width screenshots. Keep the header from the first and the footer from the last.
+固定左栏 · 像素	Fixed Left · px
+固定顶栏 · 像素	Fixed Top · px
+固定右栏 · 像素	Fixed Right · px
+固定底栏 · 像素	Fixed Bottom · px
+识别重叠区域	Detect Overlap
+重叠宽度 · 像素	Overlap Width · px
+重叠高度 · 像素	Overlap Height · px
+无法识别重叠	Cannot detect overlap
+请输入水印文字或选择图片	Enter watermark text or choose an image
+按文件填入字段	Fill Fields per File
+平铺间距 %	Tile Spacing %
+相对宽度 %	Relative Width %
+旋转角度 °	Angle °
+不透明度 %	Opacity %
+单个水印可点击定位或拖动。样图按比例缩小，点击「导出预览」核对最终效果。	Click or drag to place a single watermark. Use Export Preview to check the full-size result.
+正在添加图片	Adding images
+文件夹中未找到支持的图片	No supported images in folder
+请先添加图片	Add images first
+添加文件夹及子目录	Add Folder and Subfolders
+水印渲染失败	Cannot render watermark
+正在取消导入	Canceling import
+正在查找相似图片	Finding similar images
+正在检查重复文件	Checking duplicates
+自定义文件名	Custom File Names
+添加文件夹和所有子目录中的图片	Add images from a folder and all subfolders
+拖入图片或文件夹	Drop images or folders
+可混合选择静态 JPEG、PNG 和 WebP	Mix still JPEG, PNG and WebP images
+可混合选择 SVG 和位图，只读取文件夹当前层级	Mix SVG and raster images. Subfolders are excluded.
+查找相似图片	Find Similar Images
+导出时保留文件夹结构	Keep Folder Structure
+另存原图副本	Save Original Copies
+此模式不会遮盖内容。要应用定点遮盖，请切回「转换图片」。	This mode does not redact content. Switch to Convert Images to cover areas.
+支持静态 JPEG、PNG 和 WebP。按原格式保存，直接复制压缩的图像数据。	Still JPEG, PNG and WebP only. Copies compressed data in the original format.
+常见 EXIF 拍摄和定位标签、XMP、备注与内嵌缩略图。	Common EXIF camera and GPS tags, XMP, comments and thumbnails.
+画面内容、必要的方向和 ICC 色彩配置。文件名和画面仍可能含有个人信息。	Keeps pixels, required orientation and ICC profiles. Names and images may still contain personal information.
+仅读取磁盘原图，不包含打码、水印或其他编辑。	Uses files on disk without redactions, watermarks or edits.
+另存为「原名-Pico」，重名自动编号。	Saves as Name-Pico with a number for duplicates.
+保留边距 · px	Padding · px
+逐张取边缘色。底色不明或裁后空白时跳过。	Samples each border. Skips unclear backgrounds and empty results.
+先处理背景，再裁边、缩放。全透明图会跳过。	Processes backgrounds before trimming and resizing. Skips transparent images.
+压缩为 SVGZ	Compress as SVGZ
+优先保留原 SVG 矢量	Keep SVG Vectors When Possible
+跟随文字颜色	Inherit Text Color
+保留的矢量图和单色描摹将使用 currentColor。	Preserved vectors and mono traces use currentColor.
+位图描摹方式	Bitmap Tracing
+忽略原色，按透明度分层保留半透明区域。	Uses alpha layers instead of source colors to keep translucency.
+路径色  #	Path Color  #
+分层保留半透明	Layer Transparency
+每张图片单独生成一份 PDF。要合并多页，请切换到合成 PDF。	One PDF per image. Use Make PDF to combine pages.
+PNG 压缩	PNG Compression
+最高质量 · %	Max Quality · %
+图像质量 · %	Quality · %
+单张上限 · KB	Per File · KB
+自动限色至 16 色或所设上限。	Reduces to 16 colors or your lower limit.
+必要时等比缩小	Downscale if Needed
+清除全透明像素的颜色	Clear RGB in transparent pixels
+只去除 SVG 的独立底色	Remove Only Separate SVG Backgrounds
+保留同色前景。位图或没有独立底色的图片将跳过。	Keeps matching foreground colors. Skips raster files and SVGs without a separate background.
+适合纯色和简单渐变。逐张估算底色，无法识别时跳过。	For solid colors or simple gradients. Skips backgrounds it cannot identify.
+逐张识别全部主体并套用当前参数，不复用单图编号和笔迹。无法识别时跳过。	Detects all subjects per image. Reuses settings without numbers or strokes. Skips detection failures.
+需要 macOS 14 或更高版本。无法识别主体时保留原文件并跳过。	Requires macOS 14 or later. Unrecognized images are skipped and originals are kept.
+在原目录继续未完成项	Resume in Previous Folder
+完成当前图片后停止	Stop After This Image
+选择文件夹并另存副本…	Choose Folder and Save Copies…
+重新导出全部…	Export All Again…
+选择文件夹并导出…	Choose Folder and Export…
+未能读取缩略图	Cannot read thumbnail
+大小未变  ·  	Same size  ·  
+交换画布宽高	Swap Width and Height
+画布总像素最多 6400 万，请缩小尺寸。	Canvas exceeds 64 MP. Reduce dimensions.
+将在新窗口打开，当前图片保持不变。	Opens in a new window. The current image stays intact.
+输入色值可自定义背景色。	Enter a custom background color.
+正在创建画布	Creating canvas
+未命名.png	Untitled.png
+正在计算图片差异	Comparing images
+打开时的原图	Original at Open
+正在查找参考图	Finding reference
+没有超过当前阈值的差异	No differences above threshold
+正在匹配截图	Matching screenshots
+选择另一版图片检查改动，也可比较当前图片与原图。对比不会改变编辑历史。	Compare versions or use the original. History stays intact.
+尺寸不同时，参考图会缩放至当前宽高。	Resizes the reference to match the current image.
+左侧参考图，右侧当前图	Reference left, current right
+左侧当前图，右侧参考图	Current left, reference right
+上方参考图，下方当前图	Reference above, current below
+上方当前图，下方参考图	Current above, reference below
+白色间距 · 像素	White Gap · px
+参考图等比缩放到当前宽度。	Fits reference to current width proportionally.
+参考图等比缩放到当前高度。	Fits reference to current height proportionally.
+分界位置 · %	Divider · %
+可直接拖动画面设置分界。	Drag the divider on the image.
+⌘C 复制对比图，⌘S 另存 PNG。原图与参考图不会改变。	⌘C copies the comparison. ⌘S saves a PNG. Neither source changes.
+在新窗口继续编辑	Edit in New Window
+自动对齐截图	Align Screenshots
+方向键移动参考图，Shift 加快。仅统计重叠部分。	Move the reference with arrow keys. Shift moves faster. Only overlap counts.
+正在对齐参考图…	Aligning reference…
+忽略差异 ≤	Ignore Changes ≤
+定位差异   Tab	Find Changes   Tab
+未发现可见差异	No visible changes
+红色为变化像素，灰色为当前图片。	Red marks changes over the current image in gray.
+白色为变化区域。⌘C 可复制蒙版。	White marks changes. Press ⌘C to copy the mask.
+两图等比例混合，方便检查位置偏移。	An equal blend reveals alignment differences.
+点击顶部「对比」拖动分隔线，左侧为当前图，右侧为参考图。	Click Compare and drag the divider. Current image on the left, reference on the right.
+在新窗口打开对比结果	Open Comparison in New Window
+围绕图片中心拖动，按住 Shift 每 15° 吸附。	Drag around the center. Hold Shift to snap to 15°.
+自动扩展画布，保留 SVG 路径。	Expands the canvas and preserves SVG paths.
+自动扩展画布，空白处透明。	Expands the canvas with transparent edges.
+按文字行自动拉直	Straighten Using Text
+也可沿水平线或竖线拖动，松开拉直。	Drag along a horizontal or vertical line to straighten.
+拖动四角对齐纸边，方向键微调。	Drag the corners to the page edges. Nudge with arrows.
+自动查找四角	Detect Corners
+返回调整四角	Adjust Corners
+预览校正结果	Preview Correction
+证件照 5∶7	ID Photo 5:7
+选框未包含全部人像区域，请检查比例。	Some faces are outside the crop. Check the ratio.
+输出尺寸 · px	Output Size · px
+输出超过 6400 万像素，请减小宽高。	Over 64 MP. Reduce output dimensions.
+选区小于输出尺寸，放大后可能模糊。	Selection smaller than output. Enlarging may blur it.
+拖动调整构图，应用时缩放到指定宽高。	Drag to reframe. Applying resizes to the target size.
+原图选区 · px	Source Selection · px
+拖动调整。可在顶部「批量」中复用当前裁剪框。	Drag to adjust. Reuse this crop in Batch.
+拖动选区、边或角调整，方向键微调。	Drag inside, on an edge or at a corner. Nudge with arrows.
+按此参数批量裁边…	Batch Trim with These Settings…
+输出尺寸 · 像素	Output Size · px
+宽和高独立缩放，可能改变原图比例。	Scales each axis independently and may stretch the image.
+在图上拖动调整构图，按住 Option 拖动平移画布。	Drag to reframe. Option-drag to pan.
+镜像与虚化只填充留边，结果将转为位图。	Mirror and Blur only fill padding. The result is rasterized.
+选择其他比例的常用尺寸可预览留边。	Choose a different aspect ratio to preview padding.
+使用最近邻缩放，保留清晰的像素块。	Nearest neighbor keeps pixel edges sharp.
+按新的尺寸重新渲染 SVG，放大时保留矢量细节。	Renders SVG at the new size to preserve detail.
+使用 Lanczos 高质量缩放。	High-quality Lanczos resampling.
+SVG 会保留裁剪区域外的图形。请勿用来隐藏敏感内容。	SVG retains shapes outside the crop. Do not use it to hide sensitive content.
+点选预览。偏差为通道差值超过 5 的像素占比。	Click to preview. Difference is the share of pixels with a channel change over 5.
+已跳过不保留透明度的 JPEG。	Skipped JPEG to preserve transparency.
+WebP 不写入 DPI。	WebP omits DPI.
+可见像素一致	Visible pixels match
+限制文件大小	Limit File Size
+上限 · KB	Limit · KB
+保留原 SVG 矢量	Preserve SVG Vectors
+自动更新预览	Live Preview
+预览导出效果	Preview Export
+正在更新预览…	Updating preview…
+在新窗口编辑 SVG	Edit SVG in New Window
+在新窗口编辑此尺寸	Edit This Size in New Window
+在新窗口编辑导出副本	Edit Export in New Window
+预览尺寸 · px	Preview Size · px
+⌘C 复制当前尺寸的 PNG，另存为会保留整套图标。	⌘C copies this size as PNG. Save As keeps all icon sizes.
+更多导出选项	More Export Options
+源码、Data URL	Source, Data URL
+分辨率、Data URL	DPI, Data URL
+复制 SVG 源码	Copy SVG Source
+复制 Data URL	Copy Data URL
+在原目录导出副本  ⌥⌘S	Export Beside Original  ⌥⌘S
+先减少颜色，降到 16 色或所设上限后，仍超出限制才等比缩小。	Reduces colors to 16 or your lower limit before downscaling.
+保持原尺寸，自动减少颜色。低于 16 色需手动指定颜色上限。	Keeps dimensions and reduces colors. Set a lower limit manually for fewer than 16.
+最多保留 256 种颜色，适合图标和插图。渐变和半透明细节可能变化，请先预览。	Up to 256 colors for icons and illustrations. Preview gradients and translucent areas.
+自动选择图像通道和无损调色板，编码稍慢。	Chooses channels and a lossless palette automatically. Takes longer to encode.
+无损压缩，保留透明通道。	Lossless with transparency.
+当前图片将导出为单页 PDF。多张图片可在批量窗口合并。	Exports one PDF page. Combine multiple images in Batch.
+质量降至 70 或所设上限后，若文件仍过大则等比缩小。	Lowers quality to 70 or your lower limit before resizing.
+保持尺寸，自动降低质量以满足大小限制。	Keeps dimensions and lowers quality to fit.
+有损压缩，适合照片。	Lossy compression for photos.
+使用本机 HEIC 编码器，透明区域将合成到底色。	Uses the system HEIC encoder. Flattens transparency onto the background.
+压缩颜色信息，保留透明通道。	Compresses color while preserving alpha.
+无损 WebP，保留透明通道。	Lossless WebP with transparency.
+使用 currentColor 统一为单色。预览为黑色，内联到网页后跟随文字颜色。	Uses currentColor. Previews in black and inherits text color in inline SVG.
+保留当前矢量图形与渐变，文字转为轮廓。关闭后可按像素重新描摹。	Keeps vectors and gradients, outlining text. Disable to retrace pixels.
+原色路径保留每个像素的边界与透明度，适合少色图标和像素画。文件大小取决于色块数量。	Preserves pixel boundaries, colors and alpha. Ideal for pixel art. Size depends on the number of regions.
+忽略原色，按透明度分层描摹。适合保留图标阴影和半透明笔触。	Traces alpha layers in a single color to preserve shadows and translucent strokes.
+按透明度提取轮廓，忽略原色。适合白色图标和抠图剪影。	Traces the alpha outline in one color. Useful for white icons and silhouettes.
+将缩小至约 419 万像素描摹，保留原画布尺寸。	Traces at about 4.2 MP and keeps the canvas dimensions.
+用矢量蒙版近似半透明区域，适合阴影和叠色图形。描摹耗时会增加。	Vector masks approximate translucency for shadows and overlays. Tracing takes longer.
+精简曲线会合并平滑段、减少小数位，可能略去细节。	Simplification merges smooth curves and rounds coordinates. Fine details may be lost.
+透明度低于阈值的像素将留空，其余像素转为不透明路径。	Pixels below the alpha threshold stay empty. Others become opaque paths.
+将当前图像描摹为路径，适合图标和插画。	Traces paths for icons and illustrations.
+macOS 图标，包含 16 至 1024 像素的标准和 Retina 尺寸，居中补透明边。	macOS icon, 16–1024 px. Includes standard and Retina sizes with transparent padding.
+自动适配 16 至 256 像素的七种尺寸，居中补透明边。	Seven sizes from 16 to 256 px, centered with transparent padding.
+按原尺寸输出，最大 256 × 256。	Original size, up to 256 × 256.
+无损位图，保留透明通道。	Lossless raster with transparency.
+将透明区域填充为所选底色。	Fills transparency with the selected color.
+页边距 · 毫米	Margin · mm
+可搜索文字层	Searchable Text Layer
+在本机识别每页可见文字。结果可复制，可能有误，分享前请检查。	Recognizes visible text on device. Check the copied text for errors before sharing.
+一图一页，透明区域使用白底。	One image per page. Transparency becomes white.
+一图一页，透明区域使用白底。文字作为图片保存。	One image per page on white. Text stays in the image.
+请先复制一张参考图	Copy a reference image first
+正在分析参考图	Analyzing reference
+选一张喜欢的照片，分别匹配它的明暗和色彩。两张图的尺寸和构图可以不同。	Choose a photo to match its lighting and colors. Size and framing can differ.
+已载入参考图的明暗和色彩数据，无需原文件。	Reference tone and color loaded. The original file is no longer needed.
+按 ⌥⌘C 复制调色参数，可在其他照片上复用。	Press ⌥⌘C to reuse these adjustments on other photos.
+最多可使用 8 种颜色	Use up to eight colors
+至少保留两种颜色	Keep at least two colors
+请先复制 HEX 色值或 CSS 变量	Copy hex colors or CSS variables first
+需要至少两个不同的可见颜色	Choose at least two distinct visible colors
+选中色块可改色。拖动网点强度，用疏密不同的色点表现中间色。	Click a swatch to edit. Vary dot intensity to mix intermediate shades.
+按 ⌘1 查看网点细节。透明度沿用原图。	Press ⌘1 to inspect dots. Source alpha is preserved.
+弱化细碎噪点，保留颜色反差大的边缘。建议按 ⌘1 查看细节。	Reduces fine noise while preserving distinct edges. Press ⌘1 to inspect.
+点击或拖动画面，调整光照中心。	Click or drag to set the light center.
+适合细节偏软的照片。用 ⌘1 检查锐化边缘。	For soft photos. Press ⌘1 to check edges.
+只想处理部分区域时，可使用「局部」工具。	Use Retouch to edit part of the image.
+不透明度阈值	Opacity Threshold
+扩大画布以容纳描边	Expand Canvas for Stroke
+适合透明背景的图标或抠出的主体。提高阈值可忽略半透明阴影。	For transparent icons and cutouts. Raise the threshold to ignore faint shadows.
+应用后可在画布工具添加投影。	Apply, then add a shadow in Canvas.
+四边分别设置	Set Each Side
+套用截图样式	Screenshot Preset
+加宽留白可显示画布边缘的投影。	Increase padding to reveal the full shadow.
+拖动画面设置中心	Drag to set the center
+背景透过透明区域和留白显示。可先在换色面板抠图。	Shows through transparency and padding. Use Recolor to cut out the subject first.
+更换背景图…	Change Background…
+选择背景图…	Choose Background…
+点击回到某一步，后续操作仍可重做。应用新修改会移除后续步骤。	Select a step to go back. Redo stays available until you apply a new edit.
+重新编辑这组标注	Edit These Annotations
+在新窗口打开当前副本	Open Current Copy in New Window
+正在清理副本	Cleaning copy
+已保存副本，文件大小未减少	Copy saved without reducing file size
+正在读取图片信息	Reading image info
+检测到 GPS 标签	GPS tags found
+SVG 矢量	SVG Vector
+RGBA 位图	RGBA Raster
+当前尺寸为上次应用的结果，未计入正在预览的操作。	Dimensions reflect the last applied change, excluding previews.
+导出时使用原文件 DPI	Use Source DPI for Export
+常规位图导出不复制原文件的 EXIF 和 GPS 标签。	Standard raster exports omit original EXIF and GPS tags.
+原文件已移动或无法读取。	Original moved or unreadable.
+副本只清理磁盘原图的标签，不含打码等编辑。保留编辑请用顶部导出。	Cleans the disk file without redactions or edits. Use Export to keep edits.
+副本移除原图的拍摄、定位和备注标签，保留方向和颜色配置。	Removes camera, location and comment tags, preserving orientation and color profiles.
+另存清理副本…	Save Clean Copy…
+全部导出 PNG…	Export All as PNG…
+导出所有尺寸…	Export All Sizes…
+导出多页 PDF…	Export Multipage PDF…
+导出全部切片…	Export All Slices…
+导出选中切片…	Export Selected Slices…
+点按图片取色，按住 Shift 可追加颜色。	Click to sample. Shift-click to add colors.
+按从左到右编号。⌘ 点击图中主体只留一个，点编号增减。	Numbered left to right. ⌘-click for one subject. Click numbers to toggle.
+打开主体文件夹	Open Subjects Folder
+按编号分开导出 PNG…	Export Each as PNG…
+透明底，自动裁边。只套用边缘细调，不含画笔修正。	Auto-trimmed on transparency. Uses edge refinements without brush corrections.
+在图上涂选需要修改的区域。	Paint over the area to edit.
+涂抹保护需要保留的细节。	Paint over details to protect them.
+已匹配渐变。点击图片改用单色。	Gradient detected. Click to sample a solid color.
+Shift 加取色	Shift-click to add
+彩色按色相角度匹配，灰色只匹配明暗相近的灰色。	Matches hue for colors and similar lightness for grays.
+退出掩码预览  M	Exit Mask Preview  M
+渐变随选区范围调整，不改变原有透明度。	Gradient follows the selection and keeps existing alpha.
+选择底色或识别主体，保留选区外的颜色与细节。	Select a background or detect a subject. Only selected pixels change.
+保留明暗 · 	Keep Shading · 
+贴合、羽化、去杂点	Snap, Feather, Clean
+修正边缘覆盖	Correct Edge Coverage
+去除边缘残色	Remove Color Fringing
+忽略全透明像素	Ignore Fully Transparent Pixels
+按边界两侧的颜色调整选区。数值为修正范围，细线建议 2 到 4 像素。	Uses colors on both sides of edges. Try 2–4 px for thin lines.
+按面积清理 · 像素数	Clean by Area · px
+按 M 检查选区。面积不超过设定值才处理，0 关闭。	Press M to check the mask. Affects areas up to the limit. Set 0 to disable.
+多色替换、线稿、透明度	Colors, Lines, Alpha
+多色分别替换	Replace Multiple Colors
+适合黑底光效、彩底图标。点击取色，从原图指定要去掉的底色。	For glows on black or icons on color. Pick a background color from the original.
+从浅色纸上提取签名、印章和手绘图。	Extract signatures, seals and drawings from light paper.
+淡化纸面阴影	Reduce Paper Shadows
+与底色越接近，像素就越透明。调高透明阈值去除杂色，调低实色阈值加深图案。	Colors closer to the background become more transparent. Raise the first threshold to clear noise or lower the second for stronger ink.
+提高第一项去纸纹，降低第二项加深笔迹。	Raise the first to remove texture. Lower the second to darken ink.
+取消并返回换色	Cancel and Return to Recolor
+修改已有标注	Edit Annotations
+重新编辑上一组标注	Edit Last Annotations
+保留矢量标注	Keep Vector Annotations
+SVG 中仍保留标注下的原图，请勿用标注遮挡敏感信息。	SVG keeps the image under annotations. Do not use them to hide sensitive data.
+标出原位置并连线	Connect to Original Location
+点击自动递增	Increment on Click
+拖动端点调整指向，拖动文字左上角调整文字位置。	Drag the endpoint to aim. Move the text from its top-left corner.
+拖动两个圆心分别调整取样点和镜片位置。	Drag each center to move the sample or the lens.
+按 Tab 切换标注，拖动端点或角可调整。按 V 返回绘制。	Tab cycles marks. Drag handles to adjust. Press V to draw.
+从要指向的位置拖出文字框，单击可自动放置。	Drag from the target to place the label or click for auto placement.
+Shift + Return 换行，点击图片放置文字。	Shift-Return adds a line. Click to place text.
+点击图片放置编号。	Click to place a number.
+从细节处拖出放大镜，单击可原地放大。	Drag out a loupe or click to magnify in place.
+拖动画笔，松开后可继续画下一笔。	Drag to draw. Release to start another stroke.
+拖动绘制，按住 Shift 对齐到 45° 倍数。	Drag to draw. Hold Shift for 45° steps.
+按住 Shift 拖出正方形或正圆。	Hold Shift for a square or circle.
+原位置变透明	Clear Source Area
+保留原位置的内容	Keep Source Area
+拖动四个角贴合画面。切回等比缩放会恢复原构图。透视结果为位图。	Drag corners to fit. Proportional mode restores the framing. Perspective creates a raster image.
+拖动四角缩放，拖动图片自动对齐中心。按住 Shift 暂停吸附。	Drag corners to resize. Drag to snap to center. Hold Shift to disable snapping.
+格子较小，建议每格至少 4 像素。请在导出后试扫。	Small modules. Use at least 4 px each and test the exported code.
+保留四格白边，按整格调整大小。导出后请试扫。	Keep a four-module border. Resize in whole modules and test after export.
+去掉浅色纸张与阴影，保留笔迹颜色。	Remove light paper and shadows while keeping ink colors.
+去除与边缘相连的底色，保留内部同色细节。	Remove the connected background and retain interior colors.
+只保留本机识别到的主体，请检查边缘。	Keep detected subjects only. Check the edges.
+宽度上限 · 像素	Max Width · px
+保留矢量贴图	Keep Vector Overlay
+SVG 中仍保留贴图下的原图。隐藏敏感信息请使用实色遮盖。	SVG keeps the underlying image. Use a solid cover for sensitive data.
+使用图片水印…	Use Image Watermark…
+预览时点击顶部「批量」，可以给多张图片添加同一水印。	Click Batch during preview to reuse this watermark.
+压暗叠加，白色不改变不透明底图。	Darkens the image. White leaves opaque pixels unchanged.
+提亮叠加，黑色不改变不透明底图。	Lightens the image. Black leaves opaque pixels unchanged.
+请至少选取两帧。	Choose at least two frames.
+跳过的帧时长会合并到上一帧。	Skipped durations go to the previous frame.
+0 不限。超出上限会等比缩小，保留选段帧数和时长。	0 means unlimited. Resizes to fit while keeping frame count and duration.
+正在导出动图	Exporting animation
+另窗编辑此帧	Edit Frame in New Window
+在编辑器按 ⌥⌘C 复制调整，回到这里可套用到选段。	Copy adjustments with ⌥⌘C in the editor, then paste them onto this clip.
+请在编辑器按 ⌥⌘C 复制调整	Copy adjustments with ⌥⌘C first
+正在处理当前帧	Processing current frame
+调整改变了画面尺寸，请重新裁剪	Dimensions changed. Crop again.
+拖动画面选取范围，按住 Shift 拖出方形。拖动边角调整大小。	Drag to select. Shift locks a square. Drag edges or corners to resize.
+翻帧检查构图。同一个选框将用于所有帧，裁剪后再按长边上限缩小。	Check framing across frames. Applies the same crop to all frames before resizing.
+翻页检查选框。不同大小的页面按比例裁剪，复制、编辑和导出都使用框内区域。	Check each page. Copy, edit and export use the same relative crop across page sizes.
+请至少选取两帧再播放	Choose at least two frames to play
+单帧长边上限	Max Frame Edge
+列数 0 自动排列 · 长边 0 保留原尺寸	0 columns for auto layout. 0 edge for original size.
+逐行排列，空位透明。生成后在新窗口编辑。	Rows with transparent empty cells. Opens in a new window.
+正在生成帧图	Creating contact sheet
+当前帧未载入	Frame not loaded
+正在打开 PDF	Opening PDF
+正在提取画面	Extracting frames
+正在渲染页面	Rendering page
+请先完成裁剪	Finish cropping first
+正在导入图片	Importing images
+正在选择位置	Choosing location
+已停止，导出	Stopped. Exported
+页面过大，请裁剪或降低分辨率。	Page too large. Crop or lower the resolution.
+保留透明背景	Keep Transparency
+透明背景只影响页面未绘制的区域。	Only affects unpainted page areas.
+[  设为起点	[  Set Start
+设为终点  ]	Set End  ]
+JPEG 会将透明区域合成到白底。	JPEG flattens transparency onto white.
+按原帧号保存到新的子文件夹。	Saves by original frame number in a new subfolder.
+按原页码保存到新的子文件夹。	Saves by original page number in a new subfolder.
+打开输出文件夹	Open Output Folder
+正在提取画面 · Esc 停止	Extracting · Esc to stop
+正在准备画面 · Esc 停止	Preparing frames · Esc to stop
+拖动框选 · 方向键微调 · 回车完成 · Esc 取消	Drag to select · Arrows to nudge · Return to finish · Esc to cancel
+空格播放或暂停 · 左右键切换画面 · 回车打开	Space to play or pause · Arrows to navigate · Return to open
+左右方向键翻页 · 回车打开	← → Change page · Return to open
+点击图形或用方向键切换。按 Shift 点击多个部分，可合并成一张。	Click or use arrows to select. Shift-click parts to merge them.
+按从上到下、从左到右的首次出现顺序编号。若同一图形被拆开，可返回降低透明阈值。	Numbered top to bottom, then left to right. Lower the alpha threshold if a shape is split.
+请先合并所选图形，或点击单个图形保留拆分	Merge selected shapes or click one to keep them separate
+选择图形存放位置	Choose Output Folder for Shapes
+编辑图片，选择工具	Edit Image, Choose Tool
+只改这个图形…	Edit Only This Shape…
+替换这种颜色…	Replace This Color…
+去掉相连色块…	Remove Connected Color…
+取消保护原色	Unprotect Color
+保护原图颜色	Protect Original Color
+局部处理与打码	Retouch & Redact
+查找所有工具…	Find All Tools…
+成品尺寸 · 毫米	Print Size · mm
+间距 · mm	Gap · mm
+保持像素尺寸，按此 DPI 导出	Keep Pixels and Export at This DPI
+应用后导出 PNG、JPEG 和 TIFF 会写入所选 DPI。	After applying, PNG, JPEG and TIFF exports include the selected DPI.
+写入打印分辨率	Embed Print Resolution
+正在添加二维码	Adding QR code
+正在生成二维码	Creating QR code
+已复制二维码 PNG	QR code copied as PNG
+二维码.svg	QR Code.svg
+输入内容后自动预览	Enter content for a live preview
+贴到当前图片	Place on Current Image
+贴到当前图片会先应用待处理的修改。	Placing the code applies pending changes.
+创建图片会另开窗口，贴图可拖动位置。	Create opens a new window. Drag to position an overlay.
+生成后可以继续编辑或导出 SVG。	Edit or export as SVG after creating.
+Shift + 回车换行。文字仅在本机处理。	Shift-Return adds a line. Text stays on this device.
+复制 PNG	Copy PNG
+这一行需要文字，按 Esc 可取消修改	Enter text or press Esc to cancel
+切换行时保存本行修改。Tab 前进，Shift Tab 后退。	Switching lines saves edits. Tab moves forward and Shift-Tab moves back.
+只更新识别结果，图片上的文字保持原样。	Only the recognized text changes. Image pixels stay intact.
+Tab 下一格	Tab for Next Cell
+点击图片添加分隔线，点击已有线移除。文字块按中心位置归入单元格。	Click the image to add or remove dividers. Each block goes to the cell containing its center.
+点击单元格可修改或补字。复制时以制表符分列，请核对空白格。	Click cells to edit. Columns copy as tab-separated text. Check empty cells.
+没有匹配行，原选择已保留	No matches. Previous selection kept.
+已压暗选区外，可调整曝光	Outside area darkened. Adjust exposure.
+请核对遮盖范围，可拖动四角调整	Check coverage. Drag the corners to adjust.
+正在本机读取条码	Reading codes on device
+正在本机识别文字	Recognizing text on device
+正在导出文字层	Exporting text layer
+读取图中条码	Read All Codes
+读取选区条码	Read Selected Codes
+识别整张图片	Read Entire Image
+识别选区文字	Read Selected Area
+复制全部内容	Copy All Content
+复制所选内容	Copy Selected Content
+复制全部文字	Copy All Text
+复制所选文字	Copy Selected Text
+输入关键词按回车或点上方条件追加选行。长数字匹配至少 6 位，识别可能遗漏。	Press Return or choose a filter to add matching lines. Long numbers have 6+ digits. Check for missed text.
+选中含关键词的行	Select Matching Lines
+二维码与条码	QR & Barcodes
+可拖动框选图案，请留出白边。只在本机读取文本，不打开链接。	Drag around a code with its white margin. Reads locally without opening links.
+点击图案或列表选择。链接只显示为文字，复制前请核对内容。	Click a code or list entry. Check link text before copying.
+自动纠正拼写	Correct Spelling
+拖动框选要识别的区域，或直接识别整张图片。系统在本机处理。	Drag to select an area or read the entire image. Processing stays on device.
+提取代码或序列号时，可以关闭拼写纠正。	Turn off spelling correction for codes or serial numbers.
+可搜索 PDF…	Searchable PDF…
+保存整幅图片，文字层使用当前识别结果。	Saves the entire image with the current text layer.
+保存整幅图片，只有所选行加入文字层，其余内容仍可见。	Saves the entire image. Only selected lines become searchable. Other content stays visible.
+点击图中文字或下方结果可选多行。	Click image text or results to select lines.
+仅处理选区外	Outside Selection Only
+点击要借用的纹理，再选取待修补区域。	Sample a texture, then select the area to repair.
+取样点与修补位置相同，请按 ⌘ 点击其他位置。	Sample matches the target. ⌘-click another location.
+取样点对齐首个选框中心，其他选框沿用相同偏移。⌘ 点击重新取样。	Sample aligns to the first box center. Other boxes use the same offset. ⌘-click to resample.
+取样点对齐第一笔起点。⌘ 点击更换整组选区的取样点。	Sample aligns to the first stroke. ⌘-click to resample all strokes.
+参考选区外的颜色修补小污点，适合纸张、天空等平滑背景。	Fills small spots from nearby colors. Best on smooth backgrounds like paper or sky.
+请放大检查实色遮盖的边缘和范围。	Zoom in to check coverage and edges.
+选中内容保持原样。隐藏敏感内容请用实色遮盖。	Selected areas stay intact. Use a solid cover for sensitive data.
+隐藏敏感内容时建议用实色遮盖。	Use a solid cover to hide sensitive data.
+同步调整上一块	Update Last Area
+按住 Shift 拖动可画正圆。	Shift-drag for a circle.
+按住 Shift 拖动可画正方形。	Shift-drag for a square.
+松开自动闭合，Esc 取消这一笔。	Release to close. Esc cancels the stroke.
+逐点点击，拖动顶点可微调。按住 Shift 限制为水平或垂直。	Click to add vertices. Drag to adjust. Shift locks to either axis.
+点击相连色块，左右拖动调容差。Shift 点击临时反向。	Click a connected color and drag sideways for tolerance. Shift-click to invert temporarily.
+每笔都从起点取色，容差只影响新笔画。	Each stroke samples its start. Tolerance applies to new strokes only.
+所有笔画共用处理方式。⌘Z 撤销上一笔，按住 Option 拖动画布。	All strokes share one treatment. ⌘Z undoes a stroke. Option-drag to pan.
+放弃局部调整，返回选行	Discard Changes and Return to Lines
+选区 · 像素	Selection · px
+Tab 切换	Tab to Cycle
+拖动追加选区，点击选区再调整。所有选区共用同一处理方式，导出前请检查有无遗漏。	Drag to add areas. Click to adjust. All areas share one treatment. Check them before export.
+点击图片或主色取样	Sample the image or a dominant color
+选定目标色会加入列表。再取一种原色可继续添加。	Pick a target to add a pair, then sample another color.
+按最接近的原色一次匹配，各组互不叠加。左边是原色，右边是结果。	Each pixel matches the nearest source once. Left is original, right is result.
+移除全图匹配色，可调整范围	Remove matches and adjust the scope
+全图精确替换，可调整容差	Replace exact matches, then adjust tolerance
+调整照片质量，保留尺寸	Adjust quality, keep dimensions
+有损压缩，保留尺寸	Lossy, keep dimensions
+索引色压缩，保留尺寸	Indexed, keep dimensions
+完整保留，空白区域透明	Fit with transparent padding
+等比裁切，可拖动构图	Crop to fit and drag to reframe
+完整保留，原图虚化填充	Fit with blurred padding
+按指定宽高缩放，可能变形	Scale both axes, may stretch
+按原比例缩放	Scale proportionally
+等比例调整高度	Adjust height proportionally
+等比例调整宽度	Adjust width proportionally
+正在读取本机字体	Loading installed fonts
+海岬  Pico  032	Summit  Pico  032
+取消  Esc	Cancel  Esc
+没有找到匹配的字体。	No matching fonts.
+↑ ↓ 选择    Return 使用    Esc 取消	↑ ↓ Select    Return Use    Esc Cancel
+去掉纯色背景	Remove a Solid Background
+修透明边与蒙版	Fix Edges and Masks
+改尺寸与制作头像	Resize and Make Avatars
+比较图片差异	Compare Images
+↑ ↓ 选择    Return 预览    Esc 返回	↑ ↓ Select    Return Preview    Esc Back
+↑ ↓ 选择    ⌘P 取消置顶    Return 打开	↑ ↓ Select    ⌘P Unpin    Return Open
+↑ ↓ 选择    ⌘P 置顶    Return 打开	↑ ↓ Select    ⌘P Pin    Return Open
+⌘/ 查看指南    Esc 返回	⌘/ Guide    Esc Back
+取消置顶  ⌘P	Unpin  ⌘P
+置顶  ⌘P	Pin  ⌘P
+关闭  Esc	Close  Esc
+查看指南   ⌘/	View Guide   ⌘/
+没有匹配结果，试试其他关键词。	No matches. Try other keywords.
+↑ ↓ 阅读    ⌘/ 切换工具    Esc 返回	↑ ↓ Read    ⌘/ Tools    Esc Back
+替换颜色、抠出主体	Replace colors or isolate a subject
+裁切与自动裁边	Crop and trim automatically
+缩放、头像、照片排版	Resize, avatars and print layouts
+曝光、白平衡、明暗	Exposure, white balance and tone
+打码、模糊、修补	Redact, blur or heal
+边框、圆角、阴影	Borders, corners and shadows
+锐化、降噪、双色调	Sharpen, denoise and duotone
+箭头、编号、文字	Arrows, numbers and text
+旋转、拉直、透视、净化文稿	Rotate, straighten, perspective and scans
+文字、图片、平铺	Text, images and tiling
+压缩、格式转换、描摹	Compress, convert and trace
+参考图、叠加和差异蒙版	Reference, overlay and difference mask
+抠图贴纸、外圈白边	Stickers and white outlines
+同时换色、互换两色	Replace or swap several colors
+签名、印章、颜色转透明	Signatures, seals and color to alpha
+蒙版、去黑边与白边	Masks and fringe removal
+涂选打码、擦除、修补	Paint to redact, erase or heal
+自由框选、九宫格、长图切片	Freehand, grid and long images
+叠加另一张图片	Add an image on top
+文字、二维码与条码	Text, QR codes and barcodes
+主色、相机和定位信息	Colors, camera and location
+检查文字和背景色	Check text and background colors
+点击复制颜色值	Click to copy a color
+放大后查看像素	Inspect pixels when zoomed
+切换背景底色	Change Preview Background
+检查透明区域的边缘	Inspect transparent edges
+查看调整前后效果	Compare before and after
+隐藏面板查看图片	Hide panels to view the image
+纵向滚动查看长图	Scroll vertically through tall images
+横向滚动查看全景图	Scroll across panoramas
+缩放至 100%	Zoom to 100%
+显示整张图片	Show the entire image
+复制可复用的参数	Copy reusable settings
+使用复制的参数	Use copied settings
+回到任意一步	Return to any step
+快速导出副本	Quick Export Copy
+使用当前格式，在原目录另存并编号	Save a numbered copy beside the source
+复制到新窗口	Duplicate in New Window
+转换、缩放、重命名	Convert, resize and rename
+批量自动裁边	Batch Auto Trim
+逐张识别白边、黑边或纯色留白	Detect white, black or solid margins per file
+批量导出时可保留原文件夹结构	Keep the folder structure on export
+批量清理标签	Batch Strip Metadata
+保留原格式并另存副本	Keep the original format and save copies
+长截图、网格、拼图	Screenshots, grids and collages
+按页编排多张图片	Arrange multiple images as pages
+多张图片合成 GIF、WebP 或 APNG	Combine images into GIF, WebP or APNG
+可搜索 PDF	Searchable PDF
+识别文字，保留原始画面	Recognize text and keep the original image
+长图转多页 PDF	Tall Image to PDF
+按 A4 分页，自动寻找留白	Split at gaps for A4 pages
+从一张图中选取多个画面	Select multiple areas from one image
+将文字或网址转为图片	Turn text or a URL into an image
+透明底或纯色底	Transparent or solid background
+单图、动图取帧与拼帧图、PDF	Images, frames, contact sheets and PDFs
+长边最多 2048 或 4096 像素	Limit long edge to 2048 or 4096 px
+按原分辨率导出多页 PDF	Export multiple pages at original resolution
+从剪贴板叠加图片	Overlay an image from the clipboard
+图标、长边、倍率	Icons, long edges and scales
+逆时针 90°	90° counterclockwise
+顺时针 90°	90° clockwise
+点击选择相连色块	Select connected colors
+画出闭合选区	Draw a closed selection
+椭圆与矩形选区	Oval and Rectangle
+拖动框选换色或局部处理范围	Drag to select an area to recolor or retouch
+逐点点击，按回车闭合	Click vertices and press Return to close
+自动识别边缘背景	Detect the background at the edges
+在本机识别并保留主体	Isolate subjects on device
+拖动选区并指定输出像素	Move the crop and set output dimensions
+按透明度收紧裁剪框	Fit crop to visible pixels
+裁去纯色边缘	Trim Solid Edges
+识别四周的留白	Detect blank margins
+居中铺满 512 × 512	Center crop to 512 × 512
+毫米与照片排版	Millimeters and print layouts
+拖动五个控制点调整明暗和颜色	Drag five points to adjust tones and colors
+分别调整八组颜色	Adjust eight color ranges
+校正整体偏色	Correct a color cast
+切换负片效果	Toggle negative image
+涂选后调整曝光与颜色	Brush on exposure and color adjustments
+从原图复制纹理到选区	Copy texture from the source
+框选需要隐藏的区域	Select areas to hide
+按角度旋转图片	Rotate to any angle
+自动拉直文字	Straighten Text
+按文稿文字行矫正倾斜	Correct skew using lines of text
+匹配另一张图片的明暗与色彩	Match lighting and colors to a reference
+用指定的几种颜色重绘整张图	Redraw the image with selected colors
+减少颗粒与杂色	Reduce grain and color noise
+文字标注、字幕	Labels and captions
+局部放大细节	Magnify details
+识别二维码和条形码	Recognize QR codes and barcodes
+去除矢量底色	Remove SVG Background
+只隐藏 SVG 中铺满画布的底色	Hide only the full-size background fill
+转为 SVG	Convert to SVG
+矢量描摹与路径导出	Trace vectors and export paths
+比较原尺寸图片的大小与偏差	Compare sizes and differences at full resolution
+转为 PNG	Convert to PNG
+透明位图导出	Export with transparency
+转为 WebP	Convert to WebP
+网页图片压缩	Compress images for the web
+将界面切换为深灰色	Use a dark interface
+将界面切换为浅灰色	Use a light interface
+外观跟随系统	System Appearance
+使用系统明暗设置	Follow system appearance
+单次最多 400 张切片	Up to 400 slices per export
+正在查找留白	Finding gaps
+按边缘底色查找空行或空列。增大阈值可忽略压缩杂色。	Find blank rows or columns using edge color. Raise the threshold to ignore compression noise.
+连续透明的行或列达到指定像素数时分开。提高阈值可忽略淡阴影。	Split at continuous transparent rows or columns. Raise the threshold to ignore faint shadows.
+重新识别并替换选框	Redetect and Replace Selections
+拖出多个选框，拖角调整尺寸。按住 ⌘ 可在框内新画，Tab 切换，⌘C 复制当前切片。	Drag to add boxes or resize corners. ⌘-drag inside a box to add another. Tab cycles. ⌘C copies.
+沿用选段帧时长	Use Original Frame Durations
+每帧时长 · 毫秒	Duration · ms
+0 不限。超出上限会等比缩小，保留全部帧。	0 means unlimited. Resizes to fit without dropping frames.
+透明区域填充白色。	Transparency becomes white.
+半透明按 50% 分界。	Alpha cutoff at 50%.
+空白区域留透明。	Empty areas stay transparent.
+分页预览已修改，请重新打开原图	Preview changed. Reopen the original.
+正在查找分页位置	Finding page breaks
+正在读取原图区域	Reading original region
+正在导出 PDF	Exporting PDF
+长图自动分页 · A4	Auto Paginate · A4
+在新窗口编辑本页	Edit Page in New Window
+各页等宽、顶部对齐。修改纸张或页边距后可重新自动分页。	Pages share a width and align at the top. Repaginate after changing paper or margins.
+分割线已在留白处，或附近没有留白	Dividers already aligned or no nearby gaps
+请先在画布上拖动框选	Drag a selection on the canvas first
+原图分页需要按高度分割，请检查图片和分割方式	Original pagination requires height splits. Check the image and split mode.
+选择切片存放位置	Choose Slice Folder
+按预览图高度分割，导出图片或 PDF 使用原始像素。	Split by preview height. Images and PDFs use the original pixels.
+等距基准高度	Base Height
+等距基准宽度	Base Width
+拖动分割线，或自动对齐留白。	Drag dividers or snap to gaps.
+拖动微调，修改基准值会重新等距切分。	Drag to refine. Changing the base resets equal spacing.
+多页 PDF	Multipage PDF
+透明区域使用白色底色。	Transparency becomes white.
+新建文件夹，按框选顺序编号，保留原始像素尺寸。	Creates a folder with full-resolution slices in selection order.
+在所选位置新建文件夹，按从左到右、从上到下的顺序编号。	Creates a folder. Files are numbered across each row, then down.
+显示切片文件夹	Show Slice Folder
+点击图片或色板取文字色。	Pick text color from the image or palette.
+点击图片或色板取背景色。	Pick background color from the image or palette.
+海岬  Aa  123	Summit  Aa  123
+灯塔和远处的帆船	Cabin by the alpine lake
+按 WCAG 2.2 文字对比度阈值检查。请在笔画内部取色，避开抗锯齿边缘。	Checks WCAG 2.2 text contrast. Sample inside strokes, away from antialiased edges.
+通过 AAA	AAA Pass
+色板已满，请先移除颜色	Palette full. Remove a color first.
+色板已满，按 I 可移除颜色	Palette full. Press I to remove colors.
+这些颜色已在色板中	Colors already in the palette
+正在制作色卡	Creating swatches
+色卡.svg	Swatches.svg
+将指针移到图片上	Move the pointer over the image
+单击复制，Shift 点击添加到色板。	Click to copy. Shift-click to collect.
+切换到上次的色板	Restore Previous Palette
+复制 HEX	Copy HEX
+复制 CSS	Copy CSS
+可粘贴 HEX 列表或 CSS 变量。各窗口共享色板，在选色器里点击即可用色。	Paste hex lists or CSS variables. All windows share this palette. Pick a swatch to use it.
+上下拖动控制点，双击恢复该点。	Drag a point vertically. Double-click to reset it.
+还原全部曲线	Reset All Curves
+点击画面中应为灰白色且保留细节的区域。	Click a neutral gray or white area that still has detail.
+还原全部色系	Reset All Ranges
+已开启黑白。要显示色彩，请在明暗面板关闭黑白。	B&W is on. Turn it off in Tone to show colors.
+色系下的小圆点表示已调整。相邻色系之间平滑过渡。	Dots mark adjusted ranges. Changes blend into neighboring colors.
+选择存放位置	Choose Destination
+预览 · ⌘C 复制此尺寸 · Esc 返回	Preview · ⌘C Copy this size · Esc Back
+1× 宽度 · px	1× Width · px
+按原图比例计算高度，倍率写入文件名。	Keeps proportions and adds the scale to each file name.
+边长 · px	Side · px
+请添加导出尺寸。	Add a size to export.
+透明区域会合成到白底。	Transparency becomes white.
+每种尺寸从当前图片独立生成，保存到新文件夹。原图尺寸不变。	Each size is rendered independently in a new folder. The original stays intact.
+包含单处修改，当前换色仅适用于这张图。	Individual edits limit this adjustment to the current image.
+复制换色参数	Copy Color Changes
+点击选择色标，拖动调整位置。引用此渐变的图形会一起变化。	Click a stop to select it and drag to move. All shapes sharing the gradient update.
+仅调整点中的填充或描边。点击色板或普通点击画面，回到同色调整。	Edits the selected fill or stroke. Click a swatch or the image to edit matching colors again.
+⌘ 点击填充、描边或渐变可单独调整。也可点上方「渐变」选择色标。	⌘-click a fill, stroke or gradient to edit it alone. Use Gradient to select stops.
+修改同色将覆盖此颜色的单处调整。⌘ 点击原图可单独修改一处。	Changing all matches replaces individual edits. ⌘-click to change one shape.
+点击画面选取同色。⌘ 点击只改一处填充或描边。隐藏后可能露出下层图形。	Click for matching colors. ⌘-click for one fill or stroke. Hiding may reveal shapes below.
+退出看图模式	Exit Viewer
+向左旋转 90°	Rotate Left 90°
+向右旋转 90°	Rotate Right 90°
+比较导出体积	Compare Export Sizes
+切换矢量与位图换色	Switch between vector and raster colors
+使用指南   ⌘/	User Guide   ⌘/
+打开图片   ⌘O	Open Image   ⌘O
+换色与抠图   1	Recolor & Cutout   1
+裁剪、旋转与翻转   2	Crop, Rotate & Flip   2
+调整尺寸   3	Resize   3
+色彩调整   4	Adjust Color   4
+局部模糊与打码   5	Blur & Redact   5
+画布与背景   6	Canvas & Background   6
+图像滤镜   7	Filters   7
+标注与水印   8	Annotate & Watermark   8
+添加水印   0	Add Watermark   0
+旋转与校正   9	Rotate & Correct   9
+提取文字   T	Recognize Text   T
+导出设置   ⌘S	Export Settings   ⌘S
+复制这一步的调整参数	Copy settings for this step
+粘贴调整   ⌥⌘V	Paste Adjustments   ⌥⌘V
+制作副本   ⌘D	Duplicate   ⌘D
+查看编辑历史与还原原图	History and Revert to Original
+撤销   ⌘Z	Undo   ⌘Z
+重做   ⇧⌘Z	Redo   ⇧⌘Z
+复制 PNG   ⌘C	Copy PNG   ⌘C
+复制图片主色，每行一个颜色代码	Copy dominant colors, one code per line
+查找工具   ⌘K	Find Tools   ⌘K
+图片信息   ⌘I	Image Info   ⌘I
+同目录上一张  ⌥←	Previous Image  ⌥←
+同目录下一张  ⌥→	Next Image  ⌥→
+复制颜色代码	Copy Color Code
+展开或收起选色器	Toggle Color Picker
+另存为   ⇧⌘S	Save As   ⇧⌘S
+应用当前调整   Return	Apply Adjustment   Return
+取消本次调整   Esc	Cancel Adjustment   Esc
+分屏对比，空格查看整张	Split View · Space for full image
+切换取色范围 · 单点、3 × 3、5 × 5、9 × 9   [ ]	Sample area · Point, 3 × 3, 5 × 5 or 9 × 9   [ ]
+将当前颜色加入色板	Add color to palette
+放大并复制颜色   I	Pick and Copy Color   I
+切换像素网格   G	Toggle Pixel Grid   G
+隐藏最底层铺满画布的纯色填充，保留前景的同色图形	Hide the bottom solid fill and keep matching foreground colors
+切换 SVG 矢量预览与原始像素，取色时使用像素视图	Switch SVG between vectors and original pixels. Sampling uses pixels.
+切换透明区域底色，不影响导出	Change transparency preview without affecting export
+放大   ⌘+	Zoom In   ⌘+
+缩小   ⌘−	Zoom Out   ⌘−
+实际大小   ⌘1	Actual Size   ⌘1
+适应窗口   ⌘0	Fit Window   ⌘0
+移除这一种保护色	Remove Protected Color
+移除这个取样点	Remove Sample
+以主取样色为基准，保留阴影和高光	Keep shadows and highlights relative to the main sample
+定位蒙版中非黑色的区域，包括半透明边缘	Zoom to nonblack mask areas including soft edges
+定位蒙版中非白色的区域，包括半透明边缘	Zoom to nonwhite mask areas including soft edges
+综合比较颜色和明暗，容差与过渡都为 0 时精确匹配 RGB	Compare color and lightness. Zero tolerance and falloff match exact RGB.
+忽略深浅，按色相角度选择。灰色样本只匹配明暗相近的灰色	Match hue across lightness levels. Grays match similar grays only.
+忽略颜色，选中明暗相似的像素	Ignore color and match similar brightness
+把剪贴板图片放到透明区域下方	Place the clipboard image under transparent areas
+按当前变换和不透明度复制透明 PNG，不含底图	Copy the transformed overlay with opacity as a transparent PNG
+从调整前的图片复制选中区域，自动去掉透明边缘	Copy selected source pixels and trim transparent edges
+从调整前的图片复制未选区域，自动去掉透明边缘	Copy unselected source pixels and trim transparent edges
+拖动直方图上的黑场和白场，或输入数值	Drag the histogram endpoints or enter values
+恢复黑场 0、白场 255	Reset black to 0 and white to 255
+自动拉伸亮度范围	Stretch the tonal range automatically
+导出 PDF	Export PDF
+导出 PNG	Export PNG
+选择字体 · Esc 返回编辑	Choose Font · Esc to return
+使用指南 · Esc 返回编辑	Guide · Esc to return
+查找工具 · Esc 返回编辑	Find Tools · Esc to return
+图片信息 · Esc 返回编辑	Image Info · Esc to return
+点击取色 · Shift 点击收集 · Esc 退出	Click to sample · Shift-click to collect · Esc to exit
+点击复制颜色 · Esc 退出	Click to copy color · Esc to exit
+点击图片选择原图中的色系	Click to choose a source color range
+点击灰白区域校正白平衡	Click a neutral area for white balance
+点击图片选取目标颜色	Click to pick a target color
+左为当前图，右为对比结果 · 拖动分隔线	Current / comparison · Drag divider
+左为调整前，右为预览 · 拖动分隔线对比	Before / preview · Drag divider
+左为原图，右为当前图 · 拖动分隔线对比	Original / current · Drag divider
+调整前 · 空格返回	Before · Space to return
+原图 · 空格返回	Original · Space to return
+拖动定位细节 · Option 拖动平移	Drag for detail · Option-drag to pan
+拖动分界 · Option 拖动平移	Drag divider · Option-drag to pan
+先点击可借用的纹理 · Option 拖动平移	Sample a texture · Option-drag to pan
+拖动框选修补范围 · ⌘ 点击重新取样	Drag to repair · ⌘-click to resample
+十字为取样位置 · ⌘ 点击重新取样	Crosshair marks sample · ⌘-click to resample
+叠色为透明区域 · M 返回	Tint shows transparency · M to return
+叠色为不透明区域 · M 返回	Tint shows opacity · M to return
+叠色为选中区域 · M 返回	Tint shows selection · M to return
+点击图形 · ← → 切换 · ⌘C 复制 · Esc 返回	← → Switch · ⌘C Copy · Esc Back
+白色为透明区域 · M 返回	White is transparent · M to return
+白色为不透明区域 · M 返回	White is opaque · M to return
+白色为抠除区域 · M 返回	White is removed · M to return
+白色为选中区域	White is selected
+选择 PNG 或 WebP 保留透明背景	Choose PNG or WebP to keep transparency
+拖动框选 · Shift 正方形 · 方向键微调	Drag to select · Shift for square · Arrows to nudge
+点击选择切片 · Option 拖动平移	Click slices · Option-drag to pan
+拖动选择识别区域 · Return 识别	Drag to select · Return to read
+Return 确认 · Tab 下一行 · Esc 取消	Return to confirm · Tab next line · Esc cancel
+Return 确认 · Tab 下一格 · Esc 取消	Return to confirm · Tab next cell · Esc cancel
+点击增减分隔线 · Return 复制表格	Click to toggle dividers · Return to copy
+点击图案选择 · Return 复制	Click a code · Return to copy
+点击文字选择行 · Return 复制	Click lines · Return to copy
+绕中心拖动 · Shift 每 15° 吸附 · 方向键微调	Drag to rotate · Shift for 15° · Arrows to nudge
+拖动四角 · 方向键微调	Drag corners · Arrows to nudge
+透视校正预览	Perspective preview
+沿水平或垂直参考线拖动以拉直	Drag along a horizontal or vertical line
+拖动构图 · Option 拖动平移	Drag to reframe · Option-drag to pan
+拖动四角 · ⌘Z 撤销变形	Drag corners · ⌘Z to undo
+拖动贴图 · ⇧⌘V 继续粘贴	Drag overlay · ⇧⌘V to paste another
+调整水印后可进入批量处理复用	Reuse your watermark in Batch
+拖动放置水印 · 方向键微调	Drag watermark · Arrows to nudge
+拖动渐变中心 · Option 拖动平移	Drag gradient center · Option-drag to pan
+拖动调整光照中心 · Option 拖动平移	Drag light center · Option-drag to pan
+拖动标注 · Delete 删除 · V 绘制	Drag to move · Delete to remove · V to draw
+V 选择移动 · 方向键微调	V to move · Arrows to nudge
+点击选同色 · ⌘ 点击选单处或渐变色标	Click for matches · ⌘-click for one shape or stop
+点击相连色块 · Shift 临时反向 · M 检查掩码	Click to select · Shift to invert · M for mask
+拖动选择范围 · Shift 等宽高 · Esc 取消	Drag to select · Shift to constrain · Esc to cancel
+点起点或回车闭合 · ⌘Z 撤回 · Esc 取消	Click start or Return to close · ⌘Z Undo · Esc Cancel
+拖动圈选 · Esc 取消 · M 检查掩码	Drag to lasso · Esc Cancel · M Mask
+点击图片取原色 · 按 M 查看掩码	Click to sample · M for mask
+拖动涂选 · 按 M 检查掩码	Drag to select · M for mask
+拖动保护原图细节 · 按 M 检查掩码	Drag to protect · M for mask
+左右拖调容差 · Shift 加取 · ⌘ 保护色	Drag for tolerance · Shift add · ⌘ protect
+拖动涂抹 · [ ] 改变直径 · M 查看掩码	Drag to paint · [ ] Size · M Mask
+拖动框选 · 已锁定宽高比	Drag to select · Aspect ratio locked
+拖动框选 · 按住 Shift 拖出正方形	Drag to select · Shift for square
+拖动平移 · 滚轮缩放 · 双击切换实际大小	Drag to pan · Scroll to zoom · Double-click for actual size
+拖动平移 · 滚轮缩放	Drag to pan · Scroll to zoom
+PDF 页面预览	PDF Page Preview
+拖入图片即可打开	Drop an image to open it
+从剪贴板粘贴	Paste from Clipboard
+打开示例图片	Open Sample Image
+打开雪山示例	Open Summit Sample
+每次最多导出 12 种尺寸	Export up to 12 sizes at once
+已添加此尺寸	Size already added
+尺寸超出范围	Size out of range
+输出格式无效	Invalid output format
+倍率超出宽度上限	Scaled width exceeds the limit
+请选择 1 至 12 种尺寸	Select 1–12 sizes
+未找到独立的铺满底色，请在矢量换色中按 ⌘ 点击填充	No separate full-size background. ⌘-click a fill in Vector Colors.
+底色已经隐藏，可在单处颜色中恢复	Background hidden. Restore it in Single mode.
+去掉底色将清空画面，已保留原图	Removing the background would empty the image. Original kept.
+底层没有明显露出，请按 ⌘ 点击要隐藏的填充	Bottom layer barely visible. ⌘-click the fill to hide.
+缺少渐变定义	Missing gradient definition
+缺少色标位置	Missing stop position
+无法读取渐变色标	Cannot read gradient stop
+点击位置超出画布	Click outside canvas
+SVG 的填充和描边过多，请从色板选择	Too many SVG fills and strokes. Choose from the palette.
+请点击较实的图形内部	Click inside a more opaque shape
+请点击填充、描边或渐变内部	Click inside a fill, stroke or gradient
+无法确定图形，请避开边缘或叠色区域	Ambiguous shape. Avoid edges or overlapping colors.
+请从渐变条选择色标	Select a stop on the gradient bar
+没有渐变色标	No gradient stops
+矢量换色参数无效	Invalid vector color settings
+矢量换色需要 SVG，图片已是位图	Vector colors require SVG. This image is rasterized.
+SVG 中没有匹配的原色	No matching source color in SVG
+需要原始 SVG 图形	Original SVG shapes required
+无法读取 SVG 透明度	Cannot read SVG opacity
+SVG 颜色过多，请改用位图换色	Too many SVG colors. Use raster colors.
+没有可替换的矢量颜色	No vector colors to replace
+调整后 SVG 超过 32 MB	Edited SVG exceeds 32 MB
+找不到渐变色标	Gradient stop missing
+仍有窗口正在处理图片，请等待完成或先停止批量处理	Some windows are busy. Wait or stop the batch first.
+\n如需保留，请取消并分别导出。	\nCancel and export each image to keep changes.
+放弃修改并退出	Discard and Quit
+窗口或图片已变化，请检查后重新退出	Windows or images changed. Review before quitting.
+矢量换色已匹配 {n} / {total} 个原色	Matched {n} of {total} SVG colors
+已粘贴{label}，可继续调整	Pasted {label}. Adjust as needed.
+已复制 {} 个主色	Copied {} dominant colors
+建议旋转 {:.1}°，可继续微调	Suggested rotation {:.1}°. Adjust as needed.
+导出 PNG、JPEG 和 TIFF 时将写入 {n} DPI	PNG, JPEG and TIFF will use {n} DPI
+已复制{}参数	Copied {} settings
+{} × {} px · ⌘0 适应窗口	{} × {} px · ⌘0 Fit Window
+字号已缩小至 {new} px	Font reduced to {new} px
+已复制 {text}	Copied {text}
+请使用 .{ext} 扩展名	Use the .{ext} extension
+WebP 第 {} 帧压缩失败 · {e:?}	WebP frame {} compression failed · {e:?}
+无法读取第 {} 张图片	Cannot read image {}
+{} × {} · 遮盖需 {w} × {h}	{} × {} · Cover requires {w} × {h}
+图片 {w} × {h} 太小，无法容纳固定裁剪框	Image {w} × {h} is too small for this crop
+图片 {w} × {h} 太小，裁去边缘后没有剩余内容	No pixels left after trimming {w} × {h}
+输出路径包含文件或符号链接 · {}	Output path contains a file or symlink · {}
+无法创建目录 · {}	Cannot create folder · {}
+{} · 已跳过文件、软件包或符号链接	{} · Skipped files, packages or symlinks
+{原名}-Pico	{name}-Pico
+第 {} 步「{}」参数无效	Invalid settings in step {} “{}”
+等比缩放后为 {} × {}，请降低目标尺寸	Would resize to {} × {}. Reduce the target size.
+第 {} 步「{}」失败	Step {} “{}” failed
+已复制 {code}	Copied {code}
+无法打开 {}	Cannot open {}
+图片已发生变化，请重新添加 {}	Image changed. Add {} again.
+质量 {q}	Quality {q}
+{n} 色	{n} colors
+WebP 编码失败 {e:?}	WebP encoding failed {e:?}
+保持原尺寸仍需 {} KB，可提高上限或允许缩小	Original size needs {} KB. Raise the limit or allow downscaling.
+请输入 {min} 到 {max} 之间的数值	Enter a value from {min} to {max}
+文件超过 {limit_mb} MB	File exceeds {limit_mb} MB
+图片尺寸 {} × {} 超过编辑上限，可尝试「文件 → 缩小打开副本」	{} × {} exceeds the editing limit. Try File → Open Smaller Copy.
+{kind}处理失败，已导出 {count} 张	{kind} failed. Exported {count}.
+写入 {leaf} 失败，已导出 {count} 张至 {}	Cannot write {leaf}. Exported {count} to {}.
+第 {} 步处理失败	Step {} failed
+第 {start} 帧处理失败	Cannot process frame {start}
+第 {start} 帧裁剪框超出画面	Crop outside frame {start}
+往返后超过 {MAX_FRAMES} 帧，请缩短选段或增大间隔	Bounce exceeds {MAX_FRAMES} frames. Shorten the clip or increase the interval.
+第 {at} 帧解码失败	Cannot decode frame {at}
+无法解码第 {index} 帧	Cannot decode frame {index}
+帧图需要 1 至 {MAX_FRAMES} 帧	Choose 1–{MAX_FRAMES} frames for the sheet
+第 {i} 帧解码失败	Cannot decode frame {i}
+第 {i} 帧尺寸不同	Frame {i} has different dimensions
+动图超过 {MAX_FRAMES} 帧	Animation exceeds {MAX_FRAMES} frames
+第 {i} 帧写入失败	Cannot write frame {i}
+{d} 位	{d}-bit
+系统条码识别暂不可用（{status}）	Barcode detection unavailable ({status})
+系统文字识别暂不可用（{status}）	Text recognition unavailable ({status})
+第 {} 页处理失败	Cannot process page {}
+第 {} 页「{}」处理失败	Page {} failed at “{}”
+第 {i} 页读取失败	Cannot read page {i}
+第 {i} 页过大，请降低分辨率	Page {i} too large. Lower the resolution.
+第 {i} 页无法转换，已导出 {count} 页	Cannot convert page {i}. Exported {count}.
+第 {i} 页写入失败，已导出 {count} 页	Cannot write page {i}. Exported {count}.
+系统{}检测不可用（{n}）	{} detection unavailable ({n})
+未检测到{}，可手动拖动框选	No {} detected. Drag to select manually.
+新增 {n} 处{}，请检查有无遗漏	Added {n} {} regions. Check for missed areas.
+当前画布太小，至少需要 {side} × {side} 像素	Canvas too small. Use at least {side} × {side} px.
+第 {} 张的重叠区域超出范围	Overlap outside image {}
+无法打开第 {} 张图片	Cannot open image {}
+系统主体抠图暂不可用（{n}），请尝试取色或手动涂选	Subject detection unavailable ({n}). Sample a color or paint manually.
+同目录共 {} 张图片	{} images in this folder
+{stem} · 转换.{ext}	{stem} · Converted.{ext}
+{activity} · 第 {} 轮   {} / {}	{activity} · Pass {}   {} / {}
+正在停止  {n} / {}	Stopping  {n} / {}
+已停止，保留已导出的 {n} 张图片	Stopped. Kept {n} exported images.
+已导出 {n} 张图片	Exported {n} images
+{w} × {h} 超过编辑上限，缩小打开副本？	{w} × {h} exceeds the editing limit. Open a smaller copy?
+{stem} · 分页预览.png	{stem} · Page Preview.png
+已分离 {count} 个图形	Separated {count} shapes
+已应用{label}	Applied {label}
+{{原名}}-{suffix}	{{name}}-{suffix}
+已导出 {}	Exported {}
+请选择 .{ext} 后缀，或更改导出格式	Use .{ext} or change the export format
+{} × {} 蒙版已缩放至画布尺寸。	Scaled {} × {} mask to canvas size.
+选中 {:.1}%	{:.1}% selected
+图片序列.{ext}	Image Sequence.{ext}
+已导出 {} 帧 · {w} × {h} px · {:.1} KB	Exported {} frames · {w} × {h} px · {:.1} KB
+已导出 {} 页  ·  {:.1} KB	Exported {} pages  ·  {:.1} KB
+样图裁剪框  {} × {} px  ·  暂不使用	Sample crop  {} × {} px  ·  Off
+按样图 {w} × {h} 的相对位置与宽高比例裁剪。	Uses relative position and size from the {w} × {h} sample.
+固定在 ({}, {})，保留 {} × {} px。	Fixed at ({}, {}), keeping {} × {} px.
+裁去左 {}、右 {}、上 {}、下 {} px。	Trim left {}, right {}, top {}, bottom {} px.
+相似图片   ·   第 {} / {} 组	Similar Images   ·   Group {} of {}
+跳过 {} 项	Skipped {}
+{} / {total} 对	{} / {total} pairs
+将移出 {count} 张	Removing {count} images
+已恢复队列 · 共 {} 张	Queue restored · {} images
+未找到相似静态图片 · 跳过 {} 项	No similar images · Skipped {}
+未发现重复 · 跳过 {} 项	No duplicates · Skipped {}
+移出 {} 张 · 剩余 {} 张	Removed {} · {} remaining
+第 {} 组	Group {}
+{} 组重复文件	{} duplicate groups
+第 {} 张图片无法打开\n{e}	Cannot open image {}\n{e}
+读取图片  {} / {}	Loading  {} / {}
+共 {count} 张	{count} images
+{ms} ms · 单独	{ms} ms · Custom
+正在压缩 · 第 {} 轮  {} / {total}	Compressing · Pass {}  {} / {total}
+第 {} 帧	Frame {}
+GIF 取整后为 {ms} 毫秒。	GIF rounds to {ms} ms.
+{w} × {h} px   ·   {total} 帧   ·   {:.3} 秒	{w} × {h} px   ·   {total} frames   ·   {:.3} s
+{序号}-{原名}	{index}-{name}
+第 {} 张 · {err}	Image {} · {err}
+→ {n} · 原格式	→ {n} · Original format
+{原名}	{name}
+{序号}	{index}
+{目录}	{folder}
+示例  {name} · 原格式	Example  {name} · Original format
+示例  {name}.{}	Example  {name}.{}
+已选 {n} 项	{n} selected
+定点遮盖 {} 处 · 仅限 {w} × {h} 像素。位置固定，请逐张预览核对。	{} fixed covers · {w} × {h} px only. Preview every image to check placement.
+方案 {:02}	Preset {:02}
+历史 {k:02}	History {k:02}
+共 {} 个原色	{} source colors
+原图副本 · {}  ·  {} → {} 字节	Original copy · {}  ·  {} → {} bytes
+{} · 预览.{ext}	{} · Preview.{ext}
+输出  ·  {}	Output  ·  {}
+已添加 {added} 张，跳过 {} 项 · {err}	Added {added}, skipped {} · {err}
+已添加 {added} 张图片，列表共 {} 张	Added {added} images, {} total
+第 {} 和 {} 张	Images {} and {}
+已识别 {n} 处重叠，请检查接缝	Found {n} overlaps. Check the seams.
+识别到 {found} / {n} 处，未确定的接缝保留原图	Found {found} / {n}. Uncertain seams keep both images.
+当前  {}	Current  {}
+{} × {} px · 点「图片」更换	{} × {} px · Click Image to change
+有 {} 项无法读取 · {error}	Cannot read {} items · {error}
+已复制 {} 条失败原因	Copied {} errors
+{prefix}   成功 {ok} 张，失败 {bad} 张	{prefix}   {ok} succeeded, {bad} failed
+ · 减少 {removed} 字节	 · Saved {removed} bytes
+正在扫描文件夹 · 已找到 {} 张图片	Scanning folders · {} images found
+共 {count} 张图片	{count} images
+虚化 {} · 褪色 {}% · 曝光 {:.1} EV	Blur {} · Fade {}% · Exposure {:.1} EV
+透明区域将填充为 #{}	Fill transparency with #{}
+减少 {n} 字节  ·  	Saved {n} bytes  ·  
+在访达中显示 {name}	Show {name} in Finder
+上一步 · {}	Previous Step · {}
+已按原始像素对齐，偏移 ({}, {})	Aligned at actual size with offset ({}, {})
+第 {} / {n} 处  ·  {} 像素  ·  ({}, {})  ·  Tab 下一处	{} / {n}  ·  {} px  ·  ({}, {})  ·  Tab Next
+原始像素偏移 ({x}, {y})，超出参考图的区域透明。	Offset ({x}, {y}) in pixels. Areas outside the reference stay transparent.
+参考图已从 {rw} × {rh} 拉伸至 {w} × {h}	Reference stretched from {rw} × {rh} to {w} × {h}
+参考图已从 {rw} × {rh} 缩放至 {w} × {h}	Reference scaled from {rw} × {rh} to {w} × {h}
+重叠范围  {} × {} px	Overlap  {} × {} px
+变化 {} 像素	{} changed pixels
+最大差异  {} / 255	Peak difference  {} / 255
+变化范围  {} × {}   起点  {}, {}	Bounds  {} × {}   Origin  {}, {}
+输出  {w} × {h} px	Output  {w} × {h} px
+上限 {k} KB，不缩小。	Limit {k} KB. No resizing.
+PNG  {n} 色	PNG  {n} colors
+差异 {} / {n}	Changes {} / {n}
+{dpi} dpi · 清除隐藏色	{dpi} dpi · Clear hidden RGB
+涉及 {hidden} 个像素，原图保持不变。	Affects {hidden} pixels. Original stays intact.
+导出前   {u} × {v}	Before export   {u} × {v}
+已复制 {} 种颜色	Copied {} colors
+颜色  {} / 8	Colors  {} / 8
+输出  {} × {} px	Output  {} × {} px
+第 {index} 步，{}，{w} × {h}	Step {index}, {}, {w} × {h}
+粘贴调整 · {name}	Paste Adjustments · {name}
+{stem}-清理.{}	{stem}-Clean.{}
+副本须使用 .{ext} 扩展名	Copy must use the .{ext} extension
+已保存副本，减少 {delta} 字节	Copy saved. Reduced by {delta} bytes.
+过渡 {}%	Falloff {}%
+保留主体 · {} / {n}	Subjects kept · {} / {n}
+{w} × {h} px · 0 保留原尺寸	{w} × {h} px · 0 keeps original size
+套用已复制的{label}	Apply Copied {label}
+追加{label}	Add {label}
+{} 列 × {} 行 · 每帧 {} × {} px	{} columns × {} rows · {} × {} px per frame
+帧时长沿用「另存动图」中的 {}% 播放速度。	Durations use the {}% speed from Save Animation.
+{stem}-帧图.png	{stem}-Sheet.png
+当前帧 {ms:.0} ms	Current frame {ms:.0} ms
+上一{unit}	Previous {unit}
+下一{unit}	Next {unit}
+已选 {n} 块	{n} selected
+图形 {:03}	Shape {:03}
+单张  {w} × {h} px	Single  {w} × {h} px
+{} 列 × {} 行，共 {} 张  ·  四边至少 3 mm	{} × {} grid, {} photos · 3 mm minimum margins
+约 {:.1} × {:.1} 毫米	About {:.1} × {:.1} mm
+{side} × {side} px  ·  含四格白边	{side} × {side} px  ·  Includes 4-module border
+校对第 {} / {} 行	Review line {} / {}
+第 {}–{} {unit}	{}–{} {unit}
+{} 行   {} 列	{} rows   {} columns
+第 {} 行  第 {} 列	Row {}  Column {}
+匹配 {n} 行，共选 {total} 行，请检查有无遗漏	Matched {n} lines, {total} selected. Check for missed lines.
+已复制表格 · {} 行 {} 列	Copied table · {} rows, {} columns
+已复制 {count} 条内容	Copied {count} items
+已复制 {count} 行文字	Copied {count} lines
+已保存整幅图片，文字层包含 {n} 行	Full image saved with {n} searchable lines
+共 {n} {}	{n} {}
+已选 {} / {n} {}	Selected {} / {n} {}
+取样点   {x}, {y}	Source   {x}, {y}
+{count} 个顶点	{count} vertices
+{} 笔	{} strokes
+共 {} 处	{} areas
+#{from} → 透明	#{from} → Transparent
+缩放至 {v}%	Resize to {v}%
+宽度 {n} px	Width {n} px
+高度 {n} px	Height {n} px
+没有同名工具，指南中有 {matches} 条相关内容。	No matching tools. The guide has {matches} related topics.
+找到 {n} 张切片，可继续调整	Found {n} slices. Adjust as needed.
+切片 {i} / {n}	Slice {i} / {n}
+{} / {} 帧	{} / {} frames
+共 {:.2} 秒，按原尺寸居中。{}	{:.2} s, centered at original size. {}
+已排成 {n} 页，可拖动分割线微调	{n} pages. Drag dividers to refine.
+已导出 {n} 页 PDF · {:.1} KB	Exported {n} PDF pages · {:.1} KB
+{} / {n} 页  ·  {} × {} px	Page {} / {n}  ·  {} × {} px
+已调整 {moved} 条分割线	Moved {moved} dividers
+原图 {w} × {h}	Original {w} × {h}
+已选 {} / {} 张，点击画面中的格子切换。	{} / {} selected. Click cells to toggle.
+文字 {} · 背景 {}{} · 对比度 {}	Text {} · Background {}{} · Contrast {}
+建议文字色 · {}	Suggested Text · {}
+{} 已在色板中	{} already in palette
+已收集 {}	Collected {}
+已添加 {n} 种颜色	Added {n} colors
+{} 种颜色	{} colors
+已复制 {label}	Copied {label}
+使用 RGB  #{}	Use RGB  #{}
+色板    {} / 8	Palette    {} / 8
+复制颜色 {}	Copy Color {}
+移除颜色 {}	Remove Color {}
+参考色  #{}	Reference  #{}
+{} 超出上限	{} exceeds limit
+预览 {title}	Preview {title}
+移除第 {} 个尺寸	Remove Size {}
+色标  {} / {k}	Stop  {} / {k}
+渐变 · {} 组	Gradients · {} groups
+{} 色	{} colors
+共 {count} 处 · 单改 {overrides} 处	{count} instances · {overrides} overrides
+{count} 处	{count} instances
+已导出动图  {w} × {h} px · {:.1} KB	Animation exported  {w} × {h} px · {:.1} KB
+输入{title}	Enter {title}
+图片主色 #{code:06X}	Dominant Color #{code:06X}
+颜色 #{c:06X}	Color #{c:06X}
+无法编码 {}	Cannot encode {}
+退出并放弃 {count} 张图片的修改？	Quit and discard changes to {count} images?
+切换到英文	Switch to English
+使用英文界面	Use English for the interface
+切换到简体中文	Switch to Simplified Chinese
+使用简体中文界面	Use Simplified Chinese for the interface
+语言跟随系统	Use System Language
+中文系统用中文，其他系统用英文	Use Chinese on Chinese systems and English elsewhere
