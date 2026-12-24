@@ -26,6 +26,12 @@ Press **⌘K** to find tools in English or Chinese and **⌘/** to open the offl
 
 [Welcome](docs/welcome-en.png) · [Browse](docs/browse-en.png) · [Dark appearance](docs/key-en-dark.png) · [搜索与帮助](docs/guide.png)
 
+## Install on macOS
+
+Download the universal DMG from [GitHub Releases](https://github.com/CafeAuLait-CC/Pico/releases). Open it and drag **Pico** to **Applications**. The same disk image supports Apple Silicon and Intel Macs running macOS 13 or later. Builds are ad hoc signed and have not been notarized by Apple.
+
+从 [发布页](https://github.com/CafeAuLait-CC/Pico/releases) 下载 DMG，打开后将 **Pico** 拖到「应用程序」。同一安装包支持 macOS 13 及以上的 Apple Silicon 和 Intel Mac。目前使用本地签名，尚未经过 Apple 公证。
+
 ## Build on macOS
 
 Use a Metal-capable Mac with Xcode Command Line Tools and a current Rust toolchain supporting the 2024 edition. The build has been tested on Apple Silicon. The first build downloads dependencies.
@@ -43,6 +49,26 @@ To build a locally signed app bundle, run the packaging script from the reposito
 ```
 
 The result is `target/release/Pico.app`. 运行上述脚本即可生成本地签名的 macOS 应用。也可以用 `cargo run --locked --release` 直接进入欢迎页。
+
+## Releases
+
+Pushing a **new tag** starts [Release macOS](https://github.com/CafeAuLait-CC/Pico/actions/workflows/release-macos.yml). For example, to release the current commit as `v0.1.0`, run the following commands once.
+
+```sh
+git tag -a v0.1.0 -m "Pico v0.1.0"
+git push origin v0.1.0
+```
+
+Use `vX.Y.Z` or `X.Y.Z` to set the app version. A suffix such as `-rc.1` creates a prerelease. Other tag names also publish, using the version in `macos/Info.plist`. GitHub Releases receives the DMG, its SHA-256 checksum and generated release notes.
+
+首次推送新标签时自动发布。只想测试打包时，可在 **Actions → Release macOS → Run workflow** 手动构建，再从该次运行的 **Artifacts** 下载 `pico-macos`。手动运行不会创建标签或发布版本。
+
+To build the same universal DMG locally, install both Rust targets and run the packaging script. The DMG and checksum are written to `target/dist`.
+
+```sh
+rustup target add aarch64-apple-darwin x86_64-apple-darwin
+./macos/dmg.sh v0.1.0
+```
 
 ## Development
 
