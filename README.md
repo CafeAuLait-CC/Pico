@@ -1,85 +1,59 @@
-# Pico
+<p align="center">
+  <img src="docs/pico.png" width="128" height="128" alt="Pico app icon">
+</p>
+<h1 align="center">Pico</h1>
+<p align="center">
+  Everyday image editing on your Mac. Your pictures stay on your device.
+</p>
+<p align="center">
+  <a href="https://github.com/CafeAuLait-CC/Pico/releases/latest"><strong>Download for Mac</strong></a> ·
+  <a href="#install-pico">Installation</a> ·
+  <a href="docs/guide.en.md">User guide</a> ·
+  <a href="docs/quickstart.md">中文快速上手</a> ·
+  <a href="docs/guide.md">中文指南</a>
+</p>
 
-Pico is a local image editor for macOS, built with Rust and GPUI. Paste a screenshot, replace a background, trace a bitmap to SVG, or resize an entire folder. Images stay on your Mac.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/key-en-dark.png">
+  <img alt="Pico’s Recolor &amp; Cutout tool with the built-in mountain illustration" src="docs/key-en.png">
+</picture>
 
-Pico 是一款在 Mac 本地运行的图片编辑器。可以粘贴截图做标注、换色抠图、在位图和 SVG 之间转换，也可以批量调整图片尺寸和格式。
+## Install Pico
 
-[English guide](docs/guide.en.md) · [中文快速上手](docs/quickstart.md) · [中文指南](docs/guide.md) · [MIT License](LICENSE)
+One download works on **Apple Silicon and Intel Macs running macOS 13 or later**.
 
-![Pico editing the built-in mountain illustration](docs/key-en.png)
+1. Open the [latest release](https://github.com/CafeAuLait-CC/Pico/releases/latest) and download the file ending in **.dmg** under **Assets**.
+2. Open the disk image and drag **Pico** to **Applications**.
+3. Open **Applications** in Finder and double-click **Pico**.
 
-## Try it
+### If macOS blocks the first launch
 
-Open the mountain illustration on the welcome screen or drop in an image. A single image opens in Browse. Click **Edit** to choose a tool, then press **Return** to apply a preview or **Esc** to cancel it. Press **⌘S** to choose an export format.
+Pico is ad hoc signed and has not been notarized by Apple. If macOS says it cannot verify the developer, follow these steps only if you trust the download and have confirmed it came from this repository.
 
-| Task | Where to start |
+1. Dismiss the alert, then open **System Settings → Privacy & Security**.
+2. Scroll down to **Security**. Find the message about Pico and click **Open Anyway**.
+3. Authenticate if asked, then click **Open**. You can open Pico normally next time.
+
+If macOS reports malware or says the app is damaged, stop and follow [Apple’s safety guidance](https://support.apple.com/en-us/102445).
+
+## Try your first edit
+
+Click the mountain picture on the welcome screen to try Pico without opening a personal photo. You can also drop in a file or paste a screenshot with **⌘V**.
+
+A single image opens in Browse. Click **Edit** and choose a tool to start a preview. Press **Return** to apply it or **Esc** to cancel. Use **⌘C** to copy the result or **⇧⌘S** to save a new file.
+
+| I want to… | Try this |
 | --- | --- |
-| Replace a color or remove a background | Choose **Recolor & Cutout**, sample the image and adjust the selection. |
-| Convert between SVG and bitmap | Open an SVG and export PNG, or open a bitmap and choose SVG tracing. |
-| Annotate or redact a screenshot | Paste with **⌘V**, then use **Annotate** for callouts or **Retouch** for solid covers. |
-| Fit a file size limit | Press **⌘K**, enter `WebP 300KB` and inspect the preview. |
-| Process a folder | Drop multiple files into **Batch** to resize, convert, watermark or join images. |
+| Remove a white background | Choose [Recolor & Cutout](docs/guide.en.md#remove-a-solid-background), sample the background, then choose **Cutout**. Save as PNG to keep transparency. |
+| Send a smaller photo | Press **⌘K**, type `WebP 300KB` and preview the [compressed image](docs/guide.en.md#compress-images). |
+| Mark up a screenshot | Press **8** to [add arrows and captions](docs/guide.en.md#annotate-screenshots). Use a solid cover in **Retouch** to hide sensitive details. |
+| Convert a logo | Open an SVG and export a PNG, or open a bitmap and choose [SVG tracing](docs/guide.en.md#convert-svg). |
+| Resize a folder of photos | Drop the folder into [Batch](docs/guide.en.md#batch-conversion), set a common width and preview a few images before exporting. |
 
-Press **⌘K** to find tools in English or Chinese and **⌘/** to open the offline guide. Choose **View → Language** to override the system language. Pico defaults to Simplified Chinese when Chinese is first in your preferred languages and English otherwise.
+## Find your way around
 
-单张图片默认以浏览模式打开。点右上角「编辑」选择工具，按 **⌘K** 搜索工具，按 **⌘/** 打开离线指南。在「显示 → 语言」切换简体中文、英文或跟随系统。系统首选语言为中文时默认使用简体中文，其余默认使用英文。
+- **⌘K** finds tools and accepts sizes, colors and file size limits. Try `800 × 600` or `#fff → #333`.
+- **⌘/** opens the [user guide](docs/guide.en.md) offline, starting with the tool you’re using.
+- **View → Language** switches between English and Simplified Chinese. **View → Appearance** lets you choose light or dark mode.
 
-[Welcome](docs/welcome-en.png) · [Browse](docs/browse-en.png) · [Dark appearance](docs/key-en-dark.png) · [搜索与帮助](docs/guide.png)
-
-## Install on macOS
-
-Download the universal DMG from [GitHub Releases](https://github.com/CafeAuLait-CC/Pico/releases). Open it and drag **Pico** to **Applications**. The same disk image supports Apple Silicon and Intel Macs running macOS 13 or later. Builds are ad hoc signed and have not been notarized by Apple.
-
-从 [发布页](https://github.com/CafeAuLait-CC/Pico/releases) 下载 DMG，打开后将 **Pico** 拖到「应用程序」。同一安装包支持 macOS 13 及以上的 Apple Silicon 和 Intel Mac。目前使用本地签名，尚未经过 Apple 公证。
-
-## Build on macOS
-
-Use a Metal-capable Mac with Xcode Command Line Tools and a current Rust toolchain supporting the 2024 edition. The build has been tested on Apple Silicon. The first build downloads dependencies.
-
-```sh
-git clone https://github.com/CafeAuLait-CC/Pico.git
-cd Pico
-cargo run --locked --release -- assets/summit.svg
-```
-
-To build a locally signed app bundle, run the packaging script from the repository root.
-
-```sh
-./macos/build.sh
-```
-
-The result is `target/release/Pico.app`. 运行上述脚本即可生成本地签名的 macOS 应用。也可以用 `cargo run --locked --release` 直接进入欢迎页。
-
-## Releases
-
-Pushing a **new tag** starts [Release macOS](https://github.com/CafeAuLait-CC/Pico/actions/workflows/release-macos.yml). For example, to release the current commit as `v0.1.0`, run the following commands once.
-
-```sh
-git tag -a v0.1.0 -m "Pico v0.1.0"
-git push origin v0.1.0
-```
-
-Use `vX.Y.Z` or `X.Y.Z` to set the app version. A suffix such as `-rc.1` creates a prerelease. Other tag names also publish, using the version in `macos/Info.plist`. GitHub Releases receives the DMG, its SHA-256 checksum and generated release notes.
-
-首次推送新标签时自动发布。只想测试打包时，可在 **Actions → Release macOS → Run workflow** 手动构建，再从该次运行的 **Artifacts** 下载 `pico-macos`。手动运行不会创建标签或发布版本。
-
-To build the same universal DMG locally, install both Rust targets and run the packaging script. The DMG and checksum are written to `target/dist`.
-
-```sh
-rustup target add aarch64-apple-darwin x86_64-apple-darwin
-./macos/dmg.sh v0.1.0
-```
-
-## Development
-
-```sh
-cargo fmt --all --check
-cargo clippy --locked --all-features --all-targets -- -D warnings
-cargo test --locked --all-features
-```
-
-See [testing and benchmarks](docs/testing.md) for examples and [macOS interface notes](docs/interface.md) for interaction details. Some tests use macOS image codecs, Vision or Metal.
-
-## License
-
-Pico is distributed under the [MIT License](LICENSE).
+[Report an issue](https://github.com/CafeAuLait-CC/Pico/issues) · [Build from source](docs/development.md) · [MIT License](LICENSE)

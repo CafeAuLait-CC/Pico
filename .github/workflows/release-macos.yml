@@ -67,6 +67,24 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          RELEASE_NOTES: |
+            ## Install Pico
+
+            **macOS 13 or later · Apple Silicon and Intel**
+
+            1. Under **Assets**, download the file ending in **.dmg**.
+            2. Open the disk image and drag **Pico** to **Applications**.
+            3. In Finder, open **Applications** and double-click **Pico**.
+
+            ### If macOS blocks the first launch
+
+            Pico is ad hoc signed and has not been notarized by Apple. If macOS cannot verify the developer, continue only if you trust the download and have confirmed it came from this repository.
+
+            1. Dismiss the alert and open **System Settings → Privacy & Security**.
+            2. Scroll down to **Security**, find Pico and click **Open Anyway**.
+            3. Authenticate if prompted, then click **Open**. You can open Pico normally next time.
+
+            If macOS reports malware or says the app is damaged, stop and follow [Apple’s safety guidance](https://support.apple.com/en-us/102445).
         shell: bash
         run: |
           options=()
@@ -75,5 +93,5 @@ jobs:
           fi
           gh release create --verify-tag --generate-notes \
             --title "Pico $GITHUB_REF_NAME" \
-            --notes "macOS 13+ · Apple Silicon and Intel. Open the DMG and drag Pico to Applications. This build is ad hoc signed and has not been notarized by Apple." \
+            --notes "$RELEASE_NOTES" \
             "${options[@]}" -- "$GITHUB_REF_NAME" dist/*.dmg dist/*.dmg.sha256

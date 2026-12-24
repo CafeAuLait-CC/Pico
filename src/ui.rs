@@ -64,6 +64,19 @@ fn titlebar(window: &Window) -> Div {
 
 impl Pico {
     fn sidebar(&self, compact: bool, cx: &mut Cx) -> Div {
+        // Reserve the selection stripe even on inactive rows and the Guide button.
+        let sidebar_row = |button: Stateful<Div>| {
+            button
+                .w_full()
+                .h(px(35.))
+                .px_0()
+                .gap(px(10.))
+                .rounded_none()
+                .border_l(px(3.))
+                .border_color(rgba(0))
+                .when(!compact, |d| d.justify_start().pl(px(13.)))
+                .when(compact, |d| d.pr(px(3.)))
+        };
         let tools = [
             (Tool::Key, "key", tr!("换色")),
             (Tool::Crop, "crop", tr!("裁剪")),
@@ -110,22 +123,12 @@ impl Pico {
                 theme::text()
             };
             list = list.child(
-                plain_button(A::Tool(tool), cx)
+                sidebar_row(plain_button(A::Tool(tool), cx))
                     .aria_selected(active)
-                    .w_full()
-                    .h(px(35.))
-                    .px_0()
-                    .gap(px(10.))
-                    .rounded_none()
-                    .border_l(px(3.))
-                    .border_color(if active {
-                        rgb(theme::accent())
-                    } else {
-                        rgba(0)
-                    })
                     .text_color(rgb(ink))
                     .when(active, |d| {
-                        d.bg(rgb(theme::selected()))
+                        d.border_color(rgb(theme::accent()))
+                            .bg(rgb(theme::selected()))
                             .font_weight(FontWeight::SEMIBOLD)
                     })
                     .when(!active, |d| d.hover(|s| s.bg(rgb(theme::active()))))
@@ -134,9 +137,8 @@ impl Pico {
             );
         }
         list.child(spacer()).child(
-            button(A::Guide, cx)
-                .gap(px(9.))
-                .child(icon("help", 17.))
+            sidebar_row(button(A::Guide, cx))
+                .child(icon("help", 18.))
                 .when(!compact, |d| d.child(tr!("指南"))),
         )
     }
