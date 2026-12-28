@@ -98,11 +98,10 @@ impl Strip {
             } else {
                 self.group > 0
             };
-            button(A::FilmStep(forward), cx)
+            button(A::FilmStep(forward).enabled(enabled), cx)
                 .px_0()
                 .w(px(26.))
                 .child(icon(if forward { "next" } else { "prev" }, 16.))
-                .when(!enabled, |d| d.opacity(0.25))
         };
         row()
             .h(px(85.))

@@ -11,6 +11,11 @@ cargo fmt --check
 cargo clippy --locked --all-features --all-targets -- -D warnings
 cargo test --locked --all-features  # 包括 GPUI 模拟窗口、键盘、拖动和预览队列测试
 cargo run --features ui-tests -- --render-fixtures  # 本机 Metal 输出界面测试图到 target/fixtures
+target/debug/pico --render-fixtures --en
+target/debug/pico --render-fixtures --dark
+target/debug/pico --render-fixtures --en --dark
+target/debug/pico --render-fixtures welcome welcomehelp key mask tone batchcompact recipe info compact export --en --increase-contrast
+target/debug/pico --render-fixtures welcome welcomehelp key mask tone batchcompact recipe info compact export --dark --increase-contrast
 cargo run --release --example bench
 cargo run --release --example thumbnails # 生成 1200 万像素 JPEG 测试图
 target/release/examples/thumbnails panorama  # 超大 JPEG 缩小读取

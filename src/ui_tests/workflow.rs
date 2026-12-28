@@ -1192,3 +1192,129 @@ fn auxiliary_controls_have_accessible_names(cx: &mut TestAppContext) {
         missing.into_iter().collect::<Vec<_>>().join("\n")
     );
 }
+
+#[gpui::test]
+fn disabled_history_actions_leave_uncommitted_fields_alone(cx: &mut TestAppContext) {
+    let (view, cx) = editor(cx);
+    invoke(cx, A::Focus(Param::Threshold));
+    cx.simulate_keystrokes("2 2 0");
+    for id in ["toolbar-undo", "toolbar-redo"] {
+        click_control(cx, id);
+        cx.update(|_, cx| {
+            let app = view.read(cx);
+            assert_eq!(app.field.as_ref().unwrap().text, "220");
+            assert!(app.pending.is_none());
+        });
+    }
+    cx.simulate_keystrokes("enter");
+    settle(cx);
+    cx.update(|_, cx| assert!(view.read(cx).pending.is_some()));
+    click_control(cx, "toolbar-undo");
+    cx.update(|_, cx| assert!(view.read(cx).pending.is_none()));
+}
+
+#[gpui::test]
+fn preview_mask_and_disclosures_do_not_modify_pixels(cx: &mut TestAppContext) {
+    let (view, cx) = editor(cx);
+    click_control(cx, "preview-mask");
+    settle(cx);
+    click_control(cx, "section-MaskActions");
+    cx.update(|_, cx| {
+        let app = view.read(cx);
+        assert!(app.mask && app.settings.expanded.contains(&crate::Section::MaskActions));
+        assert!(app.mask_stats().is_some());
+    });
+    click_control(cx, "section-MaskActions");
+    cx.simulate_keystrokes("m");
+    settle(cx);
+    cx.update(|_, cx| {
+        let app = view.read(cx);
+        assert!(!app.mask && !app.dirty());
+        assert!(app.doc.as_ref().unwrap().past.is_empty());
+    });
+}
+
+#[gpui::test]
+fn slider_arrows_and_option_click_change_only_the_focused_parameter(cx: &mut TestAppContext) {
+    let (view, cx) = editor(cx);
+    invoke(cx, A::Tool(Tool::Tone));
+    for _ in 0..55 {
+        cx.update(|w, cx| w.draw(cx).clear(cx));
+        cx.simulate_keystrokes("tab right");
+        if cx.update(|_, cx| view.read(cx).range(Param::Ev).0 != 0) {
+            break;
+        }
+    }
+    cx.update(|_, cx| assert_eq!(view.read(cx).range(Param::Ev).0, 1));
+    cx.simulate_keystrokes("shift-up left");
+    cx.update(|w, cx| {
+        w.draw(cx).clear(cx);
+        assert_eq!(view.read(cx).range(Param::Ev).0, 10);
+    });
+    let track = cx.debug_bounds("track-Ev").unwrap();
+    cx.simulate_click(
+        track.origin + gpui::point(gpui::px(15.), gpui::px(10.)),
+        gpui::Modifiers {
+            alt: true,
+            ..Default::default()
+        },
+    );
+    settle(cx);
+    cx.update(|_, cx| {
+        let app = view.read(cx);
+        assert_eq!(app.range(Param::Ev).0, 0);
+        assert!(app.doc.as_ref().unwrap().past.is_empty());
+    });
+}
+
+#[gpui::test]
+fn dismissing_a_long_error_preserves_current_preview(cx: &mut TestAppContext) {
+    let (view, cx) = editor(cx);
+    cx.simulate_resize(gpui::size(gpui::px(850.), gpui::px(620.)));
+    invoke(cx, A::Color([1, 2, 3]));
+    settle(cx);
+    view.update(cx, |app, cx| {
+        app.message("Unable to export this document. ".repeat(10), true, cx)
+    });
+    click_control(cx, "dismiss-error");
+    cx.update(|_, cx| {
+        let app = view.read(cx);
+        assert!(!app.error && app.note.is_empty());
+        assert!(app.pending.is_some());
+        assert!(app.doc.as_ref().unwrap().past.is_empty());
+    });
+}
+
+#[gpui::test]
+fn welcome_guide_search_and_recent_file_need_no_open_document(cx: &mut TestAppContext) {
+    cx.update(menu::install);
+    let (view, cx) = cx.add_window_view(Pico::new);
+    cx.simulate_resize(gpui::size(gpui::px(850.), gpui::px(620.)));
+    let dir = tempfile::tempdir().unwrap();
+    let path = dir.path().join("test.png");
+    RgbaImage::from_pixel(32, 28, Rgba([11, 22, 33, 255]))
+        .save(&path)
+        .unwrap();
+    cx.update(|_, cx| menu::recent::remember(&path, cx));
+    click_control(cx, "welcome-guide");
+    cx.simulate_input("图片");
+    cx.update(|_, cx| {
+        let app = view.read(cx);
+        assert!(app.doc.is_none() && app.finder.as_ref().unwrap().guide);
+        assert_eq!(app.entry.text, "图片");
+    });
+    cx.simulate_keystrokes("escape");
+    cx.update(|_, cx| {
+        let app = view.read(cx);
+        assert!(app.finder.is_none() && app.entry.text.is_empty());
+    });
+    invoke(cx, A::Guide);
+    click_control(cx, "welcome-recent-1");
+    settle(cx);
+    cx.update(|_, cx| {
+        let app = view.read(cx);
+        assert!(app.finder.is_none() && !app.dirty());
+        assert_eq!(app.tool, Tool::Browse);
+        assert_eq!(app.size(), (32, 28));
+    });
+}

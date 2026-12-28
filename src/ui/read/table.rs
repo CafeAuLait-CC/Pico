@@ -141,17 +141,14 @@ impl Grid {
             (self.column, WIDTH, self.data.columns(), tr!("列"))
         };
         let arrow = |forward, name, cx: &mut Cx| {
-            button(A::Read(R::Page(rows, forward)), cx)
+            let enabled = if forward {
+                (offset + 1) * limit < all
+            } else {
+                offset > 0
+            };
+            button(A::Read(R::Page(rows, forward)).enabled(enabled), cx)
                 .h(px(25.))
                 .child(icon(name, 14.))
-                .when(
-                    if forward {
-                        (offset + 1) * limit >= all
-                    } else {
-                        offset == 0
-                    },
-                    |v| v.opacity(0.35),
-                )
         };
         row()
             .justify_between()

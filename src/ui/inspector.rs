@@ -327,9 +327,7 @@ impl Pico {
                         self.reading_button(cx).flex_1()
                     } else {
                         if self.pending.is_some() || self.field.is_some() {
-                            primary(A::Apply, tr!("应用"), cx)
-                                .min_w(px(96.))
-                                .child(glyph("check", 14., 0xffffff))
+                            primary(A::Apply, tr!("应用"), cx).min_w(px(96.)).child("↩")
                         } else {
                             row()
                                 .id("apply-disabled")

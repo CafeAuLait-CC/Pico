@@ -157,14 +157,18 @@ impl Sheet {
                     row()
                         .gap(px(6.))
                         .child(
-                            button(cmd(Action::History(false)), cx)
-                                .child(tr!("撤销合并"))
-                                .when(self.past.is_empty(), |d| d.opacity(0.4)),
+                            button(
+                                cmd(Action::History(false)).enabled(!self.past.is_empty()),
+                                cx,
+                            )
+                            .child(tr!("撤销合并")),
                         )
                         .child(
-                            button(cmd(Action::History(true)), cx)
-                                .child(tr!("重做"))
-                                .when(self.future.is_empty(), |d| d.opacity(0.4)),
+                            button(
+                                cmd(Action::History(true)).enabled(!self.future.is_empty()),
+                                cx,
+                            )
+                            .child(tr!("重做")),
                         ),
                 )
             })

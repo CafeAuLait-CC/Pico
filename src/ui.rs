@@ -48,6 +48,18 @@ fn inspector_width() -> f32 {
     localized_width(294., 346.)
 }
 type Cx<'a> = Context<'a, Pico>;
+fn status_text(text: &str) -> Stateful<Div> {
+    let full = SharedString::from(text.to_owned());
+    div()
+        .flex_1()
+        .min_w_0()
+        .truncate()
+        .id("status-message")
+        .role(Role::Status)
+        .aria_label(full.clone())
+        .child(full.clone())
+        .tooltip(move |_, cx| cx.new(|_| Tip(full.clone())).into())
+}
 /// Reserve the native traffic lights only for windowed macOS content.
 /// All document, batch and page toolbars share the same leading inset.
 fn titlebar(window: &Window) -> Div {
@@ -142,6 +154,32 @@ impl Pico {
                 .when(!compact, |d| d.child(tr!("指南"))),
         )
     }
+    fn can_step(&self, doc: &Document, redo: bool) -> bool {
+        let s = &self.settings;
+        if self.tool == Tool::Read && s.reading.has_history() {
+            s.reading.available(redo)
+        } else if let Some(sheet) = &s.pieces {
+            sheet.available(redo)
+        } else if self.free_slicing() {
+            s.cuts.available(redo)
+        } else if self.drawing_polygon() {
+            !redo || s.polygon.can_redo()
+        } else if redo {
+            s.polygon.can_redo()
+                || s.overlay_history.can_redo()
+                || s.ink.has_redo()
+                || s.paint_history.available(true)
+                || !s.redo.is_empty()
+                || !s.regions.redo.is_empty()
+                || (!doc.future.is_empty() && self.pending.is_none())
+        } else {
+            !doc.past.is_empty()
+                || self.pending.is_some()
+                || self.mask_origin.is_some()
+                || s.ink.has_undo()
+                || s.paint_history.available(false)
+        }
+    }
     fn toolbar(&self, doc: &Document, window: &Window, cx: &mut Cx) -> Div {
         let wide = window.viewport_size().width >= px(localized_width(1000., 1100.));
         let browse = self.tool == Tool::Browse;
@@ -169,47 +207,13 @@ impl Pico {
             .when(history, |d| {
                 d.child(separator())
                     .child(
-                        button(A::Undo, cx)
-                            .when(
-                                if self.tool == Tool::Read && self.settings.reading.has_history() {
-                                    !self.settings.reading.available(false)
-                                } else if let Some(sheet) = &self.settings.pieces {
-                                    !sheet.available(false)
-                                } else if self.free_slicing() {
-                                    !self.settings.cuts.available(false)
-                                } else {
-                                    !self.drawing_polygon()
-                                        && doc.past.is_empty()
-                                        && self.pending.is_none()
-                                        && !self.settings.ink.has_undo()
-                                        && !self.settings.paint_history.available(false)
-                                },
-                                |d| d.opacity(0.3),
-                            )
+                        button(A::Undo.enabled(self.can_step(doc, false)), cx)
+                            .debug_selector(|| "toolbar-undo".into())
                             .child(icon("undo", 17.)),
                     )
                     .child(
-                        button(A::Redo, cx)
-                            .when(
-                                if self.tool == Tool::Read && self.settings.reading.has_history() {
-                                    !self.settings.reading.available(true)
-                                } else if let Some(sheet) = &self.settings.pieces {
-                                    !sheet.available(true)
-                                } else if self.free_slicing() {
-                                    !self.settings.cuts.available(true)
-                                } else if self.drawing_polygon() {
-                                    !self.settings.polygon.can_redo()
-                                } else {
-                                    !self.settings.polygon.can_redo()
-                                        && !self.settings.overlay_history.can_redo()
-                                        && !self.settings.ink.has_redo()
-                                        && !self.settings.paint_history.available(true)
-                                        && self.settings.redo.is_empty()
-                                        && self.settings.regions.redo.is_empty()
-                                        && (doc.future.is_empty() || self.pending.is_some())
-                                },
-                                |d| d.opacity(0.3),
-                            )
+                        button(A::Redo.enabled(self.can_step(doc, true)), cx)
+                            .debug_selector(|| "toolbar-redo".into())
                             .child(icon("redo", 17.)),
                     )
                     .child(
@@ -321,6 +325,47 @@ impl Pico {
                     }),
             )
     }
+    fn error_notice(&self, cx: &mut Cx) -> Div {
+        row()
+            .flex_none()
+            .bg(rgb(theme::bar()))
+            .border_t_1()
+            .border_color(rgb(theme::line()))
+            .px(px(15.))
+            .py(px(5.))
+            .gap(px(9.))
+            .child(glyph("info", 16., theme::red()))
+            .child(
+                div()
+                    .id("error-text")
+                    .role(Role::Alert)
+                    .aria_label(self.note.clone())
+                    .flex_1()
+                    .min_w_0()
+                    .max_h(px(76.))
+                    .overflow_y_scroll()
+                    .text_color(rgb(theme::red()))
+                    .child(self.note.clone()),
+            )
+            .child(
+                control_row("dismiss-error")
+                    .debug_selector(|| "dismiss-error".into())
+                    .role(Role::Button)
+                    .aria_label(tr!("关闭提示"))
+                    .size(px(26.))
+                    .justify_center()
+                    .rounded(px(4.))
+                    .cursor_pointer()
+                    .hover(|d| d.bg(rgb(theme::active())))
+                    .child(icon("close", 16.))
+                    .on_click(cx.listener(|app, _, window, cx| {
+                        app.note.clear();
+                        app.error = false;
+                        window.focus(&app.focus, cx);
+                        cx.notify();
+                    })),
+            )
+    }
     fn status(&self, probe: Option<String>, cx: &mut Cx) -> Div {
         let (w, h) = self.display_size();
         let export_status = self
@@ -340,12 +385,12 @@ impl Pico {
                 tr!("查找工具 · Esc 返回编辑")
             }
         } else if self.info.is_some() {
-            if self.note.is_empty() {
+            if self.error || self.note.is_empty() {
                 tr!("图片信息 · Esc 返回编辑")
             } else {
                 &self.note
             }
-        } else if self.inspect && !self.note.is_empty() && (self.error || probe.is_none()) {
+        } else if self.inspect && !self.error && !self.note.is_empty() && probe.is_none() {
             &self.note
         } else if let Some(text) = probe.as_deref() {
             text
@@ -379,7 +424,7 @@ impl Pico {
             }
         } else if self.rendering || (self.live_export() && self.export_running) {
             tr!("正在更新预览…")
-        } else if !self.note.is_empty() {
+        } else if !self.error && !self.note.is_empty() {
             self.note.as_str()
         } else if self.proof_active() {
             tr!("拖动定位细节 · Option 拖动平移")
@@ -553,18 +598,7 @@ impl Pico {
                     ),
             )
             .child(separator())
-            .child(
-                div()
-                    .flex_1()
-                    .min_w_0()
-                    .truncate()
-                    .text_color(rgb(if self.error {
-                        theme::red()
-                    } else {
-                        theme::muted()
-                    }))
-                    .child(message.to_string()),
-            )
+            .child(status_text(message))
             .when(self.tool != Tool::Browse || self.inspect, |d| {
                 d.child(
                     button(A::Inspect, cx)
@@ -615,26 +649,46 @@ impl Pico {
                 .child(self.backdrop_button(cx))
                 .child(separator())
             })
-            .child(button(A::Zoom(-10), cx).child(icon("minus", 15.)))
+            .child(self.zoom_controls(cx))
+    }
+
+    // Use the same physical pixel ratio in the viewer and the editor.
+    fn zoom_controls(&self, cx: &mut Cx) -> Div {
+        let layout = self.layout.get();
+        let scale = if self.zoom == 0. {
+            layout.scale
+        } else {
+            self.zoom
+        };
+        let percent = scale * layout.device_scale.max(1.) * 100.;
+        let text = if let Some(view) = self.read_view {
+            view.label().to_owned()
+        } else if percent < 1. {
+            format!("{percent:.2}%")
+        } else {
+            format!("{percent:.0}%")
+        };
+        let (fit, label) = self.fit_action();
+        row()
+            .flex_none()
             .child(
-                button(A::Zoom(100), cx).child(if let Some(view) = self.read_view {
-                    view.label().to_owned()
-                } else if self.zoom == 0. {
-                    tr!("实际大小").into()
-                } else {
-                    format!(
-                        "{:.0}%",
-                        self.zoom * self.layout.get().device_scale.max(1.) * 100.
-                    )
-                }),
+                button(A::Zoom(-10), cx)
+                    .h(px(26.))
+                    .child(icon("minus", 15.)),
             )
-            .child(button(A::Zoom(10), cx).child(icon("plus", 15.)))
+            .child(
+                button(A::Zoom(100), cx)
+                    .debug_selector(|| "zoom-percent".into())
+                    .min_w(px(54.))
+                    .h(px(26.))
+                    .px(px(4.))
+                    .aria_value(text.clone())
+                    .child(text),
+            )
+            .child(button(A::Zoom(10), cx).h(px(26.)).child(icon("plus", 15.)))
             .when(
-                self.zoom != 0. || self.read_view.is_some() || self.fit_action().0 != A::Zoom(0),
-                |d| {
-                    let (action, title) = self.fit_action();
-                    d.child(button(action, cx).child(title))
-                },
+                self.zoom != 0. || self.read_view.is_some() || fit != A::Zoom(0),
+                |d| d.child(button(fit, cx).h(px(26.)).child(label)),
             )
     }
     fn welcome(&self, cx: &mut Cx) -> Div {
@@ -650,14 +704,28 @@ impl Pico {
                 .child(spacer())
                 .child(hint(keys))
         };
+        let recent = menu::recent::shortcuts(cx);
         let actions = col()
             .w(px(localized_width(258., 286.)))
             .child(
-                div()
+                row()
                     .pl(px(10.))
-                    .text_size(px(29.))
-                    .font_weight(FontWeight::SEMIBOLD)
-                    .child("Pico"),
+                    .child(
+                        div()
+                            .text_size(px(29.))
+                            .line_height(px(35.))
+                            .font_weight(FontWeight::SEMIBOLD)
+                            .child("Pico"),
+                    )
+                    .child(spacer())
+                    .when(self.finder.is_none(), |d| {
+                        d.child(
+                            button(A::Guide, cx)
+                                .debug_selector(|| "welcome-guide".into())
+                                .child(icon("help", 17.))
+                                .child(tr!("指南")),
+                        )
+                    }),
             )
             .child(
                 hint(tr!("拖入图片即可打开"))
@@ -668,7 +736,6 @@ impl Pico {
             .child(entry(A::Open, "open", tr!("打开图片…"), "⌘O", cx))
             .child(entry(A::Paste, "clipboard", tr!("从剪贴板粘贴"), "⌘V", cx))
             .child(entry(A::Blank, "blank", tr!("新建画布…"), "⇧⌘N", cx))
-            .child(line().my(px(7.)))
             .child(entry(
                 A::Batch(batch::BatchCommand::Open),
                 "batch",
@@ -676,7 +743,29 @@ impl Pico {
                 "",
                 cx,
             ))
-            .child(entry(A::Example, "sample", tr!("打开示例图片"), "", cx));
+            .when(self.finder.is_some(), |d| {
+                d.child(entry(A::Example, "sample", tr!("打开示例图片"), "", cx))
+            })
+            .when(!recent.is_empty(), |d| {
+                d.child(line().my(px(9.)))
+                    .child(hint(tr!("最近打开的图片")).pl(px(10.)).mb(px(3.)))
+                    .children(recent.into_iter().map(|(key, name)| {
+                        button(A::Recent(key), cx)
+                            .debug_selector(move || format!("welcome-recent-{key}"))
+                            .justify_start()
+                            .gap(px(10.))
+                            .aria_label(name.clone())
+                            .child(glyph("history", 15., theme::muted()))
+                            .child(
+                                div()
+                                    .min_w_0()
+                                    .truncate()
+                                    .text_ellipsis_middle()
+                                    .child(name.clone()),
+                            )
+                            .tooltip(move |_, cx| cx.new(|_| Tip(name.clone().into())).into())
+                    }))
+            });
         col()
             .size_full()
             .bg(rgb(theme::landing()))
@@ -685,17 +774,32 @@ impl Pico {
             .child(
                 row()
                     .gap(px(58.))
-                    .child(
-                        div().shadow_lg().child(
+                    .when(self.finder.is_none(), |d| {
+                        d.child(
                             plain_button(A::Example, cx)
                                 .id("welcome-image")
                                 .aria_label(tr!("打开雪山示例"))
+                                .flex_col()
+                                .gap(px(17.))
                                 .w(px(328.))
-                                .h(px(246.))
+                                .h(px(290.))
                                 .px_0()
-                                .child(img(self.landing.data.clone()).size_full()),
-                        ),
-                    )
+                                .text_color(rgb(theme::accent()))
+                                .hover(|d| d.text_color(rgb(theme::ink())))
+                                .child(
+                                    div()
+                                        .w(px(328.))
+                                        .h(px(246.))
+                                        .shadow_lg()
+                                        .child(img(self.landing.data.clone()).size_full()),
+                                )
+                                .child(row().gap(px(4.)).child(tr!("打开示例图片")).child(glyph(
+                                    "next",
+                                    13.,
+                                    theme::muted(),
+                                ))),
+                        )
+                    })
                     .child(actions),
             )
             .child(
@@ -824,6 +928,9 @@ impl Render for Pico {
                         |d, panel| d.child(panel),
                     ),
             )
+            .when(self.error && !self.note.is_empty(), |d| {
+                d.child(self.error_notice(cx))
+            })
             .child(
                 self.status(caption, cx)
                     .id("view-controls")
@@ -833,7 +940,15 @@ impl Render for Pico {
             .when(self.backdrop_menu, |d| d.child(self.backdrop_panel(cx)))
             .when_some(self.popup.as_ref(), |d, p| d.child(p.draw(cx)))
         } else {
-            root.child(self.welcome(cx))
+            root.child(
+                row()
+                    .flex_1()
+                    .min_h_0()
+                    .child(self.welcome(cx).flex_1().min_w_0())
+                    .when_some(self.finder.as_ref(), |d, guide| {
+                        d.child(self.search_panel(guide, cx))
+                    }),
+            )
         }
     }
 }

@@ -47,11 +47,7 @@ impl Pico {
                         )
                         .flex_1(),
                     )
-                    .child(
-                        button(A::DeleteMark, cx)
-                            .child(tr!("删除"))
-                            .when(!m.ready(), |d| d.opacity(0.35)),
-                    ),
+                    .child(button(A::DeleteMark.enabled(m.ready()), cx).child(tr!("删除"))),
             )
             .when(base_svg, |d| {
                 d.child(check(

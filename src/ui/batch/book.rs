@@ -88,17 +88,15 @@ impl BatchView {
                 row()
                     .gap(px(10.))
                     .child(
-                        button(A::Batch(B::Page(i.saturating_sub(1))), cx)
+                        button(A::Batch(B::Page(i.saturating_sub(1))).enabled(i > 0), cx)
                             .id("prev-page")
-                            .child(tr!("上一页"))
-                            .when(i == 0, |d| d.opacity(0.35)),
+                            .child(tr!("上一页")),
                     )
                     .child(hint(format!("{} / {n}", i + 1)))
                     .child(
-                        button(A::Batch(B::Page((i + 1).min(n - 1))), cx)
+                        button(A::Batch(B::Page((i + 1).min(n - 1))).enabled(i + 1 < n), cx)
                             .id("next-page")
-                            .child(tr!("下一页"))
-                            .when(i + 1 == n, |d| d.opacity(0.35)),
+                            .child(tr!("下一页")),
                     ),
             )
     }

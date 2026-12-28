@@ -829,7 +829,7 @@ impl Pico {
             "escape" => self.close_search(cx),
             "k" if key.modifiers.platform || key.modifiers.control => self.close_search(cx),
             "/" if key.modifiers.platform || key.modifiers.control => {
-                if search.fonts.is_some() {
+                if search.fonts.is_some() || self.doc.is_none() {
                     self.close_search(cx);
                     return true;
                 }
@@ -885,8 +885,11 @@ impl Pico {
                 .enumerate()
                 .map(|(index, (name, description, key, action, item))| {
                     row()
-                        .group("tool-result")
                         .id(("result", index))
+                        .role(Role::Button)
+                        .aria_label(name.clone())
+                        .aria_description(description.clone())
+                        .aria_selected(index == search.selected)
                         .flex_none()
                         .h(px(52.))
                         .px(px(10.))
@@ -913,9 +916,18 @@ impl Pico {
                                     .when(index == search.selected, |d| {
                                         d.debug_selector(|| "pin-tool".to_string())
                                     })
-                                    .when(!pinned && index != search.selected, |d| {
-                                        d.opacity(0.).group_hover("tool-result", |s| s.opacity(1.))
+                                    .role(Role::Button)
+                                    .aria_label(if pinned {
+                                        tr!("取消置顶  ⌘P")
+                                    } else {
+                                        tr!("置顶  ⌘P")
                                     })
+                                    .aria_toggled(if pinned {
+                                        Toggled::True
+                                    } else {
+                                        Toggled::False
+                                    })
+                                    .when(pinned, |d| d.bg(rgb(theme::selected())))
                                     .flex_none()
                                     .size(px(25.))
                                     .ml(px(3.))
@@ -967,18 +979,42 @@ impl Pico {
                     .gap(px(8.))
                     .child(
                         row()
-                            .child(
-                                tabs(
-                                    [
-                                        (tr!("工具"), A::SearchMode(false), !search.guide),
-                                        (tr!("指南"), A::SearchMode(true), search.guide),
-                                    ],
-                                    cx,
+                            .when(self.doc.is_none(), |d| {
+                                d.child(
+                                    label(tr!("使用指南"))
+                                        .text_size(px(16.))
+                                        .font_weight(FontWeight::SEMIBOLD),
                                 )
-                                .w(px(166.)),
-                            )
+                            })
+                            .when(self.doc.is_some(), |d| {
+                                d.child(
+                                    tabs(
+                                        [
+                                            (tr!("工具"), A::SearchMode(false), !search.guide),
+                                            (tr!("指南"), A::SearchMode(true), search.guide),
+                                        ],
+                                        cx,
+                                    )
+                                    .w(px(166.)),
+                                )
+                            })
                             .child(spacer())
-                            .child(button(A::Find, cx).child(tr!("关闭  Esc"))),
+                            .child(
+                                control_row("close-search")
+                                    .role(Role::Button)
+                                    .aria_label(tr!("关闭  Esc"))
+                                    .h(px(32.))
+                                    .px(px(9.))
+                                    .rounded(px(4.))
+                                    .cursor_pointer()
+                                    .hover(|d| d.bg(rgb(theme::panel())))
+                                    .active(|d| d.bg(rgb(theme::active())))
+                                    .child(tr!("关闭  Esc"))
+                                    .on_click(cx.listener(|app, _, window, cx| {
+                                        window.focus(&app.focus, cx);
+                                        app.close_search(cx);
+                                    })),
+                            ),
                     )
                     .child(self.caption_field(cx)),
             )
@@ -1021,7 +1057,9 @@ impl Pico {
             )
             .child(line())
             .child(
-                hint(if search.guide {
+                hint(if self.doc.is_none() {
+                    tr!("↑ ↓ 阅读    Esc 返回")
+                } else if search.guide {
                     tr!("↑ ↓ 阅读    ⌘/ 切换工具    Esc 返回")
                 } else {
                     pin_label

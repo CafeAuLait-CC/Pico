@@ -163,11 +163,7 @@ impl Blank {
                             .h(px(36.))
                             .px(px(20.)),
                     )
-                    .child(
-                        primary(A::Apply, tr!("创建画布"), cx)
-                            .flex_1()
-                            .when(!valid, |d| d.opacity(0.4)),
-                    ),
+                    .child(primary(A::Apply.enabled(valid), tr!("创建画布"), cx).flex_1()),
             );
         row()
             .size_full()

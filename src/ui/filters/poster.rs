@@ -161,10 +161,9 @@ impl Pico {
                                 (tr!("复制"), Copy, true),
                             ]
                             .map(|(name, a, on)| {
-                                button(A::InkSet(a), cx)
+                                button(A::InkSet(a).enabled(on), cx)
                                     .px(px(4.))
                                     .h(px(22.))
-                                    .when(!on, |v| v.opacity(0.4))
                                     .child(name)
                             }),
                         ),

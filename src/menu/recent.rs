@@ -53,6 +53,18 @@ impl Recent {
     }
 }
 
+/// Match the File menu, including its collision handling and session lifetime.
+pub(crate) fn shortcuts(cx: &App) -> Vec<(u64, String)> {
+    let Some(list) = cx.try_global::<Recent>() else {
+        return Vec::new();
+    };
+    list.files
+        .iter()
+        .take(3)
+        .map(|(id, path)| (*id, list.label(path)))
+        .collect()
+}
+
 pub(super) fn submenu(cx: &App) -> MenuItem {
     let recents = cx.try_global::<Recent>();
     let mut items = Vec::new();
@@ -82,12 +94,14 @@ pub(crate) fn remember(path: &Path, cx: &mut App) {
         return;
     }
     list.push(path);
-    rebuild(cx)
+    rebuild(cx);
+    cx.refresh_windows();
 }
 
 pub(crate) fn clear(cx: &mut App) {
     cx.default_global::<Recent>().files.clear();
-    rebuild(cx)
+    rebuild(cx);
+    cx.refresh_windows();
 }
 
 pub(crate) fn lookup(id: u64, cx: &App) -> Option<PathBuf> {

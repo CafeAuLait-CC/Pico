@@ -1026,7 +1026,7 @@ impl BatchView {
         } else if !self.message.is_empty() {
             self.message.clone()
         } else {
-            trf!("共 {count} 张图片")
+            String::new()
         };
         let list = if self.watermark_open && count > 0 {
             self.stamp_preview(cx)
@@ -1040,18 +1040,16 @@ impl BatchView {
                         .px(px(20.))
                         .h(px(56.))
                         .flex_none()
-                        .child(label(tr!("文件")))
-                        .child(separator())
-                        .child(check(
-                            tr!("自定义文件名"),
-                            A::Batch(B::Rename),
-                            self.names.custom,
-                            cx,
-                        ))
+                        .child(label(trf!("共 {count} 张图片")))
                         .child(spacer())
-                        .child(text_button(A::Batch(B::Sort), tr!("按名称"), cx))
-                        .child(text_button(A::Batch(B::Reverse), tr!("倒序"), cx))
-                        .child(text_button(A::Batch(B::Clear), tr!("清空"), cx))
+                        .when(count > 1, |d| {
+                            d.child(text_button(A::Batch(B::Sort), tr!("按名称"), cx))
+                                .child(text_button(A::Batch(B::Reverse), tr!("倒序"), cx))
+                        })
+                        .when(count > 0, |d| {
+                            d.child(text_button(A::Batch(B::Clear), tr!("清空"), cx))
+                                .child(separator())
+                        })
                         .child(border_button(A::Batch(B::Add), tr!("添加图片…"), cx).px(px(7.)))
                         .child(div().w(px(5.)))
                         .child(
@@ -1109,7 +1107,7 @@ impl BatchView {
                 .h(px(48.))
                 .px(px(20.))
                 .justify_between()
-                .child(div().flex_1().min_w_0().truncate().child(status))
+                .child(status_text(&status))
                 .when(
                     !self.watermark_open && !running && self.undo_duplicates.is_some(),
                     |d| {
@@ -1159,9 +1157,37 @@ impl BatchView {
                     cx,
                 ))
             })
+            .when_some(self.loaded.as_ref().filter(|_| !self.clean), |d, loaded| {
+                let name = loaded.name.clone();
+                d.child(
+                    row()
+                        .gap(px(6.))
+                        .child(
+                            div()
+                                .id("preset-name")
+                                .flex_1()
+                                .min_w_0()
+                                .truncate()
+                                .text_ellipsis_middle()
+                                .child(name.clone())
+                                .tooltip(move |_, cx| cx.new(|_| Tip(name.clone().into())).into()),
+                        )
+                        .child(
+                            border_button(A::Batch(B::UnloadRecipe), tr!("退出方案"), cx)
+                                .flex_none(),
+                        ),
+                )
+            })
+            .child(check(
+                tr!("自定义文件名"),
+                A::Batch(B::Rename),
+                self.names.custom,
+                cx,
+            ))
             .when(self.names.custom && !self.watermark_open, |d| {
-                d.child(self.name_options(editor, cx)).child(line())
-            });
+                d.child(self.name_options(editor, cx))
+            })
+            .child(line());
         let options = if self.watermark_open {
             self.watermark_panel(editor, cx)
         } else if self.clean {

@@ -71,18 +71,15 @@ impl Pico {
                         cx,
                     ))
                     .child(self.slider(tr!("边缘内缩"), P::Inset, cx))
-                    .child(
-                        border_button(
-                            A::CheckPage,
-                            if c.show {
-                                tr!("返回调整四角")
-                            } else {
-                                tr!("预览校正结果")
-                            },
-                            cx,
-                        )
-                        .when(!available && !c.show, |d| d.opacity(0.4)),
-                    )
+                    .child(border_button(
+                        A::CheckPage.enabled(available || c.show),
+                        if c.show {
+                            tr!("返回调整四角")
+                        } else {
+                            tr!("预览校正结果")
+                        },
+                        cx,
+                    ))
             })
             .when(!c.rotate, |d| {
                 d.child(line())

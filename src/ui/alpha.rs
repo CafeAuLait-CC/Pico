@@ -224,64 +224,21 @@ impl Pico {
                     .justify_between()
                     .child(hint(text))
                     .child(
-                        button(A::ZoomMask(false), cx)
-                            .text_size(px(12.))
-                            .child(tr!("定位选区"))
-                            .when(stats.is_none_or(|s| s.inside.is_none()), |d| d.opacity(0.4)),
+                        button(
+                            A::ZoomMask(false).enabled(stats.is_some_and(|s| s.inside.is_some())),
+                            cx,
+                        )
+                        .text_size(px(12.))
+                        .child(tr!("定位选区")),
                     )
                     .child(
-                        button(A::ZoomMask(true), cx)
-                            .text_size(px(12.))
-                            .child(tr!("定位外部"))
-                            .when(stats.is_none_or(|s| s.outside.is_none()), |d| {
-                                d.opacity(0.4)
-                            }),
-                    )
-            })
-            .child(
-                row()
-                    .gap(px(8.))
-                    .child(border_button(A::CopyMask, tr!("复制蒙版"), cx).flex_1())
-                    .child(border_button(A::SaveMask, tr!("另存蒙版 PNG…"), cx).flex_1()),
-            )
-            .when(self.mask_origin.is_none(), |d| {
-                d.child(
-                    row()
-                        .gap(px(8.))
-                        .when(self.tool != Tool::Local, |d| {
-                            d.child(
-                                border_button(
-                                    A::TransferMask(Tool::Local),
-                                    tr!("选区局部处理"),
-                                    cx,
-                                )
-                                .flex_1(),
-                            )
-                        })
-                        .when(self.tool != Tool::Key, |d| {
-                            d.child(
-                                border_button(A::TransferMask(Tool::Key), tr!("选区换色"), cx)
-                                    .flex_1(),
-                            )
-                        }),
-                )
-                .when(self.tool != Tool::Alpha, |d| {
-                    d.child(border_button(
-                        A::TransferMask(Tool::Overlay),
-                        tr!("复制选区为贴图"),
-                        cx,
-                    ))
-                })
-            })
-            .when(self.tool != Tool::Alpha, |d| {
-                d.child(
-                    row()
-                        .gap(px(8.))
-                        .child(
-                            border_button(A::CopyCutout(false), tr!("复制选中图像"), cx).flex_1(),
+                        button(
+                            A::ZoomMask(true).enabled(stats.is_some_and(|s| s.outside.is_some())),
+                            cx,
                         )
-                        .child(border_button(A::CopyCutout(true), tr!("复制选区外"), cx).flex_1()),
-                )
+                        .text_size(px(12.))
+                        .child(tr!("定位外部")),
+                    )
             })
             .when(
                 self.tool == Tool::Key
@@ -293,6 +250,70 @@ impl Pico {
                     } else {
                         tr!("叠色为抠除区域。另存蒙版为黑白图。")
                     }))
+                },
+            )
+            .child(self.disclosure(
+                Section::MaskActions,
+                tr!("蒙版操作"),
+                tr!("复制、保存与复用"),
+                cx,
+            ))
+            .when(
+                self.settings.expanded.contains(&Section::MaskActions),
+                |d| {
+                    d.child(
+                        row()
+                            .gap(px(8.))
+                            .child(border_button(A::CopyMask, tr!("复制蒙版"), cx).flex_1())
+                            .child(border_button(A::SaveMask, tr!("另存蒙版 PNG…"), cx).flex_1()),
+                    )
+                    .when(self.mask_origin.is_none(), |d| {
+                        d.child(
+                            row()
+                                .gap(px(8.))
+                                .when(self.tool != Tool::Local, |d| {
+                                    d.child(
+                                        border_button(
+                                            A::TransferMask(Tool::Local),
+                                            tr!("选区局部处理"),
+                                            cx,
+                                        )
+                                        .flex_1(),
+                                    )
+                                })
+                                .when(self.tool != Tool::Key, |d| {
+                                    d.child(
+                                        border_button(
+                                            A::TransferMask(Tool::Key),
+                                            tr!("选区换色"),
+                                            cx,
+                                        )
+                                        .flex_1(),
+                                    )
+                                }),
+                        )
+                        .when(self.tool != Tool::Alpha, |d| {
+                            d.child(border_button(
+                                A::TransferMask(Tool::Overlay),
+                                tr!("复制选区为贴图"),
+                                cx,
+                            ))
+                        })
+                    })
+                    .when(self.tool != Tool::Alpha, |d| {
+                        d.child(
+                            row()
+                                .gap(px(8.))
+                                .child(
+                                    border_button(A::CopyCutout(false), tr!("复制选中图像"), cx)
+                                        .flex_1(),
+                                )
+                                .child(
+                                    border_button(A::CopyCutout(true), tr!("复制选区外"), cx)
+                                        .flex_1(),
+                                ),
+                        )
+                    })
                 },
             )
     }

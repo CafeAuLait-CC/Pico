@@ -382,11 +382,13 @@ impl Pico {
                     .gap(px(7.))
                     .child(border_button(action(D::Original), tr!("原图"), cx).flex_1())
                     .child(
-                        border_button(action(D::Previous), tr!("上一步"), cx)
-                            .flex_1()
-                            .when(self.doc.as_ref().unwrap().past.is_empty(), |d| {
-                                d.opacity(0.35)
-                            }),
+                        border_button(
+                            action(D::Previous)
+                                .enabled(!self.doc.as_ref().unwrap().past.is_empty()),
+                            tr!("上一步"),
+                            cx,
+                        )
+                        .flex_1(),
                     ),
             )
             .when(self.doc.as_ref().is_some_and(|d| d.path.is_some()), |d| {

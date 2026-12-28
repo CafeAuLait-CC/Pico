@@ -154,13 +154,9 @@ impl Pico {
                 .child(button(A::Neighbor(true), cx).child(icon("next", 15.)))
             })
             .child(
-                div()
-                    .flex_1()
-                    .min_w_0()
-                    .truncate()
+                status_text(&text)
                     .text_ellipsis_middle()
-                    .when(self.error, |d| d.text_color(rgb(theme::red())))
-                    .child(text),
+                    .when(self.error, |d| d.text_color(rgb(theme::red()))),
             )
             .child(hint(format!("{w} × {h} px")).flex_none())
             .child(separator())
@@ -173,23 +169,6 @@ impl Pico {
                         tr!("对比")
                     }),
             )
-            .child(button(A::Zoom(-10), cx).child(icon("minus", 14.)))
-            .child(
-                button(A::Zoom(100), cx).child(if let Some(view) = self.read_view {
-                    view.label().to_owned()
-                } else if self.zoom == 0. {
-                    tr!("实际大小").to_owned()
-                } else {
-                    format!(
-                        "{:.0}%",
-                        self.zoom * self.layout.get().device_scale.max(1.) * 100.
-                    )
-                }),
-            )
-            .child(button(A::Zoom(10), cx).child(icon("plus", 14.)))
-            .child({
-                let (action, title) = self.fit_action();
-                button(action, cx).child(title)
-            })
+            .child(self.zoom_controls(cx))
     }
 }

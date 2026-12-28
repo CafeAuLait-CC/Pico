@@ -8,7 +8,7 @@
 
 ### Browse & Edit
 
-Click the mountains on the welcome screen to try the sample. Drop an image, press ⌘O to open a file or ⌘V to paste. A single image opens in Browse. Clicks leave its pixels untouched. Drag to pan, scroll to zoom or double-click to toggle actual size. Choose Edit and pick a tool to reveal its controls.
+Choose Open Sample Image to try Pico. Press ⌘/ to search this guide, even before opening a file. Drop an image, press ⌘O to open a file or ⌘V to paste. A single image opens in Browse. Clicks leave its pixels untouched. Drag to pan, scroll to zoom or double-click to toggle actual size. Choose Edit and pick a tool to reveal its controls.
 
 ![Browsing a single image](browse-en.png)
 
@@ -18,13 +18,15 @@ Choose View → Language to switch between System Default, English and 简体中
 
 Choose a tool on the left and adjust its settings on the right. Press Return to apply a preview or Esc to cancel. Tab moves between controls. Use Option-Tab when Tab cycles annotations or selections. Choose Done to return to Browse.
 
+Tab to a slider value and use the arrow keys to fine-tune it. Hold Shift for steps of ten. Option-click a slider with a zero mark to return to zero. The percentage between − and + shows the current zoom. Click it for actual size, or press ⌘0 to fit the window.
+
 ### Open a Smaller Copy
 
 Use the File menu to limit the long edge to 4096 or 2048 pixels. Small images keep their size. This opens a separate copy. SVGs become bitmaps and animations yield a still frame.
 
 ### Recent Files
 
-Reopen up to ten files from the File menu. All windows share the list until you quit. Samples, clipboard images and batch jobs stay out of the list.
+The welcome screen shows the three most recent images. File → Open Recent lists up to ten. All windows share the list until you quit. Samples, clipboard images and batch jobs stay out of the list.
 
 ### Light and Dark Appearance
 
@@ -208,7 +210,7 @@ Set a small area limit for isolated fragments or gaps in the selection. Check do
 
 ### Reuse a Selection
 
-Save a mask to use the same outline again. Check its alignment and polarity after loading it, especially if you cropped or resized the source.
+Press M to preview the mask. Expand Mask Actions to copy, save or reuse the selection. Press M again to check the result. Check its alignment and polarity after loading it, especially if you cropped or resized the source.
 
 ### Fix Edges and Masks
 
@@ -614,7 +616,7 @@ Choose a common width, height, long edge or short edge. The other dimension scal
 
 ### Custom File Names
 
-Enable Custom File Names. Combine text with `{name}`, `{index}` and `{folder}`. Try `{folder}-{index}-{name}`. Both English and Chinese fields work in saved presets.
+In the right sidebar of Convert, enable Custom File Names. Combine text with `{name}`, `{index}` and `{folder}`. Try `{folder}-{index}-{name}`. Both English and Chinese fields work in saved presets.
 
 ### Save a Preset
 

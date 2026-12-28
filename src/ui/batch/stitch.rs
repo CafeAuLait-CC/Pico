@@ -67,10 +67,11 @@ impl BatchView {
                 N::Footer,
                 cx,
             ))
-            .child(
-                border_button(b(B::Detect), tr!("识别重叠区域"), cx)
-                    .when(!valid, |d| d.opacity(0.45)),
-            )
+            .child(border_button(
+                b(B::Detect).enabled(valid),
+                tr!("识别重叠区域"),
+                cx,
+            ))
             .when(valid, |d| {
                 d.child(line())
                     .child(
@@ -82,13 +83,11 @@ impl BatchView {
                             )))
                             .child(spacer())
                             .child(
-                                button(b(B::Seam(i.saturating_sub(1))), cx)
-                                    .when(i == 0, |d| d.opacity(0.3))
+                                button(b(B::Seam(i.saturating_sub(1))).enabled(i > 0), cx)
                                     .child(tr!("上一处")),
                             )
                             .child(
-                                button(b(B::Seam(i + 1)), cx)
-                                    .when(i + 2 >= n, |d| d.opacity(0.3))
+                                button(b(B::Seam(i + 1)).enabled(i + 2 < n), cx)
                                     .child(tr!("下一处")),
                             ),
                     )

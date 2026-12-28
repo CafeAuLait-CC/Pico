@@ -8,6 +8,10 @@ bool pico_primary_language(char *buf, size_t size) {
     }
 }
 
+bool pico_increase_contrast(void) {
+    return NSThread.isMainThread && NSWorkspace.sharedWorkspace.accessibilityDisplayShouldIncreaseContrast;
+}
+
 // Dock may still have the previous bundle icon cached after a local rebuild.
 void pico_load_app_icon(void) {
     NSBundle *bundle = NSBundle.mainBundle;

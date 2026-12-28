@@ -37,6 +37,7 @@ pub(super) fn glyph(name: &str, n: f32, tint: u32) -> impl IntoElement {
         "help" => {
             "M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0M9 9a3 3 0 1 1 5 2c-1 1-2 1-2 3m0 3v.1"
         }
+        "close" => "M6 6l12 12M6 18L18 6",
         "more" => "M5 12h.5m6.25 0h.5m6.25 0h.5M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0",
         "down" => "M5 9l7 7 7-7",
         "pin" => "M14 3l7 7m-6-6L9 9H5l-1 1 10 10 1-1v-4l5-6M9 15l-6 6",
@@ -148,43 +149,85 @@ pub(super) fn control_row(id: impl Into<ElementId>) -> Stateful<Div> {
             }])
         })
 }
+#[derive(Clone, Copy)]
+pub(super) struct ButtonAction {
+    command: Command,
+    enabled: bool,
+}
+impl From<Command> for ButtonAction {
+    fn from(command: Command) -> Self {
+        command.enabled(true)
+    }
+}
+impl Command {
+    pub(super) fn enabled(self, enabled: bool) -> ButtonAction {
+        ButtonAction {
+            command: self,
+            enabled,
+        }
+    }
+}
+
 #[track_caller]
-pub(super) fn plain_button(a: Command, cx: &mut Cx) -> Stateful<Div> {
+pub(super) fn plain_button(a: impl Into<ButtonAction>, cx: &mut Cx) -> Stateful<Div> {
     // A command can occur at multiple sites (for example a shape tab and
     // the same option inside the active pane). Keep their focus IDs distinct.
     let site = std::panic::Location::caller();
-    control_row(SharedString::from(format!("{site}:{a:?}")))
-        .role(Role::Button)
-        .justify_center()
+    let ButtonAction {
+        command: a,
+        enabled,
+    } = a.into();
+    let id = SharedString::from(format!("{site}:{a:?}"));
+    // Disabled items keep their size and help, but don't register activation
+    // listeners or take keyboard focus. Opacity alone still dispatches commands.
+    let base = if enabled {
+        control_row(id)
+            .role(Role::Button)
+            .cursor_pointer()
+            .on_click(cx.listener(move |app, _, window, cx| {
+                window.focus(&app.focus, cx);
+                app.dispatch(a, window, cx);
+            }))
+    } else {
+        row().id(id).opacity(0.4)
+    };
+    base.justify_center()
         .gap(px(6.))
         .h(px(32.))
         .px(px(9.))
         .text_color(rgb(theme::text()))
         .rounded(px(4.))
-        .cursor_pointer()
-        .active(|s| s.bg(rgb(theme::active())))
+        .when(enabled, |d| d.active(|s| s.bg(rgb(theme::active()))))
         .when_some(help(a), |d, label| {
             d.aria_label(label)
                 .tooltip(move |_, cx| cx.new(|_| Tip(label.into())).into())
         })
-        .on_click(cx.listener(move |app, _, window, cx| {
-            window.focus(&app.focus, cx);
-            app.dispatch(a, window, cx);
-        }))
 }
 #[track_caller]
-pub(super) fn button(a: Command, cx: &mut Cx) -> Stateful<Div> {
-    plain_button(a, cx).hover(|s| {
-        s.bg(rgb(theme::choose(0xefeff0, 0x37373a)))
-            .text_color(rgb(theme::ink()))
+pub(super) fn button(a: impl Into<ButtonAction>, cx: &mut Cx) -> Stateful<Div> {
+    let a = a.into();
+    plain_button(a, cx).when(a.enabled, |d| {
+        d.hover(|s| {
+            s.bg(rgb(theme::choose(0xefeff0, 0x37373a)))
+                .text_color(rgb(theme::ink()))
+        })
     })
 }
 #[track_caller]
-pub(super) fn text_button(a: Command, title: &'static str, cx: &mut Cx) -> Stateful<Div> {
+pub(super) fn text_button(
+    a: impl Into<ButtonAction>,
+    title: &'static str,
+    cx: &mut Cx,
+) -> Stateful<Div> {
     button(a, cx).aria_label(title).child(title)
 }
 #[track_caller]
-pub(super) fn primary(a: Command, title: &'static str, cx: &mut Cx) -> Stateful<Div> {
+pub(super) fn primary(
+    a: impl Into<ButtonAction>,
+    title: &'static str,
+    cx: &mut Cx,
+) -> Stateful<Div> {
+    let a = a.into();
     plain_button(a, cx)
         .aria_label(title)
         .h(px(31.))
@@ -192,20 +235,28 @@ pub(super) fn primary(a: Command, title: &'static str, cx: &mut Cx) -> Stateful<
         .rounded(px(6.))
         .bg(rgb(theme::action()))
         .text_color(rgb(0xffffff))
-        .hover(|s| s.bg(rgb(theme::action_hover())).text_color(rgb(0xffffff)))
+        .when(a.enabled, |d| {
+            d.hover(|s| s.bg(rgb(theme::action_hover())))
+                .active(|s| s.bg(rgb(theme::action_pressed())))
+        })
         .font_weight(FontWeight::MEDIUM)
         .child(title)
 }
 #[track_caller]
-pub(super) fn action(a: Command, cx: &mut Cx) -> Stateful<Div> {
+pub(super) fn action(a: impl Into<ButtonAction>, cx: &mut Cx) -> Stateful<Div> {
+    let a = a.into();
     plain_button(a, cx)
         .h(px(28.))
         .px(px(6.))
         .text_color(rgb(theme::accent()))
-        .hover(|s| s.bg(rgb(theme::selected())))
+        .when(a.enabled, |d| d.hover(|s| s.bg(rgb(theme::selected()))))
 }
 #[track_caller]
-pub(super) fn border_button(a: Command, title: &'static str, cx: &mut Cx) -> Stateful<Div> {
+pub(super) fn border_button(
+    a: impl Into<ButtonAction>,
+    title: &'static str,
+    cx: &mut Cx,
+) -> Stateful<Div> {
     action(a, cx).aria_label(title).child(title)
 }
 /// Equal peers share one baseline. Only the current view gets a marker.
@@ -426,7 +477,41 @@ impl Pico {
             .child(row().justify_between().child(title).child({
                 let f = self.field.as_ref().filter(|f| f.param == p);
                 button(A::Focus(p), cx)
+                    .debug_selector(move || format!("adjust-{p:?}"))
                     .aria_label(trf!("输入{title}"))
+                    .aria_description(tr!("方向键微调，按住 Shift 每次调整 10 格"))
+                    .tooltip(|_, cx| {
+                        cx.new(|_| Tip(tr!("方向键微调，按住 Shift 每次调整 10 格").into()))
+                            .into()
+                    })
+                    .on_key_down(cx.listener(move |app, event: &KeyDownEvent, _, cx| {
+                        let key = &event.keystroke;
+                        let modifiers = key.modifiers;
+                        if app.busy.is_some()
+                            || app.field.is_some()
+                            || app.entry.active
+                            || app.popup.is_some()
+                            || modifiers.platform
+                            || modifiers.control
+                            || modifiers.alt
+                        {
+                            return;
+                        }
+                        let step = if modifiers.shift { 10 } else { 1 };
+                        let (n, min, max) = app.range(p);
+                        let value = match key.key.as_str() {
+                            "left" | "down" => (n - step).max(min),
+                            "right" | "up" => (n + step).min(max),
+                            "home" => min,
+                            "end" => max,
+                            _ => return,
+                        };
+                        cx.stop_propagation();
+                        if value != n {
+                            app.set_number(p, value, cx);
+                            cx.notify();
+                        }
+                    }))
                     .aria_value(value.clone())
                     .h(px(24.))
                     .px(px(5.))
@@ -455,6 +540,12 @@ impl Pico {
                 div()
                     .id(SharedString::from(format!("slide-{p:?}")))
                     .role(Role::Slider)
+                    .debug_selector(move || format!("track-{p:?}"))
+                    .when(min < 0 && max > 0, |d| {
+                        d.tooltip(|_, cx| {
+                            cx.new(|_| Tip(tr!("按住 Option 点按可归零").into())).into()
+                        })
+                    })
                     .aria_label(title)
                     .aria_value(value_for_reader)
                     .aria_min_numeric_value(min as f64)
@@ -472,6 +563,12 @@ impl Pico {
                                 return;
                             }
                             app.entry.blur();
+                            if e.modifiers.alt && min < 0 && max > 0 {
+                                if app.range(p).0 != 0 {
+                                    app.set_number(p, 0, cx);
+                                }
+                                return;
+                            }
                             let track = copy.get();
                             let x = f32::from(track.origin.x) + 7.;
                             let width = (f32::from(track.size.width) - 14.).max(1.);
@@ -578,11 +675,7 @@ impl Pico {
                                 d.border_color(rgb(theme::ink())).child(glyph(
                                     "check",
                                     14.,
-                                    if color.iter().map(|&v| v as u32).sum::<u32>() > 400 {
-                                        0x222225
-                                    } else {
-                                        0xffffff
-                                    },
+                                    theme::swatch_ink(color),
                                 ))
                             })
                             .hover(move |d| d.border_color(rgb(theme::ink())).bg(rgb(code)))
@@ -650,15 +743,7 @@ impl Pico {
                             .hover(move |d| {
                                 d.bg(rgb(number(target))).border_color(rgb(theme::ink()))
                             })
-                            .child(glyph(
-                                "palette",
-                                14.,
-                                if target.iter().map(|&c| c as u16).sum::<u16>() > 400 {
-                                    0x222225
-                                } else {
-                                    0xffffff
-                                },
-                            )),
+                            .child(glyph("palette", 14., theme::swatch_ink(target))),
                     )
                     .child(self.field("#", P::Target, cx))
                     .child(button(A::CopyHex, cx).px(px(3.)).child(icon("copy", 15.)))
@@ -703,7 +788,14 @@ impl Pico {
                                 div()
                                     .size(px(if number(target) == c { 17. } else { 21. }))
                                     .rounded_full()
-                                    .bg(rgb(c)),
+                                    .bg(rgb(c))
+                                    .when(number(target) == c, |d| {
+                                        d.flex().items_center().justify_center().child(glyph(
+                                            "check",
+                                            13.,
+                                            theme::swatch_ink(target),
+                                        ))
+                                    }),
                             )
                     })),
             )

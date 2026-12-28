@@ -23,7 +23,9 @@ impl Pico {
                     .justify_start()
                     .gap(px(11.))
                     .when(active, |d| d.bg(rgb(theme::selected())))
-                    .when(index > current, |d| d.opacity(0.58))
+                    .when(index > current, |d| {
+                        d.child(glyph("redo", 14., theme::muted()))
+                    })
                     .child(hint(format!("{index:02}")))
                     .child(
                         col()

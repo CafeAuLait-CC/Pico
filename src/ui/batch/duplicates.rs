@@ -353,10 +353,11 @@ impl Review {
                     .child(hint(tr!("仅调整队列，原文件和已导出的图片都不会删除。")))
                     .child(spacer())
                     .child(label(trf!("将移出 {count} 张")))
-                    .child(
-                        primary(cmd(D::Apply), tr!("从队列移除"), cx)
-                            .when(count == 0, |d| d.opacity(0.4)),
-                    ),
+                    .child(primary(
+                        cmd(D::Apply).enabled(count > 0),
+                        tr!("从队列移除"),
+                        cx,
+                    )),
             )
     }
 }

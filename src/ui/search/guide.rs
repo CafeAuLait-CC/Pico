@@ -112,6 +112,10 @@ pub(super) fn rows(tool: Tool, text: &str, selected: usize, cx: &mut Cx) -> Vec<
             let open = i == selected;
             col()
                 .id(("guide", index))
+                .role(Role::DisclosureTriangle)
+                .aria_label(topic.name)
+                .aria_expanded(open)
+                .when(open, |d| d.aria_description(topic.body.clone()))
                 .flex_none()
                 .px(px(9.))
                 .py(px(11.))

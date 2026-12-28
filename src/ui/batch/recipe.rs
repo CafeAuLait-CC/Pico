@@ -126,11 +126,6 @@ impl BatchView {
             .min_w_0()
             .flex_1()
             .justify_end()
-            .when_some(self.loaded.as_ref(), |d, loaded| {
-                d.child(hint(loaded.name.clone()).min_w_0().truncate())
-                    .child(text_button(A::Batch(B::UnloadRecipe), tr!("退出方案"), cx))
-                    .child(separator())
-            })
             .child(text_button(A::Batch(B::LoadRecipe), tr!("载入方案…"), cx))
             .child(text_button(A::Batch(B::SaveRecipe), tr!("保存方案…"), cx))
     }

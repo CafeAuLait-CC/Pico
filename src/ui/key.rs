@@ -35,9 +35,6 @@ impl Pico {
         if k.invert {
             summary.push(tr!("已反选").into());
         }
-        if self.mask {
-            summary.push(tr!("掩码").into());
-        }
         let quick = row().justify_between().child(
             action(A::AutoBackground, cx)
                 .aria_label(if adjust {
@@ -72,7 +69,18 @@ impl Pico {
         col()
             .gap(px(9.))
             .child(quick)
-            .child(line())
+            .child(line().my(px(4.)))
+            .child(
+                row()
+                    .justify_between()
+                    .child(label(tr!("选区")).font_weight(FontWeight::SEMIBOLD))
+                    .child(
+                        check(tr!("预览蒙版"), A::Mask, self.mask, cx)
+                            .aria_keyshortcuts("M")
+                            .debug_selector(|| "preview-mask".into())
+                            .child(hint("M")),
+                    ),
+            )
             .child(popup::choice(
                 "selection-picker",
                 tr!("选取区域"),
@@ -292,20 +300,18 @@ impl Pico {
                         d.child(self.slider(tr!("容差过渡"), P::Falloff, cx))
                     })
                 })
-                .child(
-                    row()
-                        .justify_between()
-                        .child(check(tr!("反选"), A::Invert, k.invert, cx))
-                        .child(check(tr!("显示掩码"), A::Mask, self.mask, cx)),
-                )
+                .child(check(tr!("反选"), A::Invert, k.invert, cx))
             })
-            .when(self.mask, |d| {
-                d.when(!select, |d| {
-                    d.child(action(A::Mask, cx).child(tr!("退出掩码预览  M")))
-                })
-                .child(self.mask_buttons(cx))
-            })
-            .child(line())
+            .when(self.mask, |d| d.child(self.mask_buttons(cx)))
+            .child(line().my(px(4.)))
+            .child(
+                row()
+                    .justify_between()
+                    .child(label(tr!("效果")).font_weight(FontWeight::SEMIBOLD))
+                    .when(self.mask, |d| {
+                        d.child(border_button(A::Mask, tr!("查看效果  M"), cx))
+                    }),
+            )
             .child(tabs(
                 [
                     (tr!("替换颜色"), A::Transparent(false), replace),
@@ -351,10 +357,10 @@ impl Pico {
                 .child(hint(tr!("渐变随选区范围调整，不改变原有透明度。")))
             })
             .when(adjust, |d| {
-                d.child(self.slider(tr!("背景虚化"), P::BgBlur, cx))
+                d.child(hint(tr!("选择底色或识别主体，保留选区外的颜色与细节。")))
+                    .child(self.slider(tr!("背景虚化"), P::BgBlur, cx))
                     .child(self.slider(tr!("褪色"), P::BgDesaturate, cx))
                     .child(self.slider(tr!("背景曝光"), P::BgEv, cx))
-                    .child(hint(tr!("选择底色或识别主体，保留选区外的颜色与细节。")))
             })
             .child(self.disclosure(
                 Section::Fill,

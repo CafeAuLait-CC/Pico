@@ -1465,6 +1465,14 @@ impl Pico {
                         let pan = read.map_or(pan, |view| view.pan(area, sz));
                         let image =
                             Bounds::new(area.center() - point(sz.width, sz.height) / 2. + pan, sz);
+                        // Fit depends on the measured viewport. Refresh the percentage
+                        // once after layout, also when moving between Retina and 1×.
+                        let previous = layout.get();
+                        if (zoom == 0. && previous.scale != s)
+                            || previous.device_scale != window.scale_factor()
+                        {
+                            window.on_next_frame(|window, _| window.refresh());
+                        }
                         layout.set(Layout {
                             viewport: area,
                             image,

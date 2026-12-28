@@ -250,6 +250,9 @@ impl Pico {
             return;
         }
         if self.doc.is_none() {
+            if a == A::Guide {
+                self.find_tool(true, cx);
+            }
             return;
         }
         self.note.clear();

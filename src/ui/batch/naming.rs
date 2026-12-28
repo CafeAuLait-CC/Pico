@@ -63,7 +63,7 @@ impl BatchView {
             })
     }
     pub(super) fn name_options(&self, editor: &Pico, cx: &mut Cx) -> Div {
-        col().gap(px(9.)).child(label(tr!("文件名"))).map(|d| {
+        col().gap(px(9.)).map(|d| {
             let cfg = &self.names.config;
             let result = cfg.stem(
                 self.rows

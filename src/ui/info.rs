@@ -15,7 +15,7 @@ fn item(title: &'static str, value: impl Into<SharedString>) -> Div {
     row()
         .gap(px(10.))
         .flex_none()
-        .child(hint(title).w(px(65.)).flex_none())
+        .child(hint(title).w(px(localized_width(74., 115.))).flex_none())
         .child(div().min_w_0().flex_1().text_right().child(value.into()))
 }
 impl Pico {

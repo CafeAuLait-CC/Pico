@@ -115,6 +115,11 @@ pub(super) fn render() -> anyhow::Result<()> {
     let english = names.iter().any(|n| n == "--en");
     pico::i18n::set_english(english);
     let dark = names.iter().any(|n| n == "--dark");
+    let increased = names.iter().any(|n| n == "--increase-contrast");
+    let names: Vec<_> = names
+        .into_iter()
+        .filter(|n| n != "--en" && n != "--dark" && n != "--increase-contrast")
+        .collect();
     for (name, width, height, tool) in [
         #[cfg(target_os = "macos")]
         ("inputpdf", 1020., 740., None),
@@ -187,6 +192,10 @@ pub(super) fn render() -> anyhow::Result<()> {
         ("decoded", 920., 690., Some(Tool::Read)),
         ("blank", 850., 620., None),
         ("welcome", 960., 650., None),
+        ("recent", 850., 620., None),
+        ("welcomehelp", 850., 620., None),
+        ("batchcompact", 850., 620., Some(Tool::Key)),
+        ("notice", 850., 620., Some(Tool::Key)),
         ("stencil", 1010., 770., Some(Tool::Alpha)),
         ("guide", 1040., 810., Some(Tool::Key)),
         ("quick", 850., 620., Some(Tool::Key)),
@@ -304,8 +313,17 @@ pub(super) fn render() -> anyhow::Result<()> {
         .then(|| tempfile::tempdir().unwrap());
         let handle = cx.open_window(size(px(width), px(height)), |window, cx| {
             cx.new(|cx| {
+                cx.set_global(ui::theme::FixtureContrast(increased));
                 cx.set_global(if dark{ui::theme::Theme::Dark}else{ui::theme::Theme::Light});
                 let mut app = Pico::new(window, cx);
+                if matches!(name, "welcome" | "recent" | "welcomehelp") {
+                    menu::recent::clear(cx);
+                    if name == "recent" {
+                        for path in ["assets/cape.svg", "assets/beacon.svg", "tests/data/tide.svg"] {
+                            menu::recent::remember(std::path::Path::new(path), cx);
+                        }
+                    }
+                }
                 #[cfg(target_os = "macos")]
                 if matches!(name,"frames"|"clip"|"framekey"|"framesteps"|"clipcrop"|"sheet") {
                     let path = dir.path().join(if matches!(name,"framekey"|"framesteps"|"clipcrop"|"sheet"){"灯塔.apng"}else{"海岸色卡.apng"});
@@ -1107,7 +1125,7 @@ pub(super) fn render() -> anyhow::Result<()> {
                         app.settings.rect=Rect{x:90,y:90,w:1260,h:900};
                         app.changed(cx);
                     }
-                    if matches!(name, "watermark" | "recipe" | "album" | "batchcrop" | "fixed" | "width" | "batch" | "steps" | "proof" | "rename") {
+                    if matches!(name, "watermark" | "recipe" | "album" | "batchcrop" | "fixed" | "width" | "batch" | "batchcompact" | "steps" | "proof" | "rename") {
                         app.add_batch(
                             vec![
                                 PathBuf::from("assets/cape.svg"),
@@ -1800,6 +1818,15 @@ pub(super) fn render() -> anyhow::Result<()> {
             cx.run_until_parked();
             cx.update_window(*handle, |_, window, cx| window.draw(cx).clear(cx))?;
         }
+        if name == "welcomehelp" {
+            handle.update(&mut cx, |app, w, cx| app.dispatch(Command::Guide, w, cx))?;
+            cx.run_until_parked();
+        }
+        if name == "notice" {
+            handle.update(&mut cx, |app, _, cx| {
+                app.message(tr!("请输入 3 或 6 位十六进制颜色"), true, cx)
+            })?;
+        }
         let image = cx.capture_screenshot(*handle)?;
         let suffix = match (english, dark) {
             (true, true) => "-en-dark",
@@ -1807,7 +1834,8 @@ pub(super) fn render() -> anyhow::Result<()> {
             (false, true) => "-dark",
             _ => "",
         };
-        image.save(format!("target/fixtures/{name}{suffix}.png"))?;
+        let contrast = if increased { "-hc" } else { "" };
+        image.save(format!("target/fixtures/{name}{suffix}{contrast}.png"))?;
         cx.update_window(*handle, |_, window, cx| {
             window.remove_window();
             if name == "pins" {

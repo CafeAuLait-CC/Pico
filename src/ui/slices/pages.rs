@@ -261,10 +261,9 @@ impl Pico {
                         row()
                             .justify_between()
                             .child(
-                                button(action(D::Step(i.saturating_sub(1))), cx)
+                                button(action(D::Step(i.saturating_sub(1))).enabled(i > 0), cx)
                                     .id("slice-pdf-prev")
-                                    .child(icon("prev", 15.))
-                                    .when(i == 0, |d| d.opacity(0.35)),
+                                    .child(icon("prev", 15.)),
                             )
                             .child(label(trf!(
                                 "{} / {n} 页  ·  {} × {} px",
@@ -273,10 +272,9 @@ impl Pico {
                                 section.rect.h
                             )))
                             .child(
-                                button(action(D::Step((i + 1).min(n - 1))), cx)
+                                button(action(D::Step((i + 1).min(n - 1))).enabled(i + 1 < n), cx)
                                     .id("slice-pdf-next")
-                                    .child(icon("next", 15.))
-                                    .when(i + 1 == n, |d| d.opacity(0.35)),
+                                    .child(icon("next", 15.)),
                             ),
                     )
                     .child(self.page_preview(section))

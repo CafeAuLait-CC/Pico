@@ -253,6 +253,7 @@ pub(super) enum StrokeTool {
 #[derive(Clone, Copy, PartialEq, Eq, Hash, Debug)]
 pub(super) enum Section {
     Selection,
+    MaskActions,
     Fill,
     Edges,
     KeyTools,

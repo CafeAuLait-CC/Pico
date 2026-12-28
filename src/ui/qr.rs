@@ -226,10 +226,9 @@ impl Maker {
             }))
             .when(app.doc.is_some(), |d| {
                 d.child(
-                    border_button(A::QrOverlay, tr!("贴到当前图片"), cx)
+                    border_button(A::QrOverlay.enabled(valid), tr!("贴到当前图片"), cx)
                         .w(px(278.))
-                        .h(px(36.))
-                        .when(!valid, |d| d.opacity(0.5)),
+                        .h(px(36.)),
                 )
             });
         let msg = app
@@ -289,16 +288,8 @@ impl Maker {
                 row()
                     .gap(px(8.))
                     .child(border_button(A::Reset, tr!("取消"), cx).h(px(36.)))
-                    .child(
-                        border_button(A::Copy, tr!("复制 PNG"), cx)
-                            .h(px(36.))
-                            .when(!valid, |d| d.opacity(0.5)),
-                    )
-                    .child(
-                        primary(A::Apply, tr!("创建图片"), cx)
-                            .flex_1()
-                            .when(!valid, |d| d.opacity(0.5)),
-                    ),
+                    .child(border_button(A::Copy.enabled(valid), tr!("复制 PNG"), cx).h(px(36.)))
+                    .child(primary(A::Apply.enabled(valid), tr!("创建图片"), cx).flex_1()),
             );
         row()
             .size_full()

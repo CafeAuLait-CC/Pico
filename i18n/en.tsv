@@ -600,7 +600,7 @@ A4 横向	A4 Landscape
 掩码	Mask
 选取底色	Detect Background
 识别主体	Detect Subject
-选取区域	Select
+选取区域	Method
 近白	Near White
 纯白	Pure White
 渐变底	Gradient
@@ -1911,7 +1911,7 @@ Shift 加取色	Shift-click to add
 彩色按色相角度匹配，灰色只匹配明暗相近的灰色。	Matches hue for colors and similar lightness for grays.
 退出掩码预览  M	Exit Mask Preview  M
 渐变随选区范围调整，不改变原有透明度。	Gradient follows the selection and keeps existing alpha.
-选择底色或识别主体，保留选区外的颜色与细节。	Select a background or detect a subject. Only selected pixels change.
+选择底色或识别主体，保留选区外的颜色与细节。	Detect the background or subject first. Only the selected area changes.
 保留明暗 · 	Keep Shading · 
 贴合、羽化、去杂点	Snap, Feather, Clean
 修正边缘覆盖	Correct Edge Coverage
@@ -2692,3 +2692,12 @@ PNG  {n} 色	PNG  {n} colors
 使用简体中文界面	Use Simplified Chinese for the interface
 语言跟随系统	Use System Language
 中文系统用中文，其他系统用英文	Use Chinese on Chinese systems and English elsewhere
+最近打开的图片	Recent Images
+蒙版操作	Mask Actions
+复制、保存与复用	Copy, Save or Reuse
+方向键微调，按住 Shift 每次调整 10 格	Use arrow keys to adjust. Hold Shift for steps of 10.
+按住 Option 点按可归零	Option-click to reset to zero
+关闭提示	Dismiss Message
+帮助	Help
+↑ ↓ 阅读    Esc 返回	↑ ↓ Read    Esc Back
+查看效果  M	Show Result  M

@@ -184,16 +184,17 @@ impl Pairs {
                         tr!("点击图片同步放大")
                     }))
                     .child(
-                        button(cmd(D::Pair(self.at.saturating_sub(1))), cx)
-                            .id("prev-pair")
-                            .when(self.at == 0, |d| d.opacity(0.35))
-                            .child(icon("prev", 16.)),
+                        button(
+                            cmd(D::Pair(self.at.saturating_sub(1))).enabled(self.at > 0),
+                            cx,
+                        )
+                        .id("prev-pair")
+                        .child(icon("prev", 16.)),
                     )
                     .child(hint(trf!("{} / {total} 对", self.at + 1)))
                     .child(
-                        button(cmd(D::Pair(self.at + 1)), cx)
+                        button(cmd(D::Pair(self.at + 1)).enabled(self.at + 1 < total), cx)
                             .id("next-pair")
-                            .when(self.at + 1 == total, |d| d.opacity(0.35))
                             .child(icon("next", 16.)),
                     ),
             )
@@ -216,10 +217,11 @@ impl Pairs {
                     .child(hint(tr!("点击文件名定位原图。仅调整队列，不删除文件。")))
                     .child(spacer())
                     .child(label(trf!("将移出 {count} 张")))
-                    .child(
-                        primary(cmd(D::Apply), tr!("从队列移除"), cx)
-                            .when(count == 0, |d| d.opacity(0.4)),
-                    ),
+                    .child(primary(
+                        cmd(D::Apply).enabled(count > 0),
+                        tr!("从队列移除"),
+                        cx,
+                    )),
             )
     }
 }

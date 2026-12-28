@@ -769,11 +769,10 @@ impl BatchView {
                                     ("×", B::Remove(i), false),
                                 ]
                                 .map(|(label, cmd, disabled)| {
-                                    button(A::Batch(cmd), cx)
+                                    button(A::Batch(cmd).enabled(!disabled), cx)
                                         .px_0()
                                         .w(px(22.))
                                         .h(px(28.))
-                                        .when(disabled, |d| d.opacity(0.24))
                                         .child(label)
                                 }),
                             )
@@ -844,14 +843,23 @@ impl BatchView {
                             cx,
                         )
                     } else if motion {
-                        primary(A::Batch(B::Start), tr!("导出动图…"), cx)
-                            .when(!(2..=128).contains(&count), |d| d.opacity(0.45))
+                        primary(
+                            A::Batch(B::Start).enabled((2..=128).contains(&count)),
+                            tr!("导出动图…"),
+                            cx,
+                        )
                     } else if book {
-                        primary(A::Batch(B::Start), tr!("导出 PDF…"), cx)
-                            .when(count == 0 || count > 128, |d| d.opacity(0.45))
+                        primary(
+                            A::Batch(B::Start).enabled((1..=128).contains(&count)),
+                            tr!("导出 PDF…"),
+                            cx,
+                        )
                     } else {
-                        primary(A::Batch(B::Start), tr!("生成拼图"), cx)
-                            .when(self.sheet().is_err(), |d| d.opacity(0.45))
+                        primary(
+                            A::Batch(B::Start).enabled(self.sheet().is_ok()),
+                            tr!("生成拼图"),
+                            cx,
+                        )
                     }),
             );
         col()

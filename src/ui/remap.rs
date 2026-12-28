@@ -51,9 +51,7 @@ impl Pico {
                     )
                     .child(self.field("#", P::Sample, cx))
                     .child(
-                        button(A::MapRemove, cx)
-                            .when(current.is_none(), |d| d.opacity(0.35))
-                            .child(tr!("恢复原色")),
+                        button(A::MapRemove.enabled(current.is_some()), cx).child(tr!("恢复原色")),
                     ),
             )
             .child(self.source_swatches(false, cx))
@@ -64,8 +62,7 @@ impl Pico {
                     .child(label(tr!("替换为")))
                     .child(check(tr!("透明"), A::MapErase, clear, cx))
                     .child(
-                        button(A::MapSwap, cx)
-                            .when(current.is_none() || clear, |d| d.opacity(0.35))
+                        button(A::MapSwap.enabled(current.is_some() && !clear), cx)
                             .child(tr!("互换两色")),
                     ),
             )

@@ -769,15 +769,11 @@ impl Pages {
                 row()
                     .p(px(16.))
                     .gap(px(8.))
-                    .child(
-                        button(A::Apply, cx)
-                            .child(if frames {
-                                tr!("编辑当前帧")
-                            } else {
-                                tr!("编辑当前页")
-                            })
-                            .when(!valid, |d| d.opacity(0.4)),
-                    )
+                    .child(button(A::Apply.enabled(valid), cx).child(if frames {
+                        tr!("编辑当前帧")
+                    } else {
+                        tr!("编辑当前页")
+                    }))
                     .child(
                         if let Some(p) = &app.progress {
                             border_button(A::StopExport, p.button(), cx)
@@ -926,22 +922,14 @@ impl Pages {
                             tr!("播放选段")
                         }))
                     })
-                    .child(
-                        button(Cmd(D::Step(-1)), cx)
-                            .child(trf!("上一{unit}"))
-                            .when(i == 1, |d| d.opacity(0.35)),
-                    )
+                    .child(button(Cmd(D::Step(-1)).enabled(i > 1), cx).child(trf!("上一{unit}")))
                     .child(
                         row()
                             .w(px(70.))
                             .child(app.field("", P::Page(N::Current), cx).h(px(30.))),
                     )
                     .child(hint(format!("/ {n}")))
-                    .child(
-                        button(Cmd(D::Step(1)), cx)
-                            .child(trf!("下一{unit}"))
-                            .when(i == n, |d| d.opacity(0.35)),
-                    ),
+                    .child(button(Cmd(D::Step(1)).enabled(i < n), cx).child(trf!("下一{unit}"))),
             )
             .child(row().flex_1().min_h_0().child(preview).child(sidebar))
     }

@@ -152,7 +152,6 @@ pub(crate) fn rebuild(cx: &App) {
             ),
             MenuItem::separator(),
             item(tr!("查找工具…"), A::Find),
-            item(tr!("使用指南"), A::Guide),
             item(tr!("进入或退出看图模式    F"), A::Viewer),
             item(tr!("放大"), A::Zoom(10)),
             item(tr!("缩小"), A::Zoom(-10)),
@@ -169,5 +168,6 @@ pub(crate) fn rebuild(cx: &App) {
             item(tr!("切换 SVG 矢量与像素预览"), A::VectorView),
             item(tr!("显示或隐藏像素网格"), A::PixelGrid),
         ]),
+        Menu::new(tr!("帮助")).items([item(tr!("使用指南"), A::Guide)]),
     ]);
 }

@@ -154,6 +154,8 @@ impl Pico {
                                             };
                                             row()
                                                 .id(("font", id))
+                                                .role(Role::Button)
+                                                .aria_label(value.clone())
                                                 .w_full()
                                                 .min_w_0()
                                                 .h(px(56.))
